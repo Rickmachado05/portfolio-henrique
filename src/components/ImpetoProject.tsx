@@ -30,7 +30,7 @@ export function ImpetoProject({ project, nextProject }: { project: Project; next
     <section className="lacos-hero" aria-labelledby="impeto-title">
       <div className="lacos-hero-copy">
         <span className="eyebrow"><span className="star-sigil">✦</span> GAME DESIGN · RPG DE MESA · CRIAÇÃO AUTORAL</span>
-        <h1 id="impeto-title">Ímpeto <em>RPG 1.0.</em></h1>
+        <h1 id="impeto-title">Ímpeto <em>RPG 1.0</em></h1>
         <p className="lacos-tagline">Um sistema para criar, adaptar e viver infinitas histórias.</p>
         <p className="lacos-author">Henrique Machado Souza</p>
         <div className="lacos-ornament" aria-hidden="true">✧</div>

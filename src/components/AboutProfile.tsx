@@ -3,7 +3,7 @@ import { Icon, type IconName } from "./Icons";
 import { profile } from "@/data/profile";
 
 const skills: { title: string; icon: IconName; theme: string; items: string[] }[] = [
-  { title: "Desenvolvimento Full Stack", icon: "code", theme: "dev", items: ["JavaScript", "TypeScript", "HTML", "CSS", "React", "Next.js", "SQL", "Git", "Vercel"] },
+  { title: "Desenvolvimento Full Stack", icon: "code", theme: "dev", items: ["JavaScript", "TypeScript", "HTML", "CSS", "React", "Next.js", "SQL", "SQLite", "Git", "Vercel"] },
   { title: "Criação e design", icon: "palette", theme: "creative", items: ["Game design", "Godot", "GDScript", "UI/UX", "Escrita criativa", "Worldbuilding"] },
   { title: "Competências interpessoais", icon: "users", theme: "people", items: ["Liderança", "Trabalho em equipe", "Comunicação", "Didática", "Resolução de problemas", "Aprendizado contínuo"] },
 ];
@@ -31,8 +31,9 @@ export function AboutProfile() {
       </div>
       <div className="profile-interests"><h4>Pequenas coisas que me inspiram</h4><ul>{interests.map(({ name, icon }) => <li key={name}><Icon name={icon} size={19}/><span>{name}</span></li>)}</ul></div>
       <section className="profile-recognition" aria-labelledby="recognition-title">
-        <h4 id="recognition-title">Reconhecimento e trabalho voluntário</h4>
+        <h4 id="recognition-title">Reconhecimento, monitoria e voluntariado</h4>
         <div className="profile-recognition-item"><Icon name="trophy" size={21}/><div><strong>Colega pra Toda Hora</strong><p>Projeto Transforme-se · Premiação por escolha do público, durante minha formação como aluno.</p></div></div>
+        <div className="profile-recognition-item"><Icon name="book" size={21}/><div><strong>Monitoria de reforço</strong><p>Apoio a alunos em aulas de manutenção de computadores, redes e programação, com JavaScript e SQLite.</p></div></div>
         <div className="profile-recognition-item"><Icon name="presentation" size={21}/><div><strong>Mentoria e voluntariado</strong><p>Serasa · Mentor em palestras voluntárias durante minha experiência como jovem aprendiz.</p></div></div>
       </section>
     </div>

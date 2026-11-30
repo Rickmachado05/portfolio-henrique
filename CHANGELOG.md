@@ -1,3 +1,10 @@
+## v1.16.13 — Ajustes de apresentação e trajetória profissional
+
+- Remove a pontuação excedente do título Ímpeto RPG 1.0.
+- Adiciona a experiência de monitoria de reforço na seção Sobre mim, incluindo manutenção de computadores, redes, JavaScript e SQLite.
+- Inclui SQLite nas competências técnicas; preserva o espaço do relato do autor para texto aprovado posteriormente.
+- Mantém leitores, materiais e currículos PDF existentes sem alterações.
+
 ## v1.16.12 — Leitura móvel dos livros
 
 - Ajusta os três leitores à altura real da tela do celular, com áreas seguras, página dimensionada pelo espaço disponível e controles de navegação sempre acessíveis.
