@@ -1,10 +1,10 @@
-# Portfólio profissional — Henrique Machado Souza | v1.16.9
+# Portfólio profissional — Henrique Machado Souza | v1.16.10
 
 Portfólio pessoal de desenvolvedor Full Stack com ênfase em Back-end, com projetos de software, jogos, RPG, literatura e educação. Aplicação Next.js (App Router), React e TypeScript, com leitores independentes em HTML, CSS e JavaScript.
 
 ## Executar localmente
 
-Requisitos: Node.js 20 ou 22 LTS e npm. Extraia o ZIP, abra um terminal dentro de `portfolio-henrique-v1.16.9` e execute:
+Requisitos: Node.js 20 ou 22 LTS e npm. Extraia o ZIP, abra um terminal dentro de `portfolio-henrique-v1.16.10` e execute:
 
 ```sh
 npm ci
@@ -82,4 +82,4 @@ Consulte `TESTES.md` para a homologação da versão. Para repetir a validação
 
 ### O Farol Silencioso
 
-A aventura independente está em `/livros/farol-silencioso/index.html`, com capa própria e 30 páginas internas (31 no leitor). Os PDFs estão disponíveis em `/livros/impeto/livro.pdf` e `/livros/farol-silencioso/livro.pdf`. Esta edição ilustrada permanece um playtest.
+A aventura independente está em `/livros/farol-silencioso/index.html`, com capa própria e 29 páginas internas (30 no leitor, sem a abertura repetida do capítulo 10). O PDF independente original permanece com 31 páginas. Os PDFs estão disponíveis em `/livros/impeto/livro.pdf` e `/livros/farol-silencioso/livro.pdf`. Esta edição ilustrada permanece um playtest.

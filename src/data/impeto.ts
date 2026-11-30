@@ -9,7 +9,7 @@ export type ImpetoResource = { title: string; description: string; icon: IconNam
 // Preencher href somente após adicionar e aprovar o arquivo correspondente.
 export const impetoResources: ImpetoResource[] = [
   { title: "Livro em PDF", description: "Edição ilustrada de playtest, com 132 páginas, para leitura offline ou impressão.", icon: "book", href: "/livros/impeto/livro.pdf", download: true },
-  { title: "O Farol Silencioso", description: "Aventura introdutória ilustrada para 3 a 6 jogadores, com capa própria, 30 páginas internas e quatro fichas fixas. Edição de playtest.", icon: "compass", href: "/livros/farol-silencioso/index.html", pdfHref: "/livros/farol-silencioso/livro.pdf" },
+  { title: "O Farol Silencioso", description: "Aventura introdutória ilustrada para 3 a 6 jogadores, com capa própria e quatro fichas fixas. Leitor online com 30 páginas; PDF com 31 páginas. Edição de playtest.", icon: "compass", href: "/livros/farol-silencioso/index.html", pdfHref: "/livros/farol-silencioso/livro.pdf" },
   { title: "Fichas introdutórias", description: "Ofensivo, Defensor, Controlador e Suporte.", icon: "users", href: "/livros/impeto/Fichas_Introdutorias.pdf", download: true },
   { title: "Ficha de personagem", description: "Modelo universal para registrar atributos, perícias e habilidades.", icon: "users", href: null, download: true },
   { title: "Referência rápida", description: "Resumo de consulta das regras para acompanhar as sessões.", icon: "dice", href: "/livros/impeto/Referencia_Rapida.pdf", download: true },

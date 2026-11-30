@@ -1,3 +1,10 @@
+## v1.16.10 — Paginação dos leitores do Ímpeto
+
+- Inicia os capítulos numerados do livro principal à esquerda no modo duplo, sem alterar a ordem ou inserir páginas artificiais.
+- Remove a abertura redundante do capítulo 10 do leitor independente de O Farol Silencioso: capa e 29 páginas internas, com sumário, contador e marcadores ajustados.
+- Oculta as faixas laterais claras da capa da aventura apenas na exibição do leitor.
+- Mantém o PDF independente original de 31 páginas e o livro principal completo; revisão do PDF da aventura ainda pendente.
+
 ## v1.16.9 — Ilustrações e recursos do Ímpeto
 
 - Integra as quatro artes aprovadas: Universos do Ímpeto, Design do sistema, Escrita e documentação e Identidade editorial.

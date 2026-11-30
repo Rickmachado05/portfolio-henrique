@@ -4,75 +4,73 @@
   "subtitle": "Uma aventura introdutória de Ímpeto RPG",
   "edition": "Edição de playtest",
   "status": "Edição ilustrada de playtest",
-  "pages": 31,
+  "pages": 30,
   "chapters": [
     {
       "title": "Capa",
       "page": 1
     },
     {
-      "title": "Abertura",
+      "title": "Antes de começar",
       "page": 2
     },
     {
-      "title": "Antes de começar",
+      "title": "O início da jornada",
       "page": 3
     },
     {
-      "title": "O início da jornada",
+      "title": "A verdade sobre o farol",
       "page": 4
     },
     {
-      "title": "A verdade sobre o farol",
+      "title": "Personagens da aventura",
       "page": 5
     },
     {
-      "title": "Personagens da aventura",
+      "title": "Área 01 — Acampamento",
       "page": 6
     },
     {
-      "title": "Área 01 — Acampamento",
-      "page": 7
-    },
-    {
       "title": "Área 02 — Estrada",
-      "page": 9
+      "page": 8
     },
     {
       "title": "Área 03 — Travessia",
-      "page": 11
+      "page": 10
     },
     {
       "title": "Área 04 — Exterior",
-      "page": 13
+      "page": 12
     },
     {
       "title": "Área 05 — Interior",
-      "page": 15
+      "page": 14
     },
     {
       "title": "Área 06 — Câmara da Ruptura",
-      "page": 17
+      "page": 16
     },
     {
       "title": "Epílogo",
-      "page": 22
+      "page": 21
     },
     {
       "title": "Bestiário",
-      "page": 23
+      "page": 22
     },
     {
       "title": "Equipamentos",
-      "page": 26
+      "page": 25
     },
     {
       "title": "Fichas introdutórias",
-      "page": 27
+      "page": 26
     },
     {
       "title": "Adaptação",
-      "page": 31
+      "page": 30
     }
-  ]
+  ],
+  "removedPage": 2,
+  "pageRevision": 2
 }
