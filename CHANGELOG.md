@@ -1,3 +1,10 @@
+## v1.16.11 — Ficha universal de personagem
+
+- Adiciona a ficha universal em PDF preenchível (AcroForm) e uma versão econômica em escala de cinza para impressão, ambas com seis páginas em A4.
+- Inclui identidade, recursos, oito atributos, 16 perícias, orçamentos PA/PR/PT/PC/PX, vantagens, talentos, história, habilidades de combate, exploração, inventário e Marcos de Desenvolvimento.
+- Mantém todos os valores livres conforme a escala da campanha. Os espaços são modelos reproduzíveis, não limites obrigatórios; não há cálculo automático.
+- Ativa os dois downloads no card de ficha de personagem e inclui script de geração sem dependências externas.
+
 ## v1.16.10 — Paginação dos leitores do Ímpeto
 
 - Inicia os capítulos numerados do livro principal à esquerda no modo duplo, sem alterar a ordem ou inserir páginas artificiais.

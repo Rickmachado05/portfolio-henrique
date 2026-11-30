@@ -5,13 +5,13 @@ import type { IconName } from "@/components/Icons";
 export const impetoBook = manifest;
 export const impetoChapters = manifest.chapters.filter(chapter => /^\d+ · /.test(chapter.title));
 
-export type ImpetoResource = { title: string; description: string; icon: IconName; href: string | null; download?: boolean; pdfHref?: string };
+export type ImpetoResource = { title: string; description: string; icon: IconName; href: string | null; download?: boolean; pdfHref?: string; hrefLabel?: string; pdfLabel?: string };
 // Preencher href somente após adicionar e aprovar o arquivo correspondente.
 export const impetoResources: ImpetoResource[] = [
   { title: "Livro em PDF", description: "Edição ilustrada de playtest, com 132 páginas, para leitura offline ou impressão.", icon: "book", href: "/livros/impeto/livro.pdf", download: true },
   { title: "O Farol Silencioso", description: "Aventura introdutória ilustrada para 3 a 6 jogadores, com capa própria e quatro fichas fixas. Leitor online com 30 páginas; PDF com 31 páginas. Edição de playtest.", icon: "compass", href: "/livros/farol-silencioso/index.html", pdfHref: "/livros/farol-silencioso/livro.pdf" },
   { title: "Fichas introdutórias", description: "Ofensivo, Defensor, Controlador e Suporte.", icon: "users", href: "/livros/impeto/Fichas_Introdutorias.pdf", download: true },
-  { title: "Ficha de personagem", description: "Modelo universal para registrar atributos, perícias e habilidades.", icon: "users", href: null, download: true },
+  { title: "Ficha de personagem", description: "Modelo universal em branco, com seis páginas para registrar atributos, perícias, habilidades, equipamentos e evolução. Adaptável à sua campanha.", icon: "users", href: "/livros/impeto/Ficha_Universal_Preenchivel.pdf", download: true, hrefLabel: "PDF preenchível", pdfHref: "/livros/impeto/Ficha_Universal_Impressao.pdf", pdfLabel: "Versão para impressão" },
   { title: "Referência rápida", description: "Resumo de consulta das regras para acompanhar as sessões.", icon: "dice", href: "/livros/impeto/Referencia_Rapida.pdf", download: true },
   { title: "Materiais para mestres", description: "Recursos complementares para preparar campanhas e encontros.", icon: "spark", href: "/livros/impeto/Materiais_para_Mestres.pdf", download: true },
 ];

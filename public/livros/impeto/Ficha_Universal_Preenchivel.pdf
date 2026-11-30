@@ -1,0 +1,2670 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (pt-BR) /AcroForm 366 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 78 0 R 122 0 R 178 0 R 234 0 R 290 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 77 0 R /Annots [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R 56 0 R 58 0 R 60 0 R 62 0 R 64 0 R 66 0 R 68 0 R 70 0 R 72 0 R 74 0 R 76 0 R] >>
+endobj
+7 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (nome) /TU (Nome do personagem) /Rect [36 658.89 293.64 678.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 7 0 R >> /BS << /W 0 >> >>
+endobj
+9 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (jogador) /TU (Jogador) /Rect [301.64 658.89 559.28 678.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 9 0 R >> /BS << /W 0 >> >>
+endobj
+11 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (campanha) /TU (Campanha / universo) /Rect [36 616.89 293.64 636.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 11 0 R >> /BS << /W 0 >> >>
+endobj
+13 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (arquetipo) /TU (Arqu\351tipo \(opcional\)) /Rect [301.64 616.89 559.28 636.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 13 0 R >> /BS << /W 0 >> >>
+endobj
+15 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (conceito) /TU (Conceito / fun\347\343o) /Rect [36 574.89 293.64 594.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 15 0 R >> /BS << /W 0 >> >>
+endobj
+17 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (genero) /TU (G\352nero / pronomes \(opcional\)) /Rect [301.64 574.89 559.28 594.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 17 0 R >> /BS << /W 0 >> >>
+endobj
+19 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+20 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (hp_max) /TU (HP m\341ximo) /Rect [36 496.89 160.82 516.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 19 0 R >> /BS << /W 0 >> >>
+endobj
+21 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+22 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (hp_atual) /TU (HP atual) /Rect [168.82 496.89 293.64 516.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 21 0 R >> /BS << /W 0 >> >>
+endobj
+23 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+24 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (en_ref) /TU (Energia de refer\352ncia) /Rect [301.64 496.89 426.46 516.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 23 0 R >> /BS << /W 0 >> >>
+endobj
+25 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+26 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (en_atual) /TU (Energia atual) /Rect [434.46 496.89 559.28 516.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 25 0 R >> /BS << /W 0 >> >>
+endobj
+27 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+28 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (ca_base) /TU (CA Base) /Rect [36 454.89 160.82 474.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 27 0 R >> /BS << /W 0 >> >>
+endobj
+29 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+30 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (ca_efetiva) /TU (CA Efetiva) /Rect [168.82 454.89 293.64 474.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 29 0 R >> /BS << /W 0 >> >>
+endobj
+31 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+32 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (ataque) /TU (Ataque Base) /Rect [301.64 454.89 426.46 474.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 31 0 R >> /BS << /W 0 >> >>
+endobj
+33 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+34 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (regen) /TU (Regenera\347\343o) /Rect [434.46 454.89 559.28 474.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 33 0 R >> /BS << /W 0 >> >>
+endobj
+35 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+36 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (iniciativa) /TU (Iniciativa) /Rect [36 412.89 293.64 432.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 35 0 R >> /BS << /W 0 >> >>
+endobj
+37 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+38 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (condicao) /TU (Condi\347\365es / efeitos atuais) /Rect [301.64 412.89 559.28 432.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 37 0 R >> /BS << /W 0 >> >>
+endobj
+39 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+40 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (forca) /TU (For\347a) /Rect [36 317.89 160.82 337.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 39 0 R >> /BS << /W 0 >> >>
+endobj
+41 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+42 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (agilidade) /TU (Agilidade) /Rect [168.82 317.89 293.64 337.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 41 0 R >> /BS << /W 0 >> >>
+endobj
+43 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+44 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (destreza) /TU (Destreza) /Rect [301.64 317.89 426.46 337.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 43 0 R >> /BS << /W 0 >> >>
+endobj
+45 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+46 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (vigor) /TU (Vigor) /Rect [434.46 317.89 559.28 337.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 45 0 R >> /BS << /W 0 >> >>
+endobj
+47 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+48 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (intelecto) /TU (Intelecto) /Rect [36 275.89 160.82 295.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 47 0 R >> /BS << /W 0 >> >>
+endobj
+49 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+50 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (percepcao) /TU (Percep\347\343o) /Rect [168.82 275.89 293.64 295.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 49 0 R >> /BS << /W 0 >> >>
+endobj
+51 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+52 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (vontade) /TU (Vontade) /Rect [301.64 275.89 426.46 295.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 51 0 R >> /BS << /W 0 >> >>
+endobj
+53 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+54 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (presenca) /TU (Presen\347a) /Rect [434.46 275.89 559.28 295.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 53 0 R >> /BS << /W 0 >> >>
+endobj
+55 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+56 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pa) /TU (PA total / usado) /Rect [36 197.89 134.26 217.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 55 0 R >> /BS << /W 0 >> >>
+endobj
+57 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+58 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pr) /TU (PR total / usado) /Rect [142.26 197.89 240.51 217.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 57 0 R >> /BS << /W 0 >> >>
+endobj
+59 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+60 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pt) /TU (PT total / usado) /Rect [248.51 197.89 346.77 217.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 59 0 R >> /BS << /W 0 >> >>
+endobj
+61 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+62 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pc) /TU (PC total / usado) /Rect [354.77 197.89 453.02 217.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 61 0 R >> /BS << /W 0 >> >>
+endobj
+63 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+64 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (px) /TU (PX total / usado) /Rect [461.02 197.89 559.28 217.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 63 0 R >> /BS << /W 0 >> >>
+endobj
+65 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+66 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (teto_atrib) /TU (Base / teto na cria\347\343o) /Rect [36 155.89 205.09 175.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 65 0 R >> /BS << /W 0 >> >>
+endobj
+67 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+68 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (teto_pc) /TU (Teto PC ativa / passiva) /Rect [213.09 155.89 382.19 175.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 67 0 R >> /BS << /W 0 >> >>
+endobj
+69 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+70 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (teto_px) /TU (Teto PX por t\351cnica) /Rect [390.19 155.89 559.28 175.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 69 0 R >> /BS << /W 0 >> >>
+endobj
+71 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+72 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (espacos) /TU (Espa\347os ativos / passivos / explora\347\343o) /Rect [36 113.89 293.64 133.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 71 0 R >> /BS << /W 0 >> >>
+endobj
+73 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+74 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (modulos) /TU (M\363dulos opcionais / escala) /Rect [301.64 113.89 559.28 133.89] /P 6 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 73 0 R >> /BS << /W 0 >> >>
+endobj
+75 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 44] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+76 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (recursos_compra) /TU (Distribui\347\343o de PR e observa\347\365es da escala) /Rect [36 47.89 559.28 91.89] /P 6 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 75 0 R >> /BS << /W 0 >> >>
+endobj
+77 0 obj
+<<  /Length 6304 >>
+stream
+BT /F2 11 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.32 0.16 0.45 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 765.89 Tm (Identidade e recursos) Tj ET
+BT /F1 10 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 745.89 Tm (Registre os valores definidos pela sua campanha. Nenhum valor \351 obrigat\363rio.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.59 0.51 0.65 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.32 0.16 0.45 rg 1 0 0 1 529.28 19 Tm (1 / 6) Tj ET
+0.96 0.94 0.98 rg 36 700.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 707.89 Tm (01  IDENTIDADE) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 683.89 Tm (Nome do personagem) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 658.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 683.89 Tm (Jogador) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 658.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 641.89 Tm (Campanha / universo) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 616.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 641.89 Tm (Arqu\351tipo \(opcional\)) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 616.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 599.89 Tm (Conceito / fun\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 574.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 599.89 Tm (G\352nero / pronomes \(opcional\)) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 574.89 257.64 20 re S
+0.96 0.94 0.98 rg 36 539.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 539.89 m 559.28 539.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 546.89 Tm (02  RECURSOS) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 521.89 Tm (HP m\341ximo) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 168.82 521.89 Tm (HP atual) Tj ET
+0.59 0.51 0.65 RG 0.55 w 168.82 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 521.89 Tm (Energia de refer\352ncia) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 434.46 521.89 Tm (Energia atual) Tj ET
+0.59 0.51 0.65 RG 0.55 w 434.46 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 479.89 Tm (CA Base) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 168.82 479.89 Tm (CA Efetiva) Tj ET
+0.59 0.51 0.65 RG 0.55 w 168.82 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 479.89 Tm (Ataque Base) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 434.46 479.89 Tm (Regenera\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 434.46 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 437.89 Tm (Iniciativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 412.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 437.89 Tm (Condi\347\365es / efeitos atuais) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 412.89 257.64 20 re S
+BT /F1 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 398.89 Tm (Energia n\343o tem teto de ac\372mulo; a cura n\343o excede o HP m\341ximo.) Tj ET
+0.96 0.94 0.98 rg 36 360.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 360.89 m 559.28 360.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 367.89 Tm (03  ATRIBUTOS  \(1 A 20\)) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 342.89 Tm (For\347a) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 168.82 342.89 Tm (Agilidade) Tj ET
+0.59 0.51 0.65 RG 0.55 w 168.82 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 342.89 Tm (Destreza) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 434.46 342.89 Tm (Vigor) Tj ET
+0.59 0.51 0.65 RG 0.55 w 434.46 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 300.89 Tm (Intelecto) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 275.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 168.82 300.89 Tm (Percep\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 168.82 275.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 300.89 Tm (Vontade) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 275.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 434.46 300.89 Tm (Presen\347a) Tj ET
+0.59 0.51 0.65 RG 0.55 w 434.46 275.89 124.82 20 re S
+0.96 0.94 0.98 rg 36 240.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 240.89 m 559.28 240.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 247.89 Tm (04  OR\307AMENTOS DA CAMPANHA) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 222.89 Tm (PA total / usado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 222.89 Tm (PR total / usado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 222.89 Tm (PT total / usado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 222.89 Tm (PC total / usado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 222.89 Tm (PX total / usado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 180.89 Tm (Base / teto na cria\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 155.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 213.09 180.89 Tm (Teto PC ativa / passiva) Tj ET
+0.59 0.51 0.65 RG 0.55 w 213.09 155.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 390.19 180.89 Tm (Teto PX por t\351cnica) Tj ET
+0.59 0.51 0.65 RG 0.55 w 390.19 155.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 138.89 Tm (Espa\347os ativos / passivos / explora\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 113.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 138.89 Tm (M\363dulos opcionais / escala) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 113.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 96.89 Tm (Distribui\347\343o de PR e observa\347\365es da escala) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 47.89 523.28 44 re S
+
+endstream
+endobj
+78 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 121 0 R /Annots [80 0 R 82 0 R 84 0 R 86 0 R 88 0 R 90 0 R 92 0 R 94 0 R 96 0 R 98 0 R 100 0 R 102 0 R 104 0 R 106 0 R 108 0 R 110 0 R 112 0 R 114 0 R 116 0 R 118 0 R 120 0 R] >>
+endobj
+79 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+80 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_0) /TU () /Rect [228.64 658.89 293.64 668.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 79 0 R >> /BS << /W 0 >> >>
+endobj
+81 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+82 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_8) /TU () /Rect [494.28 658.89 559.28 668.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 81 0 R >> /BS << /W 0 >> >>
+endobj
+83 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+84 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_1) /TU () /Rect [228.64 633.89 293.64 643.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 83 0 R >> /BS << /W 0 >> >>
+endobj
+85 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+86 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_9) /TU () /Rect [494.28 633.89 559.28 643.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 85 0 R >> /BS << /W 0 >> >>
+endobj
+87 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+88 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_2) /TU () /Rect [228.64 608.89 293.64 618.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 87 0 R >> /BS << /W 0 >> >>
+endobj
+89 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+90 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_10) /TU () /Rect [494.28 608.89 559.28 618.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 89 0 R >> /BS << /W 0 >> >>
+endobj
+91 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+92 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_3) /TU () /Rect [228.64 583.89 293.64 593.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 91 0 R >> /BS << /W 0 >> >>
+endobj
+93 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+94 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_11) /TU () /Rect [494.28 583.89 559.28 593.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 93 0 R >> /BS << /W 0 >> >>
+endobj
+95 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+96 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_4) /TU () /Rect [228.64 558.89 293.64 568.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 95 0 R >> /BS << /W 0 >> >>
+endobj
+97 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+98 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_12) /TU () /Rect [494.28 558.89 559.28 568.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 97 0 R >> /BS << /W 0 >> >>
+endobj
+99 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+100 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_5) /TU () /Rect [228.64 533.89 293.64 543.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 99 0 R >> /BS << /W 0 >> >>
+endobj
+101 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+102 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_13) /TU () /Rect [494.28 533.89 559.28 543.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 101 0 R >> /BS << /W 0 >> >>
+endobj
+103 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+104 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_6) /TU () /Rect [228.64 508.89 293.64 518.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 103 0 R >> /BS << /W 0 >> >>
+endobj
+105 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+106 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_14) /TU () /Rect [494.28 508.89 559.28 518.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 105 0 R >> /BS << /W 0 >> >>
+endobj
+107 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+108 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_7) /TU () /Rect [228.64 483.89 293.64 493.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 107 0 R >> /BS << /W 0 >> >>
+endobj
+109 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 10] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+110 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (pericia_15) /TU () /Rect [494.28 483.89 559.28 493.89] /P 78 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 109 0 R >> /BS << /W 0 >> >>
+endobj
+111 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 42] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+112 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (vantagem) /TU (Vantagem e descri\347\343o / limites) /Rect [36 357.89 559.28 399.89] /P 78 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 111 0 R >> /BS << /W 0 >> >>
+endobj
+113 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 42] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+114 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (talento) /TU (Talento de arqu\351tipo e descri\347\343o / limites) /Rect [36 292.89 559.28 334.89] /P 78 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 113 0 R >> /BS << /W 0 >> >>
+endobj
+115 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 43] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+116 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (aparencia) /TU (Apar\352ncia / personalidade) /Rect [36 189.89 559.28 232.89] /P 78 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 115 0 R >> /BS << /W 0 >> >>
+endobj
+117 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 61] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+118 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (historia) /TU (Hist\363ria, objetivos e motiva\347\343o) /Rect [36 104.89 559.28 165.89] /P 78 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 117 0 R >> /BS << /W 0 >> >>
+endobj
+119 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 34] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+120 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (vinculos) /TU (V\355nculos, contatos e informa\347\365es importantes) /Rect [36 47.89 559.28 81.89] /P 78 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 119 0 R >> /BS << /W 0 >> >>
+endobj
+121 0 obj
+<<  /Length 5427 >>
+stream
+BT /F2 11 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.32 0.16 0.45 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 765.89 Tm (Per\355cias e hist\363ria) Tj ET
+BT /F1 10 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 745.89 Tm (Registre o treinamento, as capacidades narrativas e a identidade do personagem.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.59 0.51 0.65 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.32 0.16 0.45 rg 1 0 0 1 529.28 19 Tm (2 / 6) Tj ET
+0.96 0.94 0.98 rg 36 700.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 707.89 Tm (05  PER\315CIAS) Tj ET
+BT /F1 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 688.89 Tm (B\364nus de refer\352ncia experimental: n\343o treinado +0, treinado +2, especialista +4.) Tj ET
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 663.89 Tm (Atletismo) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 673.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 658.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 663.89 Tm (Conhecimento) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 673.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 658.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 638.89 Tm (Acrobacia) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 648.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 633.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 638.89 Tm (Engenharia) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 648.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 633.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 613.89 Tm (Furtividade) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 623.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 608.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 613.89 Tm (Medicina) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 623.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 608.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 588.89 Tm (Precis\343o Manual) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 598.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 583.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 588.89 Tm (Persuas\343o) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 598.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 583.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 563.89 Tm (Aten\347\343o) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 573.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 558.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 563.89 Tm (Engana\347\343o) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 573.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 558.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 538.89 Tm (Investiga\347\343o) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 548.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 533.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 538.89 Tm (Intimida\347\343o) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 548.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 533.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 513.89 Tm (Sobreviv\352ncia) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 523.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 508.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 513.89 Tm (Empatia) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 523.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 508.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 36 488.89 Tm (Condu\347\343o) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 228.64 498.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 228.64 483.89 65 10 re S
+BT /F2 9.5 Tf 0.17 0.10 0.23 rg 1 0 0 1 301.64 488.89 Tm (Lideran\347a) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 494.28 498.89 Tm () Tj ET
+0.59 0.51 0.65 RG 0.55 w 494.28 483.89 65 10 re S
+BT /F1 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 462.89 Tm (Anote o b\364nus e, quando necess\341rio, a especializa\347\343o narrativa.) Tj ET
+0.96 0.94 0.98 rg 36 422.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 422.89 m 559.28 422.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 429.89 Tm (06  VANTAGENS E TALENTOS \(SE UTILIZADOS\)) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 404.89 Tm (Vantagem e descri\347\343o / limites) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 357.89 523.28 42 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 339.89 Tm (Talento de arqu\351tipo e descri\347\343o / limites) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 292.89 523.28 42 re S
+0.96 0.94 0.98 rg 36 255.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 255.89 m 559.28 255.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 262.89 Tm (07  HIST\323RIA E PERSONALIDADE) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 237.89 Tm (Apar\352ncia / personalidade) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 189.89 523.28 43 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 170.89 Tm (Hist\363ria, objetivos e motiva\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 104.89 523.28 61 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 86.89 Tm (V\355nculos, contatos e informa\347\365es importantes) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 47.89 523.28 34 re S
+
+endstream
+endobj
+122 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 177 0 R /Annots [124 0 R 126 0 R 128 0 R 130 0 R 132 0 R 134 0 R 136 0 R 138 0 R 140 0 R 142 0 R 144 0 R 146 0 R 148 0 R 150 0 R 152 0 R 154 0 R 156 0 R 158 0 R 160 0 R 162 0 R 164 0 R 166 0 R 168 0 R 170 0 R 172 0 R 174 0 R 176 0 R] >>
+endobj
+123 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+124 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_nome) /TU (Nome) /Rect [36 663.89 293.64 680.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 123 0 R >> /BS << /W 0 >> >>
+endobj
+125 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+126 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 663.89 559.28 680.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 125 0 R >> /BS << /W 0 >> >>
+endobj
+127 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+128 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_pc) /TU (PC) /Rect [36 626.89 134.26 643.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 127 0 R >> /BS << /W 0 >> >>
+endobj
+129 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+130 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_px) /TU (PX) /Rect [142.26 626.89 240.51 643.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 129 0 R >> /BS << /W 0 >> >>
+endobj
+131 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+132 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_en) /TU (Energia por uso) /Rect [248.51 626.89 346.77 643.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 131 0 R >> /BS << /W 0 >> >>
+endobj
+133 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+134 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_alvos) /TU (Alvos / alcance) /Rect [354.77 626.89 453.02 643.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 133 0 R >> /BS << /W 0 >> >>
+endobj
+135 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+136 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_duracao) /TU (Dura\347\343o) /Rect [461.02 626.89 559.28 643.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 135 0 R >> /BS << /W 0 >> >>
+endobj
+137 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+138 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 568.89 559.28 606.89] /P 122 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 137 0 R >> /BS << /W 0 >> >>
+endobj
+139 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+140 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate1_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 511.89 559.28 548.89] /P 122 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 139 0 R >> /BS << /W 0 >> >>
+endobj
+141 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+142 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_nome) /TU (Nome) /Rect [36 439.89 293.64 456.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 141 0 R >> /BS << /W 0 >> >>
+endobj
+143 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+144 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 439.89 559.28 456.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 143 0 R >> /BS << /W 0 >> >>
+endobj
+145 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+146 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_pc) /TU (PC) /Rect [36 402.89 134.26 419.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 145 0 R >> /BS << /W 0 >> >>
+endobj
+147 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+148 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_px) /TU (PX) /Rect [142.26 402.89 240.51 419.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 147 0 R >> /BS << /W 0 >> >>
+endobj
+149 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+150 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_en) /TU (Energia por uso) /Rect [248.51 402.89 346.77 419.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 149 0 R >> /BS << /W 0 >> >>
+endobj
+151 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+152 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_alvos) /TU (Alvos / alcance) /Rect [354.77 402.89 453.02 419.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 151 0 R >> /BS << /W 0 >> >>
+endobj
+153 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+154 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_duracao) /TU (Dura\347\343o) /Rect [461.02 402.89 559.28 419.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 153 0 R >> /BS << /W 0 >> >>
+endobj
+155 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+156 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 344.89 559.28 382.89] /P 122 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 155 0 R >> /BS << /W 0 >> >>
+endobj
+157 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+158 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate2_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 287.89 559.28 324.89] /P 122 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 157 0 R >> /BS << /W 0 >> >>
+endobj
+159 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+160 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_nome) /TU (Nome) /Rect [36 215.89 293.64 232.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 159 0 R >> /BS << /W 0 >> >>
+endobj
+161 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+162 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 215.89 559.28 232.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 161 0 R >> /BS << /W 0 >> >>
+endobj
+163 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+164 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_pc) /TU (PC) /Rect [36 178.89 134.26 195.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 163 0 R >> /BS << /W 0 >> >>
+endobj
+165 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+166 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_px) /TU (PX) /Rect [142.26 178.89 240.51 195.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 165 0 R >> /BS << /W 0 >> >>
+endobj
+167 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+168 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_en) /TU (Energia por uso) /Rect [248.51 178.89 346.77 195.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 167 0 R >> /BS << /W 0 >> >>
+endobj
+169 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+170 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_alvos) /TU (Alvos / alcance) /Rect [354.77 178.89 453.02 195.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 169 0 R >> /BS << /W 0 >> >>
+endobj
+171 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+172 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_duracao) /TU (Dura\347\343o) /Rect [461.02 178.89 559.28 195.89] /P 122 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 171 0 R >> /BS << /W 0 >> >>
+endobj
+173 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+174 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 120.89 559.28 158.89] /P 122 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 173 0 R >> /BS << /W 0 >> >>
+endobj
+175 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+176 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate3_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 63.89 559.28 100.89] /P 122 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 175 0 R >> /BS << /W 0 >> >>
+endobj
+177 0 obj
+<<  /Length 4993 >>
+stream
+BT /F2 11 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.32 0.16 0.45 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 765.89 Tm (Habilidades de combate) Tj ET
+BT /F1 10 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 745.89 Tm (Modelo de tr\352s registros. Use apenas os espa\347os definidos pelo mestre.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.59 0.51 0.65 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.32 0.16 0.45 rg 1 0 0 1 529.28 19 Tm (3 / 6) Tj ET
+0.96 0.94 0.98 rg 36 700.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 707.89 Tm (HABILIDADE  1) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 685.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 685.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 648.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 648.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 648.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 648.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 648.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 611.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 568.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 553.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 511.89 523.28 37 re S
+0.96 0.94 0.98 rg 36 476.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 476.89 m 559.28 476.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 483.89 Tm (HABILIDADE  2) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 461.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 461.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 424.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 424.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 424.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 424.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 424.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 387.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 344.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 329.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 287.89 523.28 37 re S
+0.96 0.94 0.98 rg 36 252.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 252.89 m 559.28 252.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 259.89 Tm (HABILIDADE  3) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 237.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 237.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 200.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 200.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 200.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 200.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 200.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 163.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 120.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 105.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 63.89 523.28 37 re S
+
+endstream
+endobj
+178 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 233 0 R /Annots [180 0 R 182 0 R 184 0 R 186 0 R 188 0 R 190 0 R 192 0 R 194 0 R 196 0 R 198 0 R 200 0 R 202 0 R 204 0 R 206 0 R 208 0 R 210 0 R 212 0 R 214 0 R 216 0 R 218 0 R 220 0 R 222 0 R 224 0 R 226 0 R 228 0 R 230 0 R 232 0 R] >>
+endobj
+179 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+180 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_nome) /TU (Nome) /Rect [36 663.89 293.64 680.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 179 0 R >> /BS << /W 0 >> >>
+endobj
+181 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+182 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 663.89 559.28 680.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 181 0 R >> /BS << /W 0 >> >>
+endobj
+183 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+184 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_pc) /TU (PC) /Rect [36 626.89 134.26 643.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 183 0 R >> /BS << /W 0 >> >>
+endobj
+185 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+186 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_px) /TU (PX) /Rect [142.26 626.89 240.51 643.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 185 0 R >> /BS << /W 0 >> >>
+endobj
+187 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+188 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_en) /TU (Energia por uso) /Rect [248.51 626.89 346.77 643.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 187 0 R >> /BS << /W 0 >> >>
+endobj
+189 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+190 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_alvos) /TU (Alvos / alcance) /Rect [354.77 626.89 453.02 643.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 189 0 R >> /BS << /W 0 >> >>
+endobj
+191 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+192 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_duracao) /TU (Dura\347\343o) /Rect [461.02 626.89 559.28 643.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 191 0 R >> /BS << /W 0 >> >>
+endobj
+193 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+194 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 568.89 559.28 606.89] /P 178 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 193 0 R >> /BS << /W 0 >> >>
+endobj
+195 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+196 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate4_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 511.89 559.28 548.89] /P 178 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 195 0 R >> /BS << /W 0 >> >>
+endobj
+197 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+198 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_nome) /TU (Nome) /Rect [36 439.89 293.64 456.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 197 0 R >> /BS << /W 0 >> >>
+endobj
+199 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+200 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 439.89 559.28 456.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 199 0 R >> /BS << /W 0 >> >>
+endobj
+201 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+202 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_pc) /TU (PC) /Rect [36 402.89 134.26 419.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 201 0 R >> /BS << /W 0 >> >>
+endobj
+203 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+204 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_px) /TU (PX) /Rect [142.26 402.89 240.51 419.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 203 0 R >> /BS << /W 0 >> >>
+endobj
+205 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+206 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_en) /TU (Energia por uso) /Rect [248.51 402.89 346.77 419.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 205 0 R >> /BS << /W 0 >> >>
+endobj
+207 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+208 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_alvos) /TU (Alvos / alcance) /Rect [354.77 402.89 453.02 419.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 207 0 R >> /BS << /W 0 >> >>
+endobj
+209 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+210 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_duracao) /TU (Dura\347\343o) /Rect [461.02 402.89 559.28 419.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 209 0 R >> /BS << /W 0 >> >>
+endobj
+211 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+212 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 344.89 559.28 382.89] /P 178 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 211 0 R >> /BS << /W 0 >> >>
+endobj
+213 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+214 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate5_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 287.89 559.28 324.89] /P 178 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 213 0 R >> /BS << /W 0 >> >>
+endobj
+215 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+216 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_nome) /TU (Nome) /Rect [36 215.89 293.64 232.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 215 0 R >> /BS << /W 0 >> >>
+endobj
+217 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+218 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 215.89 559.28 232.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 217 0 R >> /BS << /W 0 >> >>
+endobj
+219 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+220 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_pc) /TU (PC) /Rect [36 178.89 134.26 195.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 219 0 R >> /BS << /W 0 >> >>
+endobj
+221 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+222 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_px) /TU (PX) /Rect [142.26 178.89 240.51 195.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 221 0 R >> /BS << /W 0 >> >>
+endobj
+223 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+224 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_en) /TU (Energia por uso) /Rect [248.51 178.89 346.77 195.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 223 0 R >> /BS << /W 0 >> >>
+endobj
+225 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+226 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_alvos) /TU (Alvos / alcance) /Rect [354.77 178.89 453.02 195.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 225 0 R >> /BS << /W 0 >> >>
+endobj
+227 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+228 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_duracao) /TU (Dura\347\343o) /Rect [461.02 178.89 559.28 195.89] /P 178 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 227 0 R >> /BS << /W 0 >> >>
+endobj
+229 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+230 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 120.89 559.28 158.89] /P 178 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 229 0 R >> /BS << /W 0 >> >>
+endobj
+231 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+232 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (combate6_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 63.89 559.28 100.89] /P 178 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 231 0 R >> /BS << /W 0 >> >>
+endobj
+233 0 obj
+<<  /Length 5006 >>
+stream
+BT /F2 11 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.32 0.16 0.45 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 765.89 Tm (Combate e passivas) Tj ET
+BT /F1 10 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 745.89 Tm (Registre t\351cnicas ativas, rea\347\365es ou passivas conforme a configura\347\343o da mesa.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.59 0.51 0.65 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.32 0.16 0.45 rg 1 0 0 1 529.28 19 Tm (4 / 6) Tj ET
+0.96 0.94 0.98 rg 36 700.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 707.89 Tm (HABILIDADE  4) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 685.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 685.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 648.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 648.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 648.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 648.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 648.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 611.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 568.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 553.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 511.89 523.28 37 re S
+0.96 0.94 0.98 rg 36 476.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 476.89 m 559.28 476.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 483.89 Tm (HABILIDADE  5) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 461.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 461.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 424.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 424.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 424.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 424.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 424.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 387.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 344.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 329.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 287.89 523.28 37 re S
+0.96 0.94 0.98 rg 36 252.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 252.89 m 559.28 252.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 259.89 Tm (HABILIDADE  6) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 237.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 237.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 200.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 200.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 200.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 200.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 200.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 163.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 120.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 105.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 63.89 523.28 37 re S
+
+endstream
+endobj
+234 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 289 0 R /Annots [236 0 R 238 0 R 240 0 R 242 0 R 244 0 R 246 0 R 248 0 R 250 0 R 252 0 R 254 0 R 256 0 R 258 0 R 260 0 R 262 0 R 264 0 R 266 0 R 268 0 R 270 0 R 272 0 R 274 0 R 276 0 R 278 0 R 280 0 R 282 0 R 284 0 R 286 0 R 288 0 R] >>
+endobj
+235 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+236 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_nome) /TU (Nome) /Rect [36 663.89 293.64 680.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 235 0 R >> /BS << /W 0 >> >>
+endobj
+237 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+238 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 663.89 559.28 680.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 237 0 R >> /BS << /W 0 >> >>
+endobj
+239 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+240 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_pc) /TU (PC) /Rect [36 626.89 134.26 643.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 239 0 R >> /BS << /W 0 >> >>
+endobj
+241 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+242 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_px) /TU (PX) /Rect [142.26 626.89 240.51 643.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 241 0 R >> /BS << /W 0 >> >>
+endobj
+243 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+244 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_en) /TU (Energia por uso) /Rect [248.51 626.89 346.77 643.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 243 0 R >> /BS << /W 0 >> >>
+endobj
+245 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+246 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_alvos) /TU (Alvos / alcance) /Rect [354.77 626.89 453.02 643.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 245 0 R >> /BS << /W 0 >> >>
+endobj
+247 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+248 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_duracao) /TU (Dura\347\343o) /Rect [461.02 626.89 559.28 643.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 247 0 R >> /BS << /W 0 >> >>
+endobj
+249 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+250 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 568.89 559.28 606.89] /P 234 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 249 0 R >> /BS << /W 0 >> >>
+endobj
+251 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+252 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao1_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 511.89 559.28 548.89] /P 234 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 251 0 R >> /BS << /W 0 >> >>
+endobj
+253 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+254 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_nome) /TU (Nome) /Rect [36 439.89 293.64 456.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 253 0 R >> /BS << /W 0 >> >>
+endobj
+255 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+256 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 439.89 559.28 456.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 255 0 R >> /BS << /W 0 >> >>
+endobj
+257 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+258 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_pc) /TU (PC) /Rect [36 402.89 134.26 419.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 257 0 R >> /BS << /W 0 >> >>
+endobj
+259 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+260 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_px) /TU (PX) /Rect [142.26 402.89 240.51 419.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 259 0 R >> /BS << /W 0 >> >>
+endobj
+261 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+262 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_en) /TU (Energia por uso) /Rect [248.51 402.89 346.77 419.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 261 0 R >> /BS << /W 0 >> >>
+endobj
+263 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+264 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_alvos) /TU (Alvos / alcance) /Rect [354.77 402.89 453.02 419.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 263 0 R >> /BS << /W 0 >> >>
+endobj
+265 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+266 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_duracao) /TU (Dura\347\343o) /Rect [461.02 402.89 559.28 419.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 265 0 R >> /BS << /W 0 >> >>
+endobj
+267 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+268 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 344.89 559.28 382.89] /P 234 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 267 0 R >> /BS << /W 0 >> >>
+endobj
+269 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+270 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao2_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 287.89 559.28 324.89] /P 234 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 269 0 R >> /BS << /W 0 >> >>
+endobj
+271 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+272 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_nome) /TU (Nome) /Rect [36 215.89 293.64 232.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 271 0 R >> /BS << /W 0 >> >>
+endobj
+273 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+274 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_tipo) /TU (Tipo / categoria / ativa\347\343o) /Rect [301.64 215.89 559.28 232.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 273 0 R >> /BS << /W 0 >> >>
+endobj
+275 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+276 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_pc) /TU (PC) /Rect [36 178.89 134.26 195.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 275 0 R >> /BS << /W 0 >> >>
+endobj
+277 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+278 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_px) /TU (PX) /Rect [142.26 178.89 240.51 195.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 277 0 R >> /BS << /W 0 >> >>
+endobj
+279 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+280 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_en) /TU (Energia por uso) /Rect [248.51 178.89 346.77 195.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 279 0 R >> /BS << /W 0 >> >>
+endobj
+281 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+282 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_alvos) /TU (Alvos / alcance) /Rect [354.77 178.89 453.02 195.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 281 0 R >> /BS << /W 0 >> >>
+endobj
+283 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 98.26 17] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+284 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_duracao) /TU (Dura\347\343o) /Rect [461.02 178.89 559.28 195.89] /P 234 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 283 0 R >> /BS << /W 0 >> >>
+endobj
+285 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 38] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+286 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_efeitos) /TU (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) /Rect [36 120.89 559.28 158.89] /P 234 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 285 0 R >> /BS << /W 0 >> >>
+endobj
+287 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 37] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+288 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (exploracao3_limites) /TU (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) /Rect [36 63.89 559.28 100.89] /P 234 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 287 0 R >> /BS << /W 0 >> >>
+endobj
+289 0 obj
+<<  /Length 5011 >>
+stream
+BT /F2 11 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.32 0.16 0.45 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 765.89 Tm (T\351cnicas de explora\347\343o) Tj ET
+BT /F1 10 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 745.89 Tm (Or\347amento PX independente de PC. T\351cnicas h\355bridas registram os dois custos.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.59 0.51 0.65 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.32 0.16 0.45 rg 1 0 0 1 529.28 19 Tm (5 / 6) Tj ET
+0.96 0.94 0.98 rg 36 700.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 707.89 Tm (T\311CNICA  1) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 685.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 685.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 648.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 648.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 648.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 648.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 648.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 611.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 568.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 553.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 511.89 523.28 37 re S
+0.96 0.94 0.98 rg 36 476.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 476.89 m 559.28 476.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 483.89 Tm (T\311CNICA  2) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 461.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 461.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 424.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 424.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 424.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 424.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 424.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 387.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 344.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 329.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 287.89 523.28 37 re S
+0.96 0.94 0.98 rg 36 252.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 252.89 m 559.28 252.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 259.89 Tm (T\311CNICA  3) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 237.89 Tm (Nome) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 237.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 200.89 Tm (PC) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 142.26 200.89 Tm (PX) Tj ET
+0.59 0.51 0.65 RG 0.55 w 142.26 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 248.51 200.89 Tm (Energia por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 248.51 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 354.77 200.89 Tm (Alvos / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 354.77 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 461.02 200.89 Tm (Dura\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 461.02 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 163.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 120.89 523.28 38 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 105.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 63.89 523.28 37 re S
+
+endstream
+endobj
+290 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 365 0 R /Annots [292 0 R 294 0 R 296 0 R 298 0 R 300 0 R 302 0 R 304 0 R 306 0 R 308 0 R 310 0 R 312 0 R 314 0 R 316 0 R 318 0 R 320 0 R 322 0 R 324 0 R 326 0 R 328 0 R 330 0 R 332 0 R 334 0 R 336 0 R 338 0 R 340 0 R 342 0 R 344 0 R 346 0 R 348 0 R 350 0 R 352 0 R 354 0 R 356 0 R 358 0 R 360 0 R 362 0 R 364 0 R] >>
+endobj
+291 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 127 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+292 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item0_nome) /TU (Item) /Rect [36 663.89 163 679.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 291 0 R >> /BS << /W 0 >> >>
+endobj
+293 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+294 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item0_cat) /TU (Categoria) /Rect [171 663.89 236 679.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 293 0 R >> /BS << /W 0 >> >>
+endobj
+295 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 49 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+296 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item0_qtd) /TU (Qtd.) /Rect [244 663.89 293 679.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 295 0 R >> /BS << /W 0 >> >>
+endobj
+297 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 258.28 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+298 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item0_local) /TU (Portador / localiza\347\343o / descri\347\343o) /Rect [301 663.89 559.28 679.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 297 0 R >> /BS << /W 0 >> >>
+endobj
+299 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 127 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+300 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item1_nome) /TU (Item) /Rect [36 628.89 163 644.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 299 0 R >> /BS << /W 0 >> >>
+endobj
+301 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+302 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item1_cat) /TU (Categoria) /Rect [171 628.89 236 644.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 301 0 R >> /BS << /W 0 >> >>
+endobj
+303 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 49 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+304 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item1_qtd) /TU (Qtd.) /Rect [244 628.89 293 644.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 303 0 R >> /BS << /W 0 >> >>
+endobj
+305 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 258.28 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+306 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item1_local) /TU (Portador / localiza\347\343o / descri\347\343o) /Rect [301 628.89 559.28 644.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 305 0 R >> /BS << /W 0 >> >>
+endobj
+307 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 127 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+308 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item2_nome) /TU (Item) /Rect [36 593.89 163 609.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 307 0 R >> /BS << /W 0 >> >>
+endobj
+309 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+310 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item2_cat) /TU (Categoria) /Rect [171 593.89 236 609.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 309 0 R >> /BS << /W 0 >> >>
+endobj
+311 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 49 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+312 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item2_qtd) /TU (Qtd.) /Rect [244 593.89 293 609.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 311 0 R >> /BS << /W 0 >> >>
+endobj
+313 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 258.28 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+314 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item2_local) /TU (Portador / localiza\347\343o / descri\347\343o) /Rect [301 593.89 559.28 609.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 313 0 R >> /BS << /W 0 >> >>
+endobj
+315 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 127 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+316 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item3_nome) /TU (Item) /Rect [36 558.89 163 574.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 315 0 R >> /BS << /W 0 >> >>
+endobj
+317 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+318 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item3_cat) /TU (Categoria) /Rect [171 558.89 236 574.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 317 0 R >> /BS << /W 0 >> >>
+endobj
+319 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 49 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+320 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item3_qtd) /TU (Qtd.) /Rect [244 558.89 293 574.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 319 0 R >> /BS << /W 0 >> >>
+endobj
+321 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 258.28 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+322 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item3_local) /TU (Portador / localiza\347\343o / descri\347\343o) /Rect [301 558.89 559.28 574.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 321 0 R >> /BS << /W 0 >> >>
+endobj
+323 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 127 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+324 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item4_nome) /TU (Item) /Rect [36 523.89 163 539.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 323 0 R >> /BS << /W 0 >> >>
+endobj
+325 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 65 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+326 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item4_cat) /TU (Categoria) /Rect [171 523.89 236 539.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 325 0 R >> /BS << /W 0 >> >>
+endobj
+327 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 49 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+328 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item4_qtd) /TU (Qtd.) /Rect [244 523.89 293 539.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 327 0 R >> /BS << /W 0 >> >>
+endobj
+329 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 258.28 16] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+330 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (item4_local) /TU (Portador / localiza\347\343o / descri\347\343o) /Rect [301 523.89 559.28 539.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 329 0 R >> /BS << /W 0 >> >>
+endobj
+331 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+332 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (esp_item) /TU (Nome do item) /Rect [36 445.89 293.64 465.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 331 0 R >> /BS << /W 0 >> >>
+endobj
+333 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 257.64 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+334 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (esp_categoria) /TU (Categoria / quantidade / cargas) /Rect [301.64 445.89 559.28 465.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 333 0 R >> /BS << /W 0 >> >>
+endobj
+335 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+336 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (esp_pc) /TU (PE-C) /Rect [36 403.89 160.82 423.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 335 0 R >> /BS << /W 0 >> >>
+endobj
+337 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+338 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (esp_px) /TU (PE-X) /Rect [168.82 403.89 293.64 423.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 337 0 R >> /BS << /W 0 >> >>
+endobj
+339 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+340 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (esp_en) /TU (Energia / cargas por uso) /Rect [301.64 403.89 426.46 423.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 339 0 R >> /BS << /W 0 >> >>
+endobj
+341 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 124.82 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+342 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (esp_duracao) /TU (Dura\347\343o / alcance) /Rect [434.46 403.89 559.28 423.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 341 0 R >> /BS << /W 0 >> >>
+endobj
+343 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 58] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+344 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (esp_efeitos) /TU (Efeito, ativa\347\343o, gatilho, recarga, limita\347\365es e contrajogo) /Rect [36 323.89 559.28 381.89] /P 290 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 343 0 R >> /BS << /W 0 >> >>
+endobj
+345 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+346 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco0_nome) /TU (Marco / data) /Rect [36 228.89 205.09 248.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 345 0 R >> /BS << /W 0 >> >>
+endobj
+347 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+348 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco0_pontos) /TU (Or\347amento liberado) /Rect [213.09 228.89 382.19 248.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 347 0 R >> /BS << /W 0 >> >>
+endobj
+349 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+350 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco0_melhoria) /TU (Melhoria registrada) /Rect [390.19 228.89 559.28 248.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 349 0 R >> /BS << /W 0 >> >>
+endobj
+351 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+352 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco1_nome) /TU (Marco / data) /Rect [36 186.89 205.09 206.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 351 0 R >> /BS << /W 0 >> >>
+endobj
+353 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+354 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco1_pontos) /TU (Or\347amento liberado) /Rect [213.09 186.89 382.19 206.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 353 0 R >> /BS << /W 0 >> >>
+endobj
+355 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+356 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco1_melhoria) /TU (Melhoria registrada) /Rect [390.19 186.89 559.28 206.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 355 0 R >> /BS << /W 0 >> >>
+endobj
+357 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+358 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco2_nome) /TU (Marco / data) /Rect [36 144.89 205.09 164.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 357 0 R >> /BS << /W 0 >> >>
+endobj
+359 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+360 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco2_pontos) /TU (Or\347amento liberado) /Rect [213.09 144.89 382.19 164.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 359 0 R >> /BS << /W 0 >> >>
+endobj
+361 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 169.09 20] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+362 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (marco2_melhoria) /TU (Melhoria registrada) /Rect [390.19 144.89 559.28 164.89] /P 290 0 R /F 4 /Ff 0 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 361 0 R >> /BS << /W 0 >> >>
+endobj
+363 0 obj
+<< /Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 523.28 70] /Resources << >> /Length 4 >>
+stream
+q Q
+
+endstream
+endobj
+364 0 obj
+<< /Type /Annot /Subtype /Widget /FT /Tx /T (notas) /TU (Anota\347\365es, acordos e pr\363ximas revis\365es) /Rect [36 47.89 559.28 117.89] /P 290 0 R /F 4 /Ff 4096 /V () /DV () /DA (/Helv 10 Tf 0 g) /AP << /N 363 0 R >> /BS << /W 0 >> >>
+endobj
+365 0 obj
+<<  /Length 6326 >>
+stream
+BT /F2 11 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.32 0.16 0.45 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.32 0.16 0.45 rg 1 0 0 1 36 765.89 Tm (Invent\341rio e evolu\347\343o) Tj ET
+BT /F1 10 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 745.89 Tm (Registre equipamentos, cargas, efeitos de itens e Marcos de Desenvolvimento.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.59 0.51 0.65 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.32 0.16 0.45 rg 1 0 0 1 529.28 19 Tm (6 / 6) Tj ET
+0.96 0.94 0.98 rg 36 700.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 707.89 Tm (08  INVENT\301RIO) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 684.89 Tm (Item) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 663.89 127 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 171 684.89 Tm (Categoria) Tj ET
+0.59 0.51 0.65 RG 0.55 w 171 663.89 65 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 244 684.89 Tm (Qtd.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 244 663.89 49 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301 684.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301 663.89 258.28 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 649.89 Tm (Item) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 628.89 127 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 171 649.89 Tm (Categoria) Tj ET
+0.59 0.51 0.65 RG 0.55 w 171 628.89 65 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 244 649.89 Tm (Qtd.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 244 628.89 49 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301 649.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301 628.89 258.28 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 614.89 Tm (Item) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 593.89 127 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 171 614.89 Tm (Categoria) Tj ET
+0.59 0.51 0.65 RG 0.55 w 171 593.89 65 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 244 614.89 Tm (Qtd.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 244 593.89 49 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301 614.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301 593.89 258.28 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 579.89 Tm (Item) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 558.89 127 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 171 579.89 Tm (Categoria) Tj ET
+0.59 0.51 0.65 RG 0.55 w 171 558.89 65 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 244 579.89 Tm (Qtd.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 244 558.89 49 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301 579.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301 558.89 258.28 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 544.89 Tm (Item) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 523.89 127 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 171 544.89 Tm (Categoria) Tj ET
+0.59 0.51 0.65 RG 0.55 w 171 523.89 65 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 244 544.89 Tm (Qtd.) Tj ET
+0.59 0.51 0.65 RG 0.55 w 244 523.89 49 16 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301 544.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301 523.89 258.28 16 re S
+0.96 0.94 0.98 rg 36 486.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 486.89 m 559.28 486.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 493.89 Tm (09  ITENS ESPECIALIZADOS \(SE UTILIZADOS\)) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 470.89 Tm (Nome do item) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 445.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 470.89 Tm (Categoria / quantidade / cargas) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 445.89 257.64 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 428.89 Tm (PE-C) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 168.82 428.89 Tm (PE-X) Tj ET
+0.59 0.51 0.65 RG 0.55 w 168.82 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 301.64 428.89 Tm (Energia / cargas por uso) Tj ET
+0.59 0.51 0.65 RG 0.55 w 301.64 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 434.46 428.89 Tm (Dura\347\343o / alcance) Tj ET
+0.59 0.51 0.65 RG 0.55 w 434.46 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 386.89 Tm (Efeito, ativa\347\343o, gatilho, recarga, limita\347\365es e contrajogo) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 323.89 523.28 58 re S
+BT /F1 9 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 307.89 Tm (PE mede a pot\352ncia do item; n\343o \351 moeda nem or\347amento do personagem.) Tj ET
+0.96 0.94 0.98 rg 36 269.89 523.28 22 re f
+0.32 0.16 0.45 RG 0.65 w 36 269.89 m 559.28 269.89 l S
+BT /F2 10.5 Tf 0.32 0.16 0.45 rg 1 0 0 1 43 276.89 Tm (10  MARCOS DE DESENVOLVIMENTO) Tj ET
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 253.89 Tm (Marco / data) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 228.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 213.09 253.89 Tm (Or\347amento liberado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 213.09 228.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 390.19 253.89 Tm (Melhoria registrada) Tj ET
+0.59 0.51 0.65 RG 0.55 w 390.19 228.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 211.89 Tm (Marco / data) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 186.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 213.09 211.89 Tm (Or\347amento liberado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 213.09 186.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 390.19 211.89 Tm (Melhoria registrada) Tj ET
+0.59 0.51 0.65 RG 0.55 w 390.19 186.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 169.89 Tm (Marco / data) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 144.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 213.09 169.89 Tm (Or\347amento liberado) Tj ET
+0.59 0.51 0.65 RG 0.55 w 213.09 144.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 390.19 169.89 Tm (Melhoria registrada) Tj ET
+0.59 0.51 0.65 RG 0.55 w 390.19 144.89 169.09 20 re S
+BT /F2 8.8 Tf 0.33 0.27 0.38 rg 1 0 0 1 36 122.89 Tm (Anota\347\365es, acordos e pr\363ximas revis\365es) Tj ET
+0.59 0.51 0.65 RG 0.55 w 36 47.89 523.28 70 re S
+
+endstream
+endobj
+366 0 obj
+<< /Fields [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R 44 0 R 46 0 R 48 0 R 50 0 R 52 0 R 54 0 R 56 0 R 58 0 R 60 0 R 62 0 R 64 0 R 66 0 R 68 0 R 70 0 R 72 0 R 74 0 R 76 0 R 80 0 R 82 0 R 84 0 R 86 0 R 88 0 R 90 0 R 92 0 R 94 0 R 96 0 R 98 0 R 100 0 R 102 0 R 104 0 R 106 0 R 108 0 R 110 0 R 112 0 R 114 0 R 116 0 R 118 0 R 120 0 R 124 0 R 126 0 R 128 0 R 130 0 R 132 0 R 134 0 R 136 0 R 138 0 R 140 0 R 142 0 R 144 0 R 146 0 R 148 0 R 150 0 R 152 0 R 154 0 R 156 0 R 158 0 R 160 0 R 162 0 R 164 0 R 166 0 R 168 0 R 170 0 R 172 0 R 174 0 R 176 0 R 180 0 R 182 0 R 184 0 R 186 0 R 188 0 R 190 0 R 192 0 R 194 0 R 196 0 R 198 0 R 200 0 R 202 0 R 204 0 R 206 0 R 208 0 R 210 0 R 212 0 R 214 0 R 216 0 R 218 0 R 220 0 R 222 0 R 224 0 R 226 0 R 228 0 R 230 0 R 232 0 R 236 0 R 238 0 R 240 0 R 242 0 R 244 0 R 246 0 R 248 0 R 250 0 R 252 0 R 254 0 R 256 0 R 258 0 R 260 0 R 262 0 R 264 0 R 266 0 R 268 0 R 270 0 R 272 0 R 274 0 R 276 0 R 278 0 R 280 0 R 282 0 R 284 0 R 286 0 R 288 0 R 292 0 R 294 0 R 296 0 R 298 0 R 300 0 R 302 0 R 304 0 R 306 0 R 308 0 R 310 0 R 312 0 R 314 0 R 316 0 R 318 0 R 320 0 R 322 0 R 324 0 R 326 0 R 328 0 R 330 0 R 332 0 R 334 0 R 336 0 R 338 0 R 340 0 R 342 0 R 344 0 R 346 0 R 348 0 R 350 0 R 352 0 R 354 0 R 356 0 R 358 0 R 360 0 R 362 0 R 364 0 R] /NeedAppearances true /DA (/Helv 10 Tf 0 g) /DR << /Font << /Helv 3 0 R >> >> >>
+endobj
+367 0 obj
+<< /Title (\315mpeto RPG 1.0 - Ficha universal de personagem) /Author (Henrique Machado Souza) /Subject (Ficha preench\355vel digital) >>
+endobj
+xref
+0 368
+0000000000 65535 f 
+0000000009 00000 n 
+0000000090 00000 n 
+0000000186 00000 n 
+0000000283 00000 n 
+0000000385 00000 n 
+0000000483 00000 n 
+0000000890 00000 n 
+0000001024 00000 n 
+0000001239 00000 n 
+0000001373 00000 n 
+0000001585 00000 n 
+0000001720 00000 n 
+0000001942 00000 n 
+0000002077 00000 n 
+0000002310 00000 n 
+0000002445 00000 n 
+0000002671 00000 n 
+0000002806 00000 n 
+0000003044 00000 n 
+0000003179 00000 n 
+0000003392 00000 n 
+0000003527 00000 n 
+0000003742 00000 n 
+0000003877 00000 n 
+0000004106 00000 n 
+0000004241 00000 n 
+0000004461 00000 n 
+0000004596 00000 n 
+0000004805 00000 n 
+0000004940 00000 n 
+0000005159 00000 n 
+0000005294 00000 n 
+0000005510 00000 n 
+0000005645 00000 n 
+0000005866 00000 n 
+0000006001 00000 n 
+0000006216 00000 n 
+0000006351 00000 n 
+0000006590 00000 n 
+0000006725 00000 n 
+0000006933 00000 n 
+0000007068 00000 n 
+0000007285 00000 n 
+0000007420 00000 n 
+0000007635 00000 n 
+0000007770 00000 n 
+0000007979 00000 n 
+0000008114 00000 n 
+0000008327 00000 n 
+0000008462 00000 n 
+0000008685 00000 n 
+0000008820 00000 n 
+0000009033 00000 n 
+0000009168 00000 n 
+0000009386 00000 n 
+0000009520 00000 n 
+0000009733 00000 n 
+0000009867 00000 n 
+0000010084 00000 n 
+0000010218 00000 n 
+0000010435 00000 n 
+0000010569 00000 n 
+0000010786 00000 n 
+0000010920 00000 n 
+0000011137 00000 n 
+0000011272 00000 n 
+0000011505 00000 n 
+0000011640 00000 n 
+0000011869 00000 n 
+0000012004 00000 n 
+0000012232 00000 n 
+0000012367 00000 n 
+0000012616 00000 n 
+0000012751 00000 n 
+0000012986 00000 n 
+0000013121 00000 n 
+0000013386 00000 n 
+0000019744 00000 n 
+0000020067 00000 n 
+0000020198 00000 n 
+0000020407 00000 n 
+0000020538 00000 n 
+0000020747 00000 n 
+0000020878 00000 n 
+0000021087 00000 n 
+0000021218 00000 n 
+0000021427 00000 n 
+0000021558 00000 n 
+0000021767 00000 n 
+0000021898 00000 n 
+0000022108 00000 n 
+0000022239 00000 n 
+0000022448 00000 n 
+0000022579 00000 n 
+0000022789 00000 n 
+0000022920 00000 n 
+0000023129 00000 n 
+0000023260 00000 n 
+0000023470 00000 n 
+0000023601 00000 n 
+0000023811 00000 n 
+0000023943 00000 n 
+0000024155 00000 n 
+0000024287 00000 n 
+0000024498 00000 n 
+0000024630 00000 n 
+0000024842 00000 n 
+0000024974 00000 n 
+0000025185 00000 n 
+0000025317 00000 n 
+0000025529 00000 n 
+0000025665 00000 n 
+0000025910 00000 n 
+0000026046 00000 n 
+0000026305 00000 n 
+0000026441 00000 n 
+0000026679 00000 n 
+0000026815 00000 n 
+0000027064 00000 n 
+0000027200 00000 n 
+0000027460 00000 n 
+0000032942 00000 n 
+0000033324 00000 n 
+0000033460 00000 n 
+0000033676 00000 n 
+0000033812 00000 n 
+0000034061 00000 n 
+0000034196 00000 n 
+0000034408 00000 n 
+0000034543 00000 n 
+0000034759 00000 n 
+0000034894 00000 n 
+0000035123 00000 n 
+0000035258 00000 n 
+0000035490 00000 n 
+0000035625 00000 n 
+0000035857 00000 n 
+0000035993 00000 n 
+0000036276 00000 n 
+0000036412 00000 n 
+0000036689 00000 n 
+0000036825 00000 n 
+0000037041 00000 n 
+0000037177 00000 n 
+0000037426 00000 n 
+0000037561 00000 n 
+0000037773 00000 n 
+0000037908 00000 n 
+0000038124 00000 n 
+0000038259 00000 n 
+0000038488 00000 n 
+0000038623 00000 n 
+0000038855 00000 n 
+0000038990 00000 n 
+0000039222 00000 n 
+0000039358 00000 n 
+0000039641 00000 n 
+0000039777 00000 n 
+0000040054 00000 n 
+0000040190 00000 n 
+0000040406 00000 n 
+0000040542 00000 n 
+0000040791 00000 n 
+0000040926 00000 n 
+0000041138 00000 n 
+0000041273 00000 n 
+0000041489 00000 n 
+0000041624 00000 n 
+0000041853 00000 n 
+0000041988 00000 n 
+0000042220 00000 n 
+0000042355 00000 n 
+0000042587 00000 n 
+0000042723 00000 n 
+0000043006 00000 n 
+0000043142 00000 n 
+0000043418 00000 n 
+0000048466 00000 n 
+0000048848 00000 n 
+0000048984 00000 n 
+0000049200 00000 n 
+0000049336 00000 n 
+0000049585 00000 n 
+0000049720 00000 n 
+0000049932 00000 n 
+0000050067 00000 n 
+0000050283 00000 n 
+0000050418 00000 n 
+0000050647 00000 n 
+0000050782 00000 n 
+0000051014 00000 n 
+0000051149 00000 n 
+0000051381 00000 n 
+0000051517 00000 n 
+0000051800 00000 n 
+0000051936 00000 n 
+0000052213 00000 n 
+0000052349 00000 n 
+0000052565 00000 n 
+0000052701 00000 n 
+0000052950 00000 n 
+0000053085 00000 n 
+0000053297 00000 n 
+0000053432 00000 n 
+0000053648 00000 n 
+0000053783 00000 n 
+0000054012 00000 n 
+0000054147 00000 n 
+0000054379 00000 n 
+0000054514 00000 n 
+0000054746 00000 n 
+0000054882 00000 n 
+0000055165 00000 n 
+0000055301 00000 n 
+0000055578 00000 n 
+0000055714 00000 n 
+0000055930 00000 n 
+0000056066 00000 n 
+0000056315 00000 n 
+0000056450 00000 n 
+0000056662 00000 n 
+0000056797 00000 n 
+0000057013 00000 n 
+0000057148 00000 n 
+0000057377 00000 n 
+0000057512 00000 n 
+0000057744 00000 n 
+0000057879 00000 n 
+0000058111 00000 n 
+0000058247 00000 n 
+0000058530 00000 n 
+0000058666 00000 n 
+0000058942 00000 n 
+0000064003 00000 n 
+0000064385 00000 n 
+0000064521 00000 n 
+0000064740 00000 n 
+0000064876 00000 n 
+0000065128 00000 n 
+0000065263 00000 n 
+0000065478 00000 n 
+0000065613 00000 n 
+0000065832 00000 n 
+0000065967 00000 n 
+0000066199 00000 n 
+0000066334 00000 n 
+0000066569 00000 n 
+0000066704 00000 n 
+0000066939 00000 n 
+0000067075 00000 n 
+0000067361 00000 n 
+0000067497 00000 n 
+0000067777 00000 n 
+0000067913 00000 n 
+0000068132 00000 n 
+0000068268 00000 n 
+0000068520 00000 n 
+0000068655 00000 n 
+0000068870 00000 n 
+0000069005 00000 n 
+0000069224 00000 n 
+0000069359 00000 n 
+0000069591 00000 n 
+0000069726 00000 n 
+0000069961 00000 n 
+0000070096 00000 n 
+0000070331 00000 n 
+0000070467 00000 n 
+0000070753 00000 n 
+0000070889 00000 n 
+0000071169 00000 n 
+0000071305 00000 n 
+0000071524 00000 n 
+0000071660 00000 n 
+0000071912 00000 n 
+0000072047 00000 n 
+0000072262 00000 n 
+0000072397 00000 n 
+0000072616 00000 n 
+0000072751 00000 n 
+0000072983 00000 n 
+0000073118 00000 n 
+0000073353 00000 n 
+0000073488 00000 n 
+0000073723 00000 n 
+0000073859 00000 n 
+0000074145 00000 n 
+0000074281 00000 n 
+0000074560 00000 n 
+0000079626 00000 n 
+0000080088 00000 n 
+0000080221 00000 n 
+0000080431 00000 n 
+0000080563 00000 n 
+0000080778 00000 n 
+0000080910 00000 n 
+0000081120 00000 n 
+0000081256 00000 n 
+0000081513 00000 n 
+0000081646 00000 n 
+0000081856 00000 n 
+0000081988 00000 n 
+0000082203 00000 n 
+0000082335 00000 n 
+0000082545 00000 n 
+0000082681 00000 n 
+0000082938 00000 n 
+0000083071 00000 n 
+0000083281 00000 n 
+0000083413 00000 n 
+0000083628 00000 n 
+0000083760 00000 n 
+0000083970 00000 n 
+0000084106 00000 n 
+0000084363 00000 n 
+0000084496 00000 n 
+0000084706 00000 n 
+0000084838 00000 n 
+0000085053 00000 n 
+0000085185 00000 n 
+0000085395 00000 n 
+0000085531 00000 n 
+0000085788 00000 n 
+0000085921 00000 n 
+0000086131 00000 n 
+0000086263 00000 n 
+0000086478 00000 n 
+0000086610 00000 n 
+0000086820 00000 n 
+0000086956 00000 n 
+0000087213 00000 n 
+0000087349 00000 n 
+0000087568 00000 n 
+0000087704 00000 n 
+0000087951 00000 n 
+0000088087 00000 n 
+0000088296 00000 n 
+0000088432 00000 n 
+0000088645 00000 n 
+0000088781 00000 n 
+0000089014 00000 n 
+0000089150 00000 n 
+0000089387 00000 n 
+0000089523 00000 n 
+0000089807 00000 n 
+0000089943 00000 n 
+0000090165 00000 n 
+0000090301 00000 n 
+0000090538 00000 n 
+0000090674 00000 n 
+0000090911 00000 n 
+0000091047 00000 n 
+0000091269 00000 n 
+0000091405 00000 n 
+0000091642 00000 n 
+0000091778 00000 n 
+0000092015 00000 n 
+0000092151 00000 n 
+0000092373 00000 n 
+0000092509 00000 n 
+0000092746 00000 n 
+0000092882 00000 n 
+0000093119 00000 n 
+0000093255 00000 n 
+0000093511 00000 n 
+0000099892 00000 n 
+0000101349 00000 n 
+trailer
+<< /Size 368 /Root 1 0 R /Info 367 0 R >>
+startxref
+101504
+%%EOF

@@ -1,0 +1,633 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Lang (pt-BR) >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<<  /Length 6408 >>
+stream
+BT /F2 11 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.13 0.13 0.13 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 765.89 Tm (Identidade e recursos) Tj ET
+BT /F1 10 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 745.89 Tm (Registre os valores definidos pela sua campanha. Nenhum valor \351 obrigat\363rio.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.45 0.45 0.45 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.13 0.13 0.13 rg 1 0 0 1 529.28 19 Tm (1 / 6) Tj ET
+0.97 0.97 0.97 rg 36 700.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 707.89 Tm (01  IDENTIDADE) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 683.89 Tm (Nome do personagem) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 658.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 683.89 Tm (Jogador) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 658.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 641.89 Tm (Campanha / universo) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 616.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 641.89 Tm (Arqu\351tipo \(opcional\)) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 616.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 599.89 Tm (Conceito / fun\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 574.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 599.89 Tm (G\352nero / pronomes \(opcional\)) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 574.89 257.64 20 re S
+0.97 0.97 0.97 rg 36 539.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 539.89 m 559.28 539.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 546.89 Tm (02  RECURSOS) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 521.89 Tm (HP m\341ximo) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 168.82 521.89 Tm (HP atual) Tj ET
+0.45 0.45 0.45 RG 0.55 w 168.82 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 521.89 Tm (Energia de refer\352ncia) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 434.46 521.89 Tm (Energia atual) Tj ET
+0.45 0.45 0.45 RG 0.55 w 434.46 496.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 479.89 Tm (CA Base) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 168.82 479.89 Tm (CA Efetiva) Tj ET
+0.45 0.45 0.45 RG 0.55 w 168.82 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 479.89 Tm (Ataque Base) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 434.46 479.89 Tm (Regenera\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 434.46 454.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 437.89 Tm (Iniciativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 412.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 437.89 Tm (Condi\347\365es / efeitos atuais) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 412.89 257.64 20 re S
+BT /F1 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 398.89 Tm (Energia n\343o tem teto de ac\372mulo; a cura n\343o excede o HP m\341ximo.) Tj ET
+0.97 0.97 0.97 rg 36 360.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 360.89 m 559.28 360.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 367.89 Tm (03  ATRIBUTOS  \(1 A 20\)) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 342.89 Tm (For\347a) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 168.82 342.89 Tm (Agilidade) Tj ET
+0.45 0.45 0.45 RG 0.55 w 168.82 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 342.89 Tm (Destreza) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 434.46 342.89 Tm (Vigor) Tj ET
+0.45 0.45 0.45 RG 0.55 w 434.46 317.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 300.89 Tm (Intelecto) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 275.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 168.82 300.89 Tm (Percep\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 168.82 275.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 300.89 Tm (Vontade) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 275.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 434.46 300.89 Tm (Presen\347a) Tj ET
+0.45 0.45 0.45 RG 0.55 w 434.46 275.89 124.82 20 re S
+0.97 0.97 0.97 rg 36 240.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 240.89 m 559.28 240.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 247.89 Tm (04  OR\307AMENTOS DA CAMPANHA) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 222.89 Tm (PA total / usado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 222.89 Tm (PR total / usado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 222.89 Tm (PT total / usado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 222.89 Tm (PC total / usado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 222.89 Tm (PX total / usado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 197.89 98.26 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 180.89 Tm (Base / teto na cria\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 155.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 213.09 180.89 Tm (Teto PC ativa / passiva) Tj ET
+0.45 0.45 0.45 RG 0.55 w 213.09 155.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 390.19 180.89 Tm (Teto PX por t\351cnica) Tj ET
+0.45 0.45 0.45 RG 0.55 w 390.19 155.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 138.89 Tm (Espa\347os ativos / passivos / explora\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 113.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 138.89 Tm (M\363dulos opcionais / escala) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 113.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 96.89 Tm (Distribui\347\343o de PR e observa\347\365es da escala) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 47.89 523.28 44 re S
+0.78 0.78 0.78 RG 0.3 w 41 76.89 m 554.28 76.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 61.89 m 554.28 61.89 l S
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<<  /Length 5965 >>
+stream
+BT /F2 11 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.13 0.13 0.13 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 765.89 Tm (Per\355cias e hist\363ria) Tj ET
+BT /F1 10 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 745.89 Tm (Registre o treinamento, as capacidades narrativas e a identidade do personagem.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.45 0.45 0.45 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.13 0.13 0.13 rg 1 0 0 1 529.28 19 Tm (2 / 6) Tj ET
+0.97 0.97 0.97 rg 36 700.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 707.89 Tm (05  PER\315CIAS) Tj ET
+BT /F1 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 688.89 Tm (B\364nus de refer\352ncia experimental: n\343o treinado +0, treinado +2, especialista +4.) Tj ET
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 663.89 Tm (Atletismo) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 673.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 658.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 663.89 Tm (Conhecimento) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 673.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 658.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 638.89 Tm (Acrobacia) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 648.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 633.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 638.89 Tm (Engenharia) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 648.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 633.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 613.89 Tm (Furtividade) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 623.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 608.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 613.89 Tm (Medicina) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 623.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 608.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 588.89 Tm (Precis\343o Manual) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 598.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 583.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 588.89 Tm (Persuas\343o) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 598.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 583.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 563.89 Tm (Aten\347\343o) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 573.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 558.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 563.89 Tm (Engana\347\343o) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 573.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 558.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 538.89 Tm (Investiga\347\343o) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 548.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 533.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 538.89 Tm (Intimida\347\343o) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 548.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 533.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 513.89 Tm (Sobreviv\352ncia) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 523.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 508.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 513.89 Tm (Empatia) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 523.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 508.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 36 488.89 Tm (Condu\347\343o) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 228.64 498.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 228.64 483.89 65 10 re S
+BT /F2 9.5 Tf 0.10 0.10 0.10 rg 1 0 0 1 301.64 488.89 Tm (Lideran\347a) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 494.28 498.89 Tm () Tj ET
+0.45 0.45 0.45 RG 0.55 w 494.28 483.89 65 10 re S
+BT /F1 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 462.89 Tm (Anote o b\364nus e, quando necess\341rio, a especializa\347\343o narrativa.) Tj ET
+0.97 0.97 0.97 rg 36 422.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 422.89 m 559.28 422.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 429.89 Tm (06  VANTAGENS E TALENTOS \(SE UTILIZADOS\)) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 404.89 Tm (Vantagem e descri\347\343o / limites) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 357.89 523.28 42 re S
+0.78 0.78 0.78 RG 0.3 w 41 384.89 m 554.28 384.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 369.89 m 554.28 369.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 339.89 Tm (Talento de arqu\351tipo e descri\347\343o / limites) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 292.89 523.28 42 re S
+0.78 0.78 0.78 RG 0.3 w 41 319.89 m 554.28 319.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 304.89 m 554.28 304.89 l S
+0.97 0.97 0.97 rg 36 255.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 255.89 m 559.28 255.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 262.89 Tm (07  HIST\323RIA E PERSONALIDADE) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 237.89 Tm (Apar\352ncia / personalidade) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 189.89 523.28 43 re S
+0.78 0.78 0.78 RG 0.3 w 41 217.89 m 554.28 217.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 202.89 m 554.28 202.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 170.89 Tm (Hist\363ria, objetivos e motiva\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 104.89 523.28 61 re S
+0.78 0.78 0.78 RG 0.3 w 41 150.89 m 554.28 150.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 135.89 m 554.28 135.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 120.89 m 554.28 120.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 86.89 Tm (V\355nculos, contatos e informa\347\365es importantes) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 47.89 523.28 34 re S
+0.78 0.78 0.78 RG 0.3 w 41 66.89 m 554.28 66.89 l S
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<<  /Length 5637 >>
+stream
+BT /F2 11 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.13 0.13 0.13 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 765.89 Tm (Habilidades de combate) Tj ET
+BT /F1 10 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 745.89 Tm (Modelo de tr\352s registros. Use apenas os espa\347os definidos pelo mestre.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.45 0.45 0.45 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.13 0.13 0.13 rg 1 0 0 1 529.28 19 Tm (3 / 6) Tj ET
+0.97 0.97 0.97 rg 36 700.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 707.89 Tm (HABILIDADE  1) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 685.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 685.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 648.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 648.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 648.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 648.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 648.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 611.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 568.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 591.89 m 554.28 591.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 576.89 m 554.28 576.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 553.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 511.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 533.89 m 554.28 533.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 518.89 m 554.28 518.89 l S
+0.97 0.97 0.97 rg 36 476.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 476.89 m 559.28 476.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 483.89 Tm (HABILIDADE  2) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 461.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 461.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 424.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 424.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 424.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 424.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 424.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 387.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 344.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 367.89 m 554.28 367.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 352.89 m 554.28 352.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 329.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 287.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 309.89 m 554.28 309.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 294.89 m 554.28 294.89 l S
+0.97 0.97 0.97 rg 36 252.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 252.89 m 559.28 252.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 259.89 Tm (HABILIDADE  3) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 237.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 237.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 200.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 200.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 200.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 200.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 200.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 163.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 120.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 143.89 m 554.28 143.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 128.89 m 554.28 128.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 105.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 63.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 85.89 m 554.28 85.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 70.89 m 554.28 70.89 l S
+
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<<  /Length 5650 >>
+stream
+BT /F2 11 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.13 0.13 0.13 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 765.89 Tm (Combate e passivas) Tj ET
+BT /F1 10 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 745.89 Tm (Registre t\351cnicas ativas, rea\347\365es ou passivas conforme a configura\347\343o da mesa.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.45 0.45 0.45 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.13 0.13 0.13 rg 1 0 0 1 529.28 19 Tm (4 / 6) Tj ET
+0.97 0.97 0.97 rg 36 700.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 707.89 Tm (HABILIDADE  4) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 685.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 685.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 648.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 648.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 648.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 648.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 648.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 611.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 568.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 591.89 m 554.28 591.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 576.89 m 554.28 576.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 553.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 511.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 533.89 m 554.28 533.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 518.89 m 554.28 518.89 l S
+0.97 0.97 0.97 rg 36 476.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 476.89 m 559.28 476.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 483.89 Tm (HABILIDADE  5) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 461.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 461.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 424.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 424.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 424.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 424.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 424.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 387.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 344.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 367.89 m 554.28 367.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 352.89 m 554.28 352.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 329.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 287.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 309.89 m 554.28 309.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 294.89 m 554.28 294.89 l S
+0.97 0.97 0.97 rg 36 252.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 252.89 m 559.28 252.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 259.89 Tm (HABILIDADE  6) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 237.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 237.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 200.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 200.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 200.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 200.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 200.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 163.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 120.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 143.89 m 554.28 143.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 128.89 m 554.28 128.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 105.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 63.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 85.89 m 554.28 85.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 70.89 m 554.28 70.89 l S
+
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<<  /Length 5655 >>
+stream
+BT /F2 11 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.13 0.13 0.13 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 765.89 Tm (T\351cnicas de explora\347\343o) Tj ET
+BT /F1 10 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 745.89 Tm (Or\347amento PX independente de PC. T\351cnicas h\355bridas registram os dois custos.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.45 0.45 0.45 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.13 0.13 0.13 rg 1 0 0 1 529.28 19 Tm (5 / 6) Tj ET
+0.97 0.97 0.97 rg 36 700.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 707.89 Tm (T\311CNICA  1) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 685.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 685.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 663.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 648.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 648.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 648.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 648.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 648.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 626.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 611.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 568.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 591.89 m 554.28 591.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 576.89 m 554.28 576.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 553.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 511.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 533.89 m 554.28 533.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 518.89 m 554.28 518.89 l S
+0.97 0.97 0.97 rg 36 476.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 476.89 m 559.28 476.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 483.89 Tm (T\311CNICA  2) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 461.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 461.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 439.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 424.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 424.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 424.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 424.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 424.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 402.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 387.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 344.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 367.89 m 554.28 367.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 352.89 m 554.28 352.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 329.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 287.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 309.89 m 554.28 309.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 294.89 m 554.28 294.89 l S
+0.97 0.97 0.97 rg 36 252.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 252.89 m 559.28 252.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 259.89 Tm (T\311CNICA  3) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 237.89 Tm (Nome) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 237.89 Tm (Tipo / categoria / ativa\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 215.89 257.64 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 200.89 Tm (PC) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 142.26 200.89 Tm (PX) Tj ET
+0.45 0.45 0.45 RG 0.55 w 142.26 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 248.51 200.89 Tm (Energia por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 248.51 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 354.77 200.89 Tm (Alvos / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 354.77 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 461.02 200.89 Tm (Dura\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 461.02 178.89 98.26 17 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 163.89 Tm (Efeitos principal e secund\341rios / manifesta\347\343o narrativa) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 120.89 523.28 38 re S
+0.78 0.78 0.78 RG 0.3 w 41 143.89 m 554.28 143.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 128.89 m 554.28 128.89 l S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 105.89 Tm (Gatilho, teste, resist\352ncia, contrajogo e limites de uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 63.89 523.28 37 re S
+0.78 0.78 0.78 RG 0.3 w 41 85.89 m 554.28 85.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 70.89 m 554.28 70.89 l S
+
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<<  /Length 6698 >>
+stream
+BT /F2 11 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 805.89 Tm (\315MPETO RPG 1.0) Tj ET
+BT /F2 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 422.28 805.89 Tm (EDI\307\303O DE PLAYTEST) Tj ET
+0.13 0.13 0.13 RG 1.4 w 36 796.89 m 559.28 796.89 l S
+BT /F3 25 Tf 0.13 0.13 0.13 rg 1 0 0 1 36 765.89 Tm (Invent\341rio e evolu\347\343o) Tj ET
+BT /F1 10 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 745.89 Tm (Registre equipamentos, cargas, efeitos de itens e Marcos de Desenvolvimento.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 736.89 m 559.28 736.89 l S
+0.45 0.45 0.45 RG 0.55 w 36 32 m 559.28 32 l S
+BT /F1 8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 19 Tm (Ficha universal de personagem  |  Henrique Machado Souza) Tj ET
+BT /F2 8 Tf 0.13 0.13 0.13 rg 1 0 0 1 529.28 19 Tm (6 / 6) Tj ET
+0.97 0.97 0.97 rg 36 700.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 700.89 m 559.28 700.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 707.89 Tm (08  INVENT\301RIO) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 684.89 Tm (Item) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 663.89 127 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 171 684.89 Tm (Categoria) Tj ET
+0.45 0.45 0.45 RG 0.55 w 171 663.89 65 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 244 684.89 Tm (Qtd.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 244 663.89 49 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301 684.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301 663.89 258.28 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 649.89 Tm (Item) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 628.89 127 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 171 649.89 Tm (Categoria) Tj ET
+0.45 0.45 0.45 RG 0.55 w 171 628.89 65 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 244 649.89 Tm (Qtd.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 244 628.89 49 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301 649.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301 628.89 258.28 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 614.89 Tm (Item) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 593.89 127 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 171 614.89 Tm (Categoria) Tj ET
+0.45 0.45 0.45 RG 0.55 w 171 593.89 65 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 244 614.89 Tm (Qtd.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 244 593.89 49 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301 614.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301 593.89 258.28 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 579.89 Tm (Item) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 558.89 127 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 171 579.89 Tm (Categoria) Tj ET
+0.45 0.45 0.45 RG 0.55 w 171 558.89 65 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 244 579.89 Tm (Qtd.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 244 558.89 49 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301 579.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301 558.89 258.28 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 544.89 Tm (Item) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 523.89 127 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 171 544.89 Tm (Categoria) Tj ET
+0.45 0.45 0.45 RG 0.55 w 171 523.89 65 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 244 544.89 Tm (Qtd.) Tj ET
+0.45 0.45 0.45 RG 0.55 w 244 523.89 49 16 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301 544.89 Tm (Portador / localiza\347\343o / descri\347\343o) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301 523.89 258.28 16 re S
+0.97 0.97 0.97 rg 36 486.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 486.89 m 559.28 486.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 493.89 Tm (09  ITENS ESPECIALIZADOS \(SE UTILIZADOS\)) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 470.89 Tm (Nome do item) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 445.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 470.89 Tm (Categoria / quantidade / cargas) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 445.89 257.64 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 428.89 Tm (PE-C) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 168.82 428.89 Tm (PE-X) Tj ET
+0.45 0.45 0.45 RG 0.55 w 168.82 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 301.64 428.89 Tm (Energia / cargas por uso) Tj ET
+0.45 0.45 0.45 RG 0.55 w 301.64 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 434.46 428.89 Tm (Dura\347\343o / alcance) Tj ET
+0.45 0.45 0.45 RG 0.55 w 434.46 403.89 124.82 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 386.89 Tm (Efeito, ativa\347\343o, gatilho, recarga, limita\347\365es e contrajogo) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 323.89 523.28 58 re S
+0.78 0.78 0.78 RG 0.3 w 41 366.89 m 554.28 366.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 351.89 m 554.28 351.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 336.89 m 554.28 336.89 l S
+BT /F1 9 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 307.89 Tm (PE mede a pot\352ncia do item; n\343o \351 moeda nem or\347amento do personagem.) Tj ET
+0.97 0.97 0.97 rg 36 269.89 523.28 22 re f
+0.13 0.13 0.13 RG 0.65 w 36 269.89 m 559.28 269.89 l S
+BT /F2 10.5 Tf 0.13 0.13 0.13 rg 1 0 0 1 43 276.89 Tm (10  MARCOS DE DESENVOLVIMENTO) Tj ET
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 253.89 Tm (Marco / data) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 228.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 213.09 253.89 Tm (Or\347amento liberado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 213.09 228.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 390.19 253.89 Tm (Melhoria registrada) Tj ET
+0.45 0.45 0.45 RG 0.55 w 390.19 228.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 211.89 Tm (Marco / data) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 186.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 213.09 211.89 Tm (Or\347amento liberado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 213.09 186.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 390.19 211.89 Tm (Melhoria registrada) Tj ET
+0.45 0.45 0.45 RG 0.55 w 390.19 186.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 169.89 Tm (Marco / data) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 144.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 213.09 169.89 Tm (Or\347amento liberado) Tj ET
+0.45 0.45 0.45 RG 0.55 w 213.09 144.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 390.19 169.89 Tm (Melhoria registrada) Tj ET
+0.45 0.45 0.45 RG 0.55 w 390.19 144.89 169.09 20 re S
+BT /F2 8.8 Tf 0.28 0.28 0.28 rg 1 0 0 1 36 122.89 Tm (Anota\347\365es, acordos e pr\363ximas revis\365es) Tj ET
+0.45 0.45 0.45 RG 0.55 w 36 47.89 523.28 70 re S
+0.78 0.78 0.78 RG 0.3 w 41 102.89 m 554.28 102.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 87.89 m 554.28 87.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 72.89 m 554.28 72.89 l S
+0.78 0.78 0.78 RG 0.3 w 41 57.89 m 554.28 57.89 l S
+
+endstream
+endobj
+18 0 obj
+<< /Title (\315mpeto RPG 1.0 - Ficha universal de personagem) /Author (Henrique Machado Souza) /Subject (Vers\343o econ\364mica para impress\343o) >>
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000009 00000 n 
+0000000072 00000 n 
+0000000163 00000 n 
+0000000260 00000 n 
+0000000362 00000 n 
+0000000460 00000 n 
+0000000612 00000 n 
+0000007073 00000 n 
+0000007225 00000 n 
+0000013243 00000 n 
+0000013397 00000 n 
+0000019088 00000 n 
+0000019242 00000 n 
+0000024946 00000 n 
+0000025100 00000 n 
+0000030809 00000 n 
+0000030963 00000 n 
+0000037715 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R /Info 18 0 R >>
+startxref
+37881
+%%EOF
