@@ -1,0 +1,5 @@
+PORTFÓLIO v1.16.8
+Projeto completo; extraia em nova pasta. Execute npm ci e npm run dev.
+Livro: 132 páginas. Aventura: 31 páginas incluindo capa. Sem páginas textuais provisórias.
+A revisão ortográfica e mecânica ainda é necessária. O playtest não constitui validação de balanceamento.
+Nenhum deploy foi realizado. Os espaços de artes autorais e ficha universal permanecem como estavam.

@@ -1,0 +1,761 @@
+{
+  "titulo": "Laços de Esperança",
+  "autor": "Henrique Machado Souza",
+  "edicao": "Edição ilustrada",
+  "idioma": "pt-BR",
+  "formatoMm": {
+    "largura": 140,
+    "altura": 210,
+    "lombadaProvisoria": 12
+  },
+  "totalPaginasPDF": 114,
+  "capa": "texturas/capa.webp",
+  "contracapa": "texturas/contracapa.webp",
+  "lombada": "texturas/lombada.webp",
+  "guardas": [
+    "texturas/guarda-esquerda.webp",
+    "texturas/guarda-direita.webp"
+  ],
+  "guardaOriginal": "texturas/guardas-original.webp",
+  "capitulos": [
+    {
+      "titulo": "Prefácio",
+      "paginaPDF": 10,
+      "indiceMiolo": 8
+    },
+    {
+      "titulo": "Capítulo I — A Tempestade e o Encontro",
+      "paginaPDF": 11,
+      "indiceMiolo": 9
+    },
+    {
+      "titulo": "Capítulo II — Inícios suaves de algo imenso",
+      "paginaPDF": 23,
+      "indiceMiolo": 21
+    },
+    {
+      "titulo": "Capítulo III — Elementos do Coração",
+      "paginaPDF": 34,
+      "indiceMiolo": 32
+    },
+    {
+      "titulo": "Capítulo IV — A Primavera em Nós",
+      "paginaPDF": 43,
+      "indiceMiolo": 41
+    },
+    {
+      "titulo": "Capítulo V — Asas Para Voar",
+      "paginaPDF": 52,
+      "indiceMiolo": 50
+    },
+    {
+      "titulo": "Capítulo VI — Dias de Calma, Ecos de Saudade",
+      "paginaPDF": 63,
+      "indiceMiolo": 61
+    },
+    {
+      "titulo": "Capítulo VII — Voltando onde tudo começou",
+      "paginaPDF": 73,
+      "indiceMiolo": 71
+    },
+    {
+      "titulo": "Capítulo VIII — O Peso de uma Escolha",
+      "paginaPDF": 83,
+      "indiceMiolo": 81
+    },
+    {
+      "titulo": "Capítulo IX — Da Culpa ao Amor",
+      "paginaPDF": 95,
+      "indiceMiolo": 93
+    },
+    {
+      "titulo": "Capítulo X — Cartas Que Nunca Enviei",
+      "paginaPDF": 104,
+      "indiceMiolo": 102
+    }
+  ],
+  "paginas": [
+    {
+      "paginaPDF": 2,
+      "indiceMiolo": 0,
+      "arquivo": "paginas/002.webp",
+      "texto": "HENRIQUE MACHADO SOUZA\nUm romance de fantasia sobre distância, tempo e os\nlaços que permanecem.\nLaços de\nEsperança\n"
+    },
+    {
+      "paginaPDF": 3,
+      "indiceMiolo": 1,
+      "arquivo": "paginas/003.webp",
+      "texto": "LAÇOS DE ESPERANÇA\nTEXTO\nHenrique Machado Souza\nDIREÇÃO ARTÍSTICA E EDITORIAL\nHenrique Machado Souza\nILUSTRAÇÕES E PROJETO GRÁFICO\nDesenvolvidos com auxílio de inteligência artificial\nCréditos\nEdição ilustrada\n"
+    },
+    {
+      "paginaPDF": 4,
+      "indiceMiolo": 2,
+      "arquivo": "paginas/004.webp",
+      "texto": "",
+      "emBranco": true
+    },
+    {
+      "paginaPDF": 5,
+      "indiceMiolo": 3,
+      "arquivo": "paginas/005.webp",
+      "texto": "",
+      "emBranco": true
+    },
+    {
+      "paginaPDF": 6,
+      "indiceMiolo": 4,
+      "arquivo": "paginas/006.webp",
+      "texto": "Dedicatória\nÀ minha mãe de consideração e, por um tempo, até de criação.\nA vida me ensinou que as pessoas vêm e vão, mas que os\nsentimentos e os laços que construímos podem resistir à\ndistância e ao tempo, das mais diferentes formas. No seu\ncaso, permanecem a saudade, o amor e o carinho que\nsempre guardarei por você. O tempo passou, e as coisas\nmudaram muito, mas sigo carregando você comigo,\nmesmo de longe. Imagino você como uma estrelinha no\ncéu, a me observar, independentemente da distância que\nnos separa. Nunca vou saber explicar por que te adotei\ncomo mãe ou por que me conectei tanto a você. Mas já\ndeixei isso pra lá. Aprendi a viver sem a necessidade de\nencontrar explicações para coisas que nem eu mesmo sei\npor que aconteceram.\nMe explicando menos e vivendo mais, aprendi que nem\ntodo sentimento precisa de uma explicação para ser\nverdadeiro. Este livro fala sobre laços que resistem à\ndistância, ao tempo e às mudanças da vida. E talvez não\nexista alguém melhor a quem dedicá-lo do que você.\nObrigado por fazer parte da minha história.\nCom todo o amor e carinho,\nDo seu eterno “filho adotivo”,\nHenrique.\n"
+    },
+    {
+      "paginaPDF": 7,
+      "indiceMiolo": 5,
+      "arquivo": "paginas/007.webp",
+      "texto": "",
+      "emBranco": true
+    },
+    {
+      "paginaPDF": 8,
+      "indiceMiolo": 6,
+      "arquivo": "paginas/008.webp",
+      "texto": "Prefácio\n01\nA Tempestade e o Encontro\n02\nInícios suaves de algo imenso\n03\nElementos do Coração\n04\nA Primavera em Nós\n05\nAsas Para Voar\n06\nDias de Calma, Ecos de Saudade\n07\nVoltando onde tudo começou\n08\nO Peso de uma Escolha\n09\nDa Culpa ao Amor\n10\nCartas Que Nunca Enviei\nSumário\n10\n11\n23\n34\n43\n52\n63\n73\n83\n95\n104\n"
+    },
+    {
+      "paginaPDF": 9,
+      "indiceMiolo": 7,
+      "arquivo": "paginas/009.webp",
+      "texto": "",
+      "emBranco": true
+    },
+    {
+      "paginaPDF": 10,
+      "indiceMiolo": 8,
+      "arquivo": "paginas/010.webp",
+      "texto": "Conheci uma pessoa há um bom tempo. Ela “criou asas\npara voar” e se foi. Se um dia eu vou reencontrá-la? No\nfundo, eu só aceito que um dia isso vai acontecer (eu\nacho).\nEu me conectei com ela como com ninguém. Eu sei, foi\npor pouco tempo, mas ela era simplesmente tão parecida\ncomigo. Seu passado era complexo. Ela leu meus livros,\ncartas e poemas — e eu mentiria se dissesse que não\nsinto sua falta.\nQueria ter tido mais tempo ao lado dela. Poder dizer\ncoisas loucas. Lembro do seu abraço forte, do seu sorriso.\nSentia a parte boa de estar ali… mas a ruim também.\nDespedidas doem.\nTalvez este não seja o livro mais a minha cara possível.\nMas talvez seja uma forma de descrever cada sentimento\ne momento — do antes e do depois de ter conhecido ela.\nConhecido alguém a quem eu gostaria de ter dito mais.\nPorque, no fundo, “eu te amo” seria pouco para um\nsentimento tão grande e para uma pessoa tão incrível\nquanto ela.\nPrefácio\n"
+    },
+    {
+      "paginaPDF": 11,
+      "indiceMiolo": 9,
+      "arquivo": "paginas/011.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 12,
+      "indiceMiolo": 10,
+      "arquivo": "paginas/012.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 13,
+      "indiceMiolo": 11,
+      "arquivo": "paginas/013.webp",
+      "texto": "CAPÍTULO I\nA\nntes de conhecer ela, eu estava no\nporto da cidade que fica perto do chalé\nonde eu moro. Lembro de falar com\nminha amiga Sophie sobre como iam as vendas do\nseu restaurante. Ela parecia feliz, e mesmo que\nbrigassem bastante, suas irmãs continuavam unidas.\nA Tempestade\ne o Encontro\n13\n"
+    },
+    {
+      "paginaPDF": 14,
+      "indiceMiolo": 12,
+      "arquivo": "paginas/014.webp",
+      "texto": "Parecia que algo estranho tinha acontecido na ilha\nque ficava lá por perto. No fundo, ela sentia que algo\niria vir para cá. E assim, eu fui embora. Dei o colar\nque tinha pedido pra Cora fazer pra ela e fui embora.\nNeste tempo, enquanto eu ia embora, recebi uma\ncarta. Era da Cora e da Serena. A carta dizia:\n“Sentimos sua falta por aqui. Fique bem. Saiba que,\nnão importa o quão longe você esteja, sempre\nestaremos contigo. A gente te ama. Beijos,\nmaninhas!”\n14\n"
+    },
+    {
+      "paginaPDF": 15,
+      "indiceMiolo": 13,
+      "arquivo": "paginas/015.webp",
+      "texto": "Sempre sinto saudades das minhas irmãs quando\nviajo, então temos esse costume de mandar cartas.\nPara mim, é mais complicado — não tenho magia\npara teletransportar as cartas — então geralmente\npeço pra algum conhecido ou deixo pra enviar\ndepois.\nEstava escuro quando subia pro chalé e acabei me\nesbarrando numa moça. Ela me assustava e, de forma\nrepentina, começou a me ameaçar dizendo, de forma\namedrontadora:\n“O que você está fazendo aqui? Por que fez aquilo?”\nParecia que ela me conhecia... Respirei e tentei\nacalmá-la. Disse que não sabia do que ela estava\nfalando e que ela parecia meio estressada. Ela fechou\nos olhos e olhou pra baixo com uma cara de quem se\nsentia culpada. Logo percebi que aquilo era só uma\nconfusão.\n15\n"
+    },
+    {
+      "paginaPDF": 16,
+      "indiceMiolo": 14,
+      "arquivo": "paginas/016.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 17,
+      "indiceMiolo": 15,
+      "arquivo": "paginas/017.webp",
+      "texto": "Mas numa noite tão escura e com uma tempestade\nde neve tão forte a caminho, me preocupava o que\npoderia \nacontecer \ncom \naquela \nmoça \ntão\naparentemente confusa e assustada. Então disse:\n“Ei, tá tudo bem, não precisa ficar mal. Eu saio o\ntempo todo, estou acostumado a ver algumas coisas\nmalucas como isso. Pelo que vejo, uma forte\ntempestade de neve vem aí. Que tal você ficar no meu\nchalé um pouco? Podemos conversar sobre o que está\nacontecendo, já que você não me parece muito bem.”\nMesmo meio desconfiada, ela aceitou com a cabeça.\nParecia que seus dias haviam sido corridos e bem\ncomplicados. Dava pra ver em seus olhos um cansaço\ne, em sua forma de agir, um possível estresse,\nansiedade e uma tristeza oculta — mas perceptível.\nEra confuso, mas sentia que logo as coisas iam se\nesclarecer.\n17\n"
+    },
+    {
+      "paginaPDF": 18,
+      "indiceMiolo": 16,
+      "arquivo": "paginas/018.webp",
+      "texto": "Chegamos no chalé. Ela não tinha agasalho e nem\nalguma mala. Era estranho... Ela controlava o fogo\npra se aquecer? Sempre escrevi sobre o poder do fogo\nvir de pessoas fortes ou de pessoas muito estressadas\ne agitadas. Mas às vezes as agitadas ficavam com\nvento. Se ela conseguia ou não fazer isso, eu peguei\num dos meus cobertores e a cobri. Levei um chocolate\nquente que tinha feito pra mim, mas acabei nem\ntomando naquele momento.\n18\n"
+    },
+    {
+      "paginaPDF": 19,
+      "indiceMiolo": 17,
+      "arquivo": "paginas/019.webp",
+      "texto": "Ela parecia mais calma. Me aproximei e me\nperguntei qual era seu nome. Ali conheci Liena —\numa moça que parecia estranha, mas que carregava\nmuito consigo.\nPrimeiro, ela se desculpou pelo mal-entendido\nmais cedo. Perguntei por que aquele sentimento. Ela\nse segurava, parecia doer muito tudo aquilo. Eu\ninsisti, e ela finalmente disse: “Mercantes ou\naventureiros mataram minha família. Eu achei que\nvocê fosse um deles pelas suas roupas.”\nEra compreensível. Sophie havia me contado que\npessoas tinham ido na ilha perto de seu restaurante.\nEntão foi isso que aconteceu: um massacre.\nExpliquei pra ela que eu não tinha nada a ver com\naquilo e que sentia muito. Fazia um dia desde aquilo,\nentão a Sophie talvez já tivesse conhecido essa moça.\nEla me contava sobre sua história e suas dificuldades.\nMe parecia interessante. Naquela ilha não existia\nmagia dos elementos, mas acho que ela nem sabia\nsobre isso até pouco tempo.\nMesmo com tudo parecendo desabar, Liena parecia\nforte. E sentia que tava tudo bem — o que era\nestranho. Mas ali, eu só aceitava.\n19\n"
+    },
+    {
+      "paginaPDF": 20,
+      "indiceMiolo": 18,
+      "arquivo": "paginas/020.webp",
+      "texto": "Percebi que ela parecia se interessar na minha\nestante de livros, então falei que ela podia ver se\nquisesse. Ela sorriu de um jeito fofo e estranhamente\nconfortável. A primeira coisa que ela pegou foi uma\ncarta pra Serena (eu sempre escrevia duas vezes para\nter uma guardada. A própria Serê me dizia para fazer\nisso). Ela achou fofo e me perguntou se eu escrevia\nalgo além de cartas.\nPedi com educação para que ela continuasse vendo\na estante. E aí ela pegou meu maior livro: “O Mundo\ndos Elementos”. Esse livro dizia sobre como nosso\nmundo funcionava na sua parte mágica. E ela virou\npra mim feliz e me perguntou: “Você que fez este?”\n20\n"
+    },
+    {
+      "paginaPDF": 21,
+      "indiceMiolo": 19,
+      "arquivo": "paginas/021.webp",
+      "texto": "Concordei, e ela, sorridente, começou a ler.\nPercebia seu carinho pela leitura e a curiosidade\nsobre conhecer as coisas em geral. Ela me parecia\numa pessoa interessante de se conhecer.\nEntão a perguntei se ela tinha onde ficar. Ela me\ndisse que estava viajando, buscando conhecer melhor\no mundo que sempre sonhou. Deixei a conversa levar\ne percebi que ela não tinha onde ficar até saber se\nvirar melhor — e também não sabia magia, o que a\ndificultaria de sobreviver.\nCom o pouco tempo desde o massacre na ilha, e\nprincipalmente com sua pouca experiência num\nmundo fora dela, pedi pra Liena que, se quisesse,\nficasse um tempo comigo.\nAssustada, ela me perguntou o porquê de eu dizer\nisso de forma tão repentina. Contei que, no fundo,\nsentia que o chalé às vezes é bem solitário. E que é\nnormal parecer estranho pelo tempo que nós nos\nconhecemos, mas também me importo com ela ficar\nbem.\nEla era tímida, mas doce em seu jeito simples. Logo\naceitou minha proposta. Não esperava por isso, mas\nali começava uma história — a história de como\nconheci Liena, uma das pessoas mais importantes da\nminha vida.\n21\n"
+    },
+    {
+      "paginaPDF": 22,
+      "indiceMiolo": 20,
+      "arquivo": "paginas/022.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 23,
+      "indiceMiolo": 21,
+      "arquivo": "paginas/023.webp",
+      "texto": "CAPÍTULO II\nInícios suaves de algo imenso\nN\nos primeiros dias, Liena parecia uma\npessoa tímida — e eu até entendia.\nUma pessoa estranha te acolher em\nsua casa não era algo muito comum, principalmente\ndepois de tudo o que havia acontecido.\nConstantemente eu saía para buscar comida e\ntambém conversar com Sophie, que logo me contou\nque também havia conhecido Liena um dia antes de\nmim. Aparentemente, ela não tinha onde ficar, e\ncomo o restaurante da Sofi também funciona como\numa pousada, ela conseguiu passar uma noite lá com\nalgumas coisas que tinha para vender. Pelo que\nentendi, eram joias e artes do povo daquela ilha.\n23\n"
+    },
+    {
+      "paginaPDF": 24,
+      "indiceMiolo": 22,
+      "arquivo": "paginas/024.webp",
+      "texto": "Eu não sei muito sobre esse povo, mesmo\nescrevendo bastante e estudando sobre o nosso\nmundo. É estranho, mas no fundo seria bom se a\nLiena pudesse me contar um pouco sobre isso. Ela\naparenta ter entre quinze e dezesseis anos — três a\nmenos que eu —, mas vivemos vidas bem diferentes.\nViver presa em uma ilha não deve ser muito\ndivertido.\nMesmo complexa, Li sempre teve o hábito de ler.\nParecia ser sua forma de se aliviar e conhecer um\nmundo “novo” para ela. Estranho, já que vivemos no\nmesmo mundo, mas compreensível... afinal, não\ndividimos a mesma história.\n24\n"
+    },
+    {
+      "paginaPDF": 25,
+      "indiceMiolo": 23,
+      "arquivo": "paginas/025.webp",
+      "texto": "Aos poucos, fui vendo ela mais confortável. Começou\na me fazer perguntas e a pedir comidas que via nas\naventuras dos meus livros. Era divertido, e tive o\napoio da Sofi nisso, o que foi ótimo, já que\nprovavelmente eu não encontraria tudo aquilo com\nfacilidade.\nDesde os primeiros dias, me sentia conectado com\na Li, o que era muito estranho pra mim. Mas acho que\nsua curiosidade também me fazia me sentir\ninteressado. Mesmo tímida, ela se esforçava o quanto\npodia para falar comigo, o que era fofo. Então tomei\ncoragem e perguntei:\n25\n"
+    },
+    {
+      "paginaPDF": 26,
+      "indiceMiolo": 24,
+      "arquivo": "paginas/026.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 27,
+      "indiceMiolo": 25,
+      "arquivo": "paginas/027.webp",
+      "texto": "— Se incomodaria de me contar um pouco sobre\nvocê? Sei que sempre diz estar bem, mas no fundo\npercebo que não está. A gente está morando junto há\numa semana, e acho que seria bom você saber que\npode contar comigo, seja pra desabafar ou só pra\nbater um papo.\nEla sorriu de forma tímida e começou a me contar\num pouco sobre sua vida:\n— Tá tudo bem... vou tentar contar o pouco que\nconseguir. Eu não sou muito de desabafar e contar\nessas coisas. Sempre vivi longe de todo mundo da\nvila. Eu era amiga de todo mundo, mas ninguém era\nmeu amigo, sabe? Quando tudo se foi, eu não estava\nlá para ver. Estava na minha casa na árvore — que,\nbom, tinha um subterrâneo — e eu mesma construí\ntudo aquilo. Ninguém me achou e eu não ouvi nada.\nEstava confusa com tantas coisas acontecendo na\nminha vida... e bem mal da cabeça. Queria me afastar\ndo mundo e ficar sozinha. Acabei dormindo, estava\nmuito cansada e estressada... PUF! Quando saí de lá,\ntudo estava queimado. Era assustador. Não sabia o\nque fazer, sentia medo e dor de estar no meio daquilo\ntudo.\n27\n"
+    },
+    {
+      "paginaPDF": 28,
+      "indiceMiolo": 26,
+      "arquivo": "paginas/028.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 29,
+      "indiceMiolo": 27,
+      "arquivo": "paginas/029.webp",
+      "texto": "Olhei para o mar e pensei que poderia fazer um\nbarquinho para sair dali. Diferente do passado, nada\nnem ninguém me prendia mais. Acabei parando em\nalgo que parecia um porto, e lá conheci um grupo de\nirmãs que pareciam administrar um restaurante\njuntas. Elas me deixaram ficar por uma noite em\ntroca de algumas das joias que eu tinha trazido de\ncasa, pensando em arranjar algum dinheiro pra viver\nuns dias.\n29\n"
+    },
+    {
+      "paginaPDF": 30,
+      "indiceMiolo": 28,
+      "arquivo": "paginas/030.webp",
+      "texto": "No dia seguinte, elas me mostraram que podiam\ncontrolar algo parecido com os elementos da\nnatureza. Não sei explicar bem, mas eu lia sobre isso\nnos livros que os mercadores traziam de tempos em\ntempos pra minha ilha. Eu colecionava todos.\nEstranhamente, nunca vi um livro seu... depois você\nme explica isso melhor, tá? Enfim, acabei te\nencontrando logo depois de sair de lá. E mesmo quase\nte matando, você me acolheu. É isso. Mas e você?\nParece cansado ultimamente... aconteceu algo?\nPoder conhecer um pouco dela já era ótimo, mas a\npergunta me instigou. Era incrível a preocupação\ndela comigo. Ao mesmo tempo em que achava isso\ngentil, também achava interessante ela perceber\naquilo — já que realmente não estava nos meus\nmelhores dias. Então continuei a conversa:\n— Bom, sobre meus livros... eu escrevo desde\npequeno, mas nunca mostro pra muitas pessoas.\nGeralmente quem lê são minhas irmãs e só. Até por\nisso tem tantas cartas e poemas por aí. Então é\nnormal você nunca ter visto um livro meu. Mas é\nestranho, né? Você perceber que ando cansado... e\nestá certa. Eu tento sempre falar com você de forma\nanimada, tento ser um bom anfitrião, mas não é\n30\n"
+    },
+    {
+      "paginaPDF": 31,
+      "indiceMiolo": 29,
+      "arquivo": "paginas/031.webp",
+      "texto": "exatamente cansaço. É um pouco de estresse... talvez\nchateação. Sua companhia tem sido legal. Aqui é\nsolitário. Minhas irmãs quase nunca vêm pra cá, e eu\nsinto falta delas. Foram essenciais pra eu chegar onde\ncheguei, sabe? Sempre foi meio complicado lidar com\nmeu medo de ficar sozinho, mas acabei aprendendo\ncom a vida. Não tive medo de você quando tudo\naconteceu, só me assustei, porque geralmente\nconheço quase todo mundo por aqui. Então foi\nestranho pra mim. As irmãs do restaurante são parte\nde uma família grande, e a mais velha — Sophie — é\numa grande amiga minha. Eu entendo que passar por\ntanta coisa mexe com a nossa cabeça, e é normal você\nter reagido daquela forma ao me ver. Eu tô com a\ncabeça cheia, sim. Mas a curiosidade sempre me pega.\nSua história é tão interessante que vou tentar estudar\num pouco sobre o seu povo. Fica tranquila, o que eu\nfor descobrindo eu te conto. E sim, estou meio\ncansado. Mas isso é normal. Vai passar. Só se cuida,\nviu? E, bom... enquanto a gente cuidar um do outro\npor aqui, tudo vai ficar bem. Teremos um clima ótimo\naté você finalmente poder seguir o seu caminho. Mas,\npelo tempo que precisar, eu estarei aqui!\n31\n"
+    },
+    {
+      "paginaPDF": 32,
+      "indiceMiolo": 30,
+      "arquivo": "paginas/032.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 33,
+      "indiceMiolo": 31,
+      "arquivo": "paginas/033.webp",
+      "texto": "Ela sorriu e concordou com a cabeça. O dia havia\nsido corrido pra mim, então ela me pediu para\ndescansar. Foi detalhista da parte dela perceber que\neu não dormia há um bom tempo. Um ato de carinho,\nempatia e preocupação — de alguém que, mesmo\ncheia de problemas, ainda parecia ter um coração tão\nbom e cheio de bondade então fui dormir e ela me\ndisse:\n-Descansa e fica bem tá? Estou aqui se precisar!\nAli eu percebia cada vez mais o quão especial era\nela, junto disso também podia concluir que dali pra\nfrente as coisas tendiam a ser muito boas.\n33\n"
+    },
+    {
+      "paginaPDF": 34,
+      "indiceMiolo": 32,
+      "arquivo": "paginas/034.webp",
+      "texto": "CAPÍTULO III\nElementos do Coração\nA\nndei estudando sobre a ilha de onde a\nLiena veio. Não encontrei muitas\ninformações, mas algo que a Sophie\nme contou ficou martelando na cabeça: parece que\nexiste uma lenda antiga que diz que alguém, nascido\nem algum lugar do nosso vasto mundo, mesmo sem\nsaber disso, pode controlar todos os elementos. É algo\npeculiar... mas estranhamente se encaixa com a Li.\nPreferi entender melhor antes de contar pra ela. A\nlenda dizia também que, pra despertar esse dom, a\npessoa precisava construir um laço com alguém que,\nmesmo distante, lhe desse força. Explicar isso pra ela\nagora talvez a fizesse tentar forçar algo – e isso só\natrapalharia.\nEu sabia que esse alguém não era eu. Já entendia os\nelementos, todos eles, e o meu laço já existia: Cora e\nSerena, minhas irmãs. Mesmo sendo de sangue, a\nforça da nossa ligação foi construída, não nasceu\npronta. Na infância, a gente brigava o tempo todo...\n34\n"
+    },
+    {
+      "paginaPDF": 35,
+      "indiceMiolo": 33,
+      "arquivo": "paginas/035.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 36,
+      "indiceMiolo": 34,
+      "arquivo": "paginas/036.webp",
+      "texto": "Eu era uma criança cheia de doidices. Aliás, ainda sou\num adulto com problemas – mas, quem não é?\nSe eu sou ou não essa pessoa pra Li, não sei. Mas,\nenquanto isso, quero dar o suporte que puder pra ela.\nLi me chamou no meio do dia, enquanto cozinhava.\nEla era ótima nisso. Não sei por quê, mas achei que\nvalia registrar. Durante o almoço na sala, ela disse:\n36\n"
+    },
+    {
+      "paginaPDF": 37,
+      "indiceMiolo": 35,
+      "arquivo": "paginas/037.webp",
+      "texto": "— Hum... você recebeu uma carta. Achei engraçado\ncomo ela simplesmente apareceu. É magia de\nteletransporte. Nos seus livros você escreveu sobre\nisso, né? Foi criada por bruxas. Ela pode ser ensinada,\nmas exige conhecimento dos elementos básicos. As\nbruxas, ao contrário da maioria das pessoas, criam\nmagias que não são exatamente dos elementos, mas\ndependem deles de alguma forma.\nEla continuou animada, me explicando:\n— É como se dentro dos nossos corpos existisse\numa energia que reage aos “deuses” do nosso mundo,\ne é isso que nos liga aos elementos. A magia, por\noutro lado, é criada de forma parecida, mas vem\ndessa energia interna. Ela pode ser controlada, é mais\nsimples, diferente dos subelementos como gelo,\neletricidade e lava — que são formas derivadas dos\nprincipais, como água, fogo e ar. Eu ainda não sei qual\né o meu elemento, mas sonho em descobrir. As irmãs\nda Sophie têm todos os principais. É curioso — a\ngente desperta os elementos pela personalidade. Faz\nsentido que gêmeas com personalidades parecidas\ntenham o mesmo elemento. Enfim, eu estudei isso\ntudo!\n37\n"
+    },
+    {
+      "paginaPDF": 38,
+      "indiceMiolo": 36,
+      "arquivo": "paginas/038.webp",
+      "texto": "Aquilo me tirou um sorriso sincero. O coração ficou\nquente. Ver o quanto ela se dedicava aos meus livros\nme surpreendia e alegrava. Então falei:\n— Uau, que legal! É ótimo ver o quanto você\nestudou. Que tal lermos juntos a carta das minhas\nirmãs?\nEla sorriu e assentiu com a cabeça. Então comecei a\nler:\n38\n"
+    },
+    {
+      "paginaPDF": 39,
+      "indiceMiolo": 37,
+      "arquivo": "paginas/039.webp",
+      "texto": "\"Maninho,\nDecidimos escrever esta carta juntas. Geralmente, nos\nrevezamos — uma vez a Serê, outra a Cora —, mas isso\nnem importa tanto agora.\nFicamos felizes que você esteja voltando a escrever e\nestudar sobre o nosso mundo. Você estava meio\nparado mesmo... Mandamos umas coisinhas pra\ncozinhar, mas como você não é o melhor chef do\nmundo, talvez sua nova 'colega de quarto', a Liena,\npossa cozinhar pra você.\"\nLiena riu nessa parte e ficou toda animada, parecia\ngostar do que ouvia.\n39\n"
+    },
+    {
+      "paginaPDF": 40,
+      "indiceMiolo": 38,
+      "arquivo": "paginas/040.webp",
+      "texto": "\"Enfim, estamos felizes que você não esteja sozinho.\nNão temos nos visto muito, e isso preocupa a gente...\nMas agora tem alguém aí cuidando de você. Vamos\nfingir que fomos nós que mandamos ela praí e que\ntudo foi planejado… Só que não, né? Nossa família é\ndoida. Fazer o quê?\nContinue mandando notícias e se cuidando.\nBeijos,\nTata, Serê e Cora\nmãe de criação — está grávida! Mas olha, pra gente,\nvocê sempre vai ser nossa criança. Ela disse que quer\nmuito te ver e apresentar seu novo irmão ou irmã. É\nisso!\"\nPS: Você vai deixar de ser o caçula! A Thais — sua\n40\n"
+    },
+    {
+      "paginaPDF": 41,
+      "indiceMiolo": 39,
+      "arquivo": "paginas/041.webp",
+      "texto": "criação, foi uma aventureira que cruzou o mundo\natrás de conhecimento. E, no fim, meio que acabei\nseguindo seus passos. É uma longa história... Mas ela\nnão é mãe das minhas irmãs. Isso fica pra outro dia.\nNa minha frente, Liena sorria e comemorava pela\nnotícia. Era bonito de ver. Confortante. A cada dia, ela\nse tornava mais especial na minha vida. Era dedicada,\ntinha uma personalidade forte e encantadora e uma\npersonalidade também bonita.\nLiena era incrível, mas entender melhor esse jeitinho\núnico e encantador dela ficaria pra outro dia — já que\nnaquele dia já era noite, e o dia havia sido cansativo.\nEla foi para o quarto de hóspedes, que a cada dia ia\nganhando mais a sua cara e sua personalidade. Era\nbonito ver isso acontecer. O jeito dela enfeitava o\nlugar, com estantes de livros, desenhos espalhados e\npequenos detalhes que só ela sabia arrumar. Ver tudo\nisso me deixava feliz! Feliz por ver que ela estava\nbem,\nNaquela noite, eu fui dormir mais contente do que\nnos outros dias, não só pela carta, ou pela boa\nnotícia...\nMas por saber que meus dias vinham sendo melhores\ngraças a uma companheira incrível que vivia comigo.\nFiquei surpreso. E feliz. Thais, minha mãe de\n41\n"
+    },
+    {
+      "paginaPDF": 42,
+      "indiceMiolo": 40,
+      "arquivo": "paginas/042.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 43,
+      "indiceMiolo": 41,
+      "arquivo": "paginas/043.webp",
+      "texto": "CAPÍTULO IV\nA Primavera em Nós\nT\nudo vinha sendo meio corrido e,\nsinceramente, eu estava bem cansado\ne estressado. Nunca fui de mostrar\nisso pra ninguém. Nos meus momentos de estresse,\ncansaço, tristeza — ou seja lá o que for de ruim —\nninguém nunca percebia. Bom, com exceção da\nestava bem. Parecia que sabia quando eu estava mal.\nThais. Ela sempre foi bem insistente em ver se eu\n43\n"
+    },
+    {
+      "paginaPDF": 44,
+      "indiceMiolo": 42,
+      "arquivo": "paginas/044.webp",
+      "texto": "Nesses dias, eu e a Liena não conversávamos muito.\nMesmo parecendo meio anticlimático, ela sempre me\nolhava com um sorriso, e eu fazia o possível pra\nresponder com o mesmo. Era complicado. Já haviam\nse passado dois meses desde que ela chegou, e mesmo\nque tudo isso tenha sido muito bom, também estava\nsendo bem complexo.\nA Sophie andava meio sumida, o que me\npreocupava. E, nas últimas cartas das minhas irmãs,\nelas diziam que tudo por lá andava meio quieto sem\nmim. Eu sentia falta delas. Mas, de certa forma, sabia\nque estava vivendo uma fase diferente da minha vida\n— com seus lados bons e ruins.\nNunca me aproximei de alguém da forma como me\naproximei da Liena nos últimos meses. Era curioso,\nmas divertido.\nDurante esse tempo, Liena me perguntava se eu\nestava bem. E, por mais estranho que pareça, depois\nde um tempo com ela insistindo, acabei respondendo\nque não.\nEla me olhou preocupada e perguntou:\n— Você quer conversar?\nRespondi com a cabeça que não, e segui meu dia.\n44\n"
+    },
+    {
+      "paginaPDF": 45,
+      "indiceMiolo": 43,
+      "arquivo": "paginas/045.webp",
+      "texto": "Lembro que, nesse dia, parei pra escrever. Liena\nme fez um café, sentou-se ao meu lado e tentou\ndisfarçar que estava lendo — mas dava pra perceber.\nEu ri e entreguei o papel pra ela. Era o começo de um\npoema:\n“As flores caem no outono\nO sol traz o calor do verão\nA neve cai no inverno\nE, na primavera, a beleza das flores por todo lado\nestarão\nA beleza das fases das estações\nBelas e diferentes como nossas personalidades e\nemoções”\nLiena sorriu e disse:\n— A gente se conheceu no final do inverno e agora\nestamos na primavera. Nunca vi as estações dessa\nforma. Sempre achei bonito como elas mudam o\nclima e o cenário ao nosso redor... mas acho que\nentendi a ideia desse poema. As estações mudam o\nmundo fora da gente, assim como nossas emoções e\npersonalidades mudam por dentro. Isso traz beleza à\nvida, né?\n45\n"
+    },
+    {
+      "paginaPDF": 46,
+      "indiceMiolo": 44,
+      "arquivo": "paginas/046.webp",
+      "texto": "Liena sempre foi muito detalhista. Sempre percebi\nisso nela. Foi interessante ver como ela interpretou\naquele pequeno verso, porque parecia cada vez mais\nque ela me entendia. Então senti que era o momento\nde desabafar... abrir tudo que minha cabeça maluca\ntava pensando.\n— Uau... você andou lendo muito meus poemas ou\ntá só reflexiva hoje? — brinquei. — Mas, olha, você\nestá certa. Na verdade... a gente pode conversar\nagora, Li?\nEla assentiu com a cabeça, se aproximou e fez um\ncarinho nas minhas costas, como uma massagem. E\neu comecei a falar:\n46\n"
+    },
+    {
+      "paginaPDF": 47,
+      "indiceMiolo": 45,
+      "arquivo": "paginas/047.webp",
+      "texto": "— Sempre no começo das estações, as coisas\nmudavam lá em casa. Era uma correria: eu\nestudando, a Cora e a Serê trabalhando. Junto com a\nFlora, nossa mãe de sangue, a gente cuidava da horta\nsuas aventuras... Quando eu não ia junto, corria pra\ndar um abraço nela. Ela nunca foi de contato físico,\nmas nunca negou um abraço meu. Sempre trazia\nhistórias novas e lembrancinhas. Era tudo tão bom...\ncomo esse seu carinho. Sei lá, só queria dizer: isso me\najuda a me sentir melhor. Valeu, Li.\ne dos animais dela. E a Thais sempre chegava das\n47\n"
+    },
+    {
+      "paginaPDF": 48,
+      "indiceMiolo": 46,
+      "arquivo": "paginas/048.webp",
+      "texto": "— Enfim... tá tudo corrido, mas não como antes.\nSinto saudades das minhas irmãs, das minhas duas\nmãezinhas. É maluquice, porque aqui também tá\ncorrido, mas nunca vai ser igual. Eu sei que a gente já\nconversou sobre você um tempo atrás, e você\ndesabafou comigo... Acho que entende. Você está\nlonge da sua família há um tempo. Eu nunca fiquei\ntanto tempo longe da minha. Desculpa dizer isso,\nporque sei que pra você é pior. Eu ainda vou rever as\nminhas. Você... talvez não veja a sua.\n— Agora tô começando a entender, pelo menos um\npouco, o quanto isso dói.\n— Você vem sendo uma pessoa incrível, Li.\nAgradeço por estar aqui comigo todos os dias.\nPercebo cada vez mais o quanto somos parecidos.\nObrigado por ser uma companhia tão especial. E saiba\nque eu tô aqui se precisar.\nLiena sorria enquanto eu deitava no ombro dela.\nParecia que ela achou estranho, mas também\npercebeu que eu precisava de apoio naquele\nmomento. Então a conversa continuou:\n48\n"
+    },
+    {
+      "paginaPDF": 49,
+      "indiceMiolo": 47,
+      "arquivo": "paginas/049.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 50,
+      "indiceMiolo": 48,
+      "arquivo": "paginas/050.webp",
+      "texto": "— Eu sei... sempre foi complicado pra mim falar\nsobre tudo aquilo. Você sabe que eu não sou de me\nabrir! Fico feliz que tenha se expressado comigo, e\nque eu seja alguém importante pra você. Pra mim\ntambém tem sido tudo confuso e exaustivo. Ando\nansiosa com tudo isso... me sinto meio doida, sei lá!\nMas vai ficar tudo bem. Eu sempre fico bem no final.\nSou assim desde pequenininha.\n— Vamos fazer assim? Você cuida de mim, certo? Já\nvem cuidando esse tempo todo. Então, se precisar,\nenquanto a gente estiver aqui, pode contar comigo\ntambém. Quero poder cuidar de você. Um cuida do\noutro e... no fundo, tá tudo certo. Acho curioso, mas\nbonito, o quanto a gente parece.\nSorri e apenas concordei com a cabeça.\nEra tão maluco o quanto Liena era uma pessoa\nincrível. Alguém diferente. A gente estava vivendo\numa fase no mundo onde as pessoas mais julgavam\ndo que tentavam entender umas às outras. E eu\nentendo que a Li foi assim no nosso primeiro\nencontro... Mas todo mundo erra. Somos humanos.\nDesde então, ela foi mudando — a cada dia. Se\ntornando mais do que só uma amiga. Se tornando\numa companheira.\n50\n"
+    },
+    {
+      "paginaPDF": 51,
+      "indiceMiolo": 49,
+      "arquivo": "paginas/051.webp",
+      "texto": "Ela era apoio. Era carinho. Era amor.\nEmpatia.\nConforto.\nSinceridade.\nGentileza.\nEla me surpreendia todos os dias.\nE, sinceramente... não sei como vai ser me despedir\ndela.\nNão sei explicar o que foi aquele momento, mas no\nfundo, eu sabia:\nLiena era especial.\nE naquele instante... isso era tudo que importava.\nApenas aproveitei o momento.\nO conforto de estar ao seu lado.\nE aquele sorriso — fofo e sincero —\nde uma companhia que, depois daquele dia, eu sabia:\nia deixar saudade.\nMas isso... fica pra outra hora.\n51\n"
+    },
+    {
+      "paginaPDF": 52,
+      "indiceMiolo": 50,
+      "arquivo": "paginas/052.webp",
+      "texto": "CAPÍTULO V\nAsas Para Voar\nF\nazia três meses que a Liena estava\nmorando comigo. Dias tranquilos, dias\ncorridos… no fundo, tudo fazia parte\nda vida. E, sinceramente, tinha se tornado normal\nviver com alguém. Na verdade, o chalé tinha ficado\nmais divertido e aconchegante. No meio de tudo, eu\nsempre fazia o possível pra passar um tempo com ela.\nSentia que o momento de sua partida estava\npróximo. E, na minha cabeça, eu tentava estar em paz\ncom isso — aceitar que era o começo de uma nova\nfase para ela. Que talvez ela finalmente fosse explorar\no mundo que sempre sonhou. Mas, no fundo, ela\nvinha sendo uma das melhores pessoas que eu\nconheci em anos.\nE mesmo entendendo que pessoas vêm e vão, como\neu sempre digo… eu sabia que essa despedida ia doer.\nO tempo passava e eu decidi chamá-la pra\nconversar:\n52\n"
+    },
+    {
+      "paginaPDF": 53,
+      "indiceMiolo": 51,
+      "arquivo": "paginas/053.webp",
+      "texto": "— Bom, Li... aqui na montanha é ótimo pra ver\nestrelas. E tá previsto uma chuva de meteoros hoje,\nsegundo a Sophie. Não quer ver comigo, não? Isso não\nacontece com tanta frequência... e, bom, acho que\nseria legal ter alguém pra me fazer companhia, sabe?\nEla sorriu e assentiu com a cabeça. Estava fazendo\num bolo, e até hoje não entendo o motivo disso, mas\ntudo bem. Decidi escrever um poema pra ela naquele\ndia — e, sinceramente, parecia que meu corpo e\nmente sabiam que aquela chuva de meteoros era um\nsinal. Eu sentia que algo estava para acontecer.\n53\n"
+    },
+    {
+      "paginaPDF": 54,
+      "indiceMiolo": 52,
+      "arquivo": "paginas/054.webp",
+      "texto": "A noite chegou e a insegurança bateu. Meu coração\npalpitava mais forte que o normal. Ansiedade e medo\npareciam dominar. Liena sentou-se na minha frente e\nfalou:\n— O que foi? Nunca te vi assim...\nMesmo preocupado, eu sorri.\n— Tá tudo bem — disse.\nEu sei que ela não acreditou, mas… eu também não\nmudaria nada.\nLi pegou o bolo e fomos pra fora. Então, ela insistiu:\n— Você tem certeza que está bem?\nPercebi que não dava mais pra fingir. Respirei\nfundo.\n— Sinceramente, meu corpo tem medo de te\nperder… de te ver ir embora. Os dias por aqui não vão\nser os mesmos sem você. Mas... sabendo que esse dia\nvai chegar, eu escrevi isso pra você. Não sabia quando\nentregaria, mas... acho que pode ser agora.\nEla me olhou com um misto de preocupação,\ncarinho e felicidade. Pegou a carta da minha mão e\ncomeçou a ler:\n54\n"
+    },
+    {
+      "paginaPDF": 55,
+      "indiceMiolo": 53,
+      "arquivo": "paginas/055.webp",
+      "texto": "\"Querida Li,\nEm momentos difíceis, você foi um porto seguro pra\nmim.\nUma companheira que, sinceramente, jamais vou\nesquecer.\nVocê é uma luz brilhante no meio do nevoeiro.\nCada momento contigo foi especial.\nSei que tivemos complicações — e isso é normal.\nAntes de voar para longe e seguir o seu caminho,\nsaiba que jamais vou insistir para que fique.\nEu sei do seu sonho e quero que o siga.\nEntão nem pense em ficar por mim, agora.\nNo futuro… quem sabe. Pode voltar.\nFicarei feliz em te ver novamente.\nVocê é simplesmente especial. Magnífica.\nUma pessoa marcante por onde passa.\nE, se eu for te deixar algumas palavras antes do\npoema,\nestas seriam:\nEu te amo.\"\nLiena sempre dizia que era resistente a chorar.\nMas, pelas suas reações, eu percebia que ela estava\nsegurando as lágrimas. A chuva de meteoros\ncomeçava, e ela iniciava a leitura do poema:\n55\n"
+    },
+    {
+      "paginaPDF": 56,
+      "indiceMiolo": 54,
+      "arquivo": "paginas/056.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 57,
+      "indiceMiolo": 55,
+      "arquivo": "paginas/057.webp",
+      "texto": "\"Sei que você criou asas pra voar\nE, no fundo, também sei que, em uma esquina do\nuniverso, ainda vou te reencontrar\nA gente vai estar distante\nMas o sol tem que se pôr pra depois nascer radiante\nO chalé não será o mesmo sem nossas conversas\nNem nas fases boas, nem nas mais adversas\nE sei que você vai deixar saudade\nEntão siga forte em frente\nDerrube qualquer muro, enfrente a tempestade\nNunca te contei, mas dentro de ti há o poder\nDe mudar esse mundo onde viemos viver\nTrazer o bem ou o mal, escolher com o coração\nEntão seja forte — de corpo e de intenção\nPorque você pode tudo o que quiser\nCom esse seu jeito tão especial\nSaiba que eu amo te ver sorrir\nE sei que também vou sentir falta disso aqui\nEntão siga a sonhar, porque sonhar de longe é triste\nSonhar junto é melhor — você existe\nNos meus versos, nas minhas lembranças, na emoção\nObrigado por dividir comigo o tempo e o coração.\"\n57\n"
+    },
+    {
+      "paginaPDF": 58,
+      "indiceMiolo": 56,
+      "arquivo": "paginas/058.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 59,
+      "indiceMiolo": 57,
+      "arquivo": "paginas/059.webp",
+      "texto": "Liena não conseguiu mais segurar as lágrimas. Mas,\nde forma surpreendente, seu corpo começou a levitar\nlevemente. Seus cabelos se soltaram com o vento. Ela\nestava linda — mágica. Lembro de cada detalhe.\nEla parecia assustada, curiosa... e, ao descer, eu\nsorri e pedi um abraço. Ela deitou a cabeça no meu\npeito — e, acidentalmente, sua mão me queimou.\nEu reagi com susto, mas, de repente, ela tentou\nfazer fogo com as mãos… e conseguiu. Seus olhos\nbrilharam.\n— Como? — ela perguntou.\nSorri e contei sobre a antiga lenda que estudei… de\nalguém que, um dia, despertaria todos os elementos.\nPedi que tentasse controlar a água — e ela conseguiu.\n59\n"
+    },
+    {
+      "paginaPDF": 60,
+      "indiceMiolo": 58,
+      "arquivo": "paginas/060.webp",
+      "texto": "A lenda/profecia, seja lá o que fosse, se\nconcretizava ali — diante de mim — com a pessoa\nque, no fundo, eu sempre soube que era a escolhida.\nLiena ficou brava por eu nunca ter contado isso\nantes, mas logo entendeu. Seu sorriso era belo.\nVoltou a me abraçar e disse:\n— Obrigada por tudo!\nEssas palavras foram como música.\nMesmo sendo forte e, às vezes, tímida,\nmesmo sendo dramática e um pouco irritante\n(porque sempre queria estar certa nas nossas\ndiscussões bobas)...\nLiena era empática. Gentil. Carinhosa.\nAcolhedora. Amorosa.\nMinha companheira.\nEu a olhei nos olhos e disse:\n— Você tá pronta. Vai viver seu sonho. Conheça\nesse mundo. Não pare por nada. Você é incrível.\nLiena sorriu e perguntou:\n— Mas… e você? Vai ficar tudo bem? Vou sentir sua\nfalta...\nApenas a apertei mais forte no abraço e respondi:\n— Tá tudo bem. Um dia, neste mundo, a gente\nainda vai se encontrar. Isso eu te prometo.\n60\n"
+    },
+    {
+      "paginaPDF": 61,
+      "indiceMiolo": 59,
+      "arquivo": "paginas/061.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 62,
+      "indiceMiolo": 60,
+      "arquivo": "paginas/062.webp",
+      "texto": "Ela se aconchegou nos meus braços. E eu sabia:\naquele era, talvez, um dos últimos momentos com\nela.\nPelo menos por um tempo.\nNaquela noite, fui dormir com o coração apertado.\nPorque no dia seguinte… ela iria embora.\nE aquela dor era a dor da despedida de uma\ncompanheira tão amada.\nMas junto com a dor…\ntambém existia alegria.\nA alegria de vê-la voar.\nDe saber que ela estava pronta pra viver.\nE no fundo… eu sentia:\nessa história ainda não tinha terminado.\n62\n"
+    },
+    {
+      "paginaPDF": 63,
+      "indiceMiolo": 61,
+      "arquivo": "paginas/063.webp",
+      "texto": "CAPÍTULO VI\nDias de Calma,\nEcos de Saudade\nF\niquei pouco mais de três anos sem ir\npara o chalé. Nesse tempo, fiquei em\nteve uma menina que recebeu o nome de Lilia. Ela já\ntinha três aninhos e era uma das minhas principais\nfontes de força pra lidar com a saudade da Liena.\nEra estranho... parecia que a Liena já tinha se\ntornado parte da minha vida, mesmo eu sabendo que\num dia ela iria embora.\nContinuei a escrever cartas, mas não sabia para\nonde enviá-las, já que a Liena poderia estar em\nqualquer lugar do mundo. Eu sentia sua falta.\nFelizmente, voltar a conviver principalmente com a\nSerena e a Cora me ajudava a me manter feliz. Elas\nsempre arranjavam algo pra eu fazer — o que acabava\nme deixando meio doido, mas me distraía.\ncasa com minhas irmãs e mães. Thais\n63\n"
+    },
+    {
+      "paginaPDF": 64,
+      "indiceMiolo": 62,
+      "arquivo": "paginas/064.webp",
+      "texto": "A Flora me deu uma raposa de estimação, que eu\nchamei de Nike. Ela virou uma ótima companhia para\nos momentos de escrita e descanso — que muitas\nvezes eram interrompidos pela energia da Lilia, que\ncorria e pulava, sempre me arrancando um sorriso.\nNo fundo, eu começava a entender como a Cora e a\nSerê se sentiam quando eu era a criança da casa.\nCerto dia, a Lili até chegou a me interromper e\nperguntou:\n— O que é isso, Tato?\nEntão comecei a explicar:\n64\n"
+    },
+    {
+      "paginaPDF": 65,
+      "indiceMiolo": 63,
+      "arquivo": "paginas/065.webp",
+      "texto": "— Bom, como a mamãe, eu também escrevo sobre\nminhas aventuras... mas eu escrevo muito mais.\nQuando você nasceu, eu não estava aqui nos seus\nprimeiros dias. Eu estava numa montanha bem longe,\nno meu chalé. E, geralmente, eu não demoro tanto\npra voltar... mas da última vez, conheci uma grande\ncompanheira. Uma moça chamada Liena. Ela era\nincrível. Diferente de você, que logo cedo aprendeu o\nelemento do fogo por causa da sua energia alegre,\ninteligência e força, a Li não tinha nenhum elemento,\nmesmo tendo quase a minha idade. Aconteceu muita\ncoisa na vida dela antes de a gente se conhecer, e ela\nestava sozinha. Então cuidei dela por um tempo, até\nque ela conseguisse se cuidar sozinha. Ela foi muito\nimportante pra mim. Eu sinto falta dela. Espero poder\nvê-la de novo... talvez um dia.\nLili me abraçou. Mesmo tão nova, eu sentia que ela\nentendia que eu estava triste ao contar aquilo. E logo\ndisse:\n— Tá tudo bem, Tato! Vocês vão se ver um dia,\ntenho certeza! E... por que você não tem poderes?\nAcho que nunca me explicou isso.\n65\n"
+    },
+    {
+      "paginaPDF": 66,
+      "indiceMiolo": 64,
+      "arquivo": "paginas/066.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 67,
+      "indiceMiolo": 65,
+      "arquivo": "paginas/067.webp",
+      "texto": "Essa pergunta me pegou justamente onde sempre\nfui mais intrigado. Mas é claro que eu nunca deixei de\nestudar para entender isso. Então expliquei:\n— Acontece com poucas pessoas, mas... é como se a\ngente não tivesse magia no corpo. Nem eu entendo\ndireito como funciona. Essas pessoas acabam\naprendendo a fazer as coisas de outras formas. Em\nbatalhas, por exemplo, usam armas como espadas e\narcos. No dia a dia, usamos ferramentas — tipo um\ncantil pra pegar água ou madeira pra acender uma\nfogueira. É bem comum as pessoas se unirem pra\ncompletar os elementos umas das outras nas\naventuras. Eu sou um dos poucos que se aventura\nsozinho... e sem elemento nenhum. Mas a Li\ndescobriu o dela — só que isso é uma história pra\noutra hora.\nLili parecia curiosa pra saber qual era o elemento\nda Liena, mas eu decidi deixar pra depois. Naquele\nmomento, eu nem queria saber quantas perguntas ela\nfaria ao descobrir que a Li controlava todos.\n67\n"
+    },
+    {
+      "paginaPDF": 68,
+      "indiceMiolo": 66,
+      "arquivo": "paginas/068.webp",
+      "texto": "Então decidimos brincar. Lili corria pra lá e pra cá,\ntoda agitada, enquanto eu — que sempre saí muito —\nnunca fui exatamente atlético. O tempo passava e\nmeus dias vinham sendo mais calmos e simples, o que\nera muito bom. Mas eu sentia que algo faltava... A\nconfusão de tentar entender a história da Li, as\ncomidas que ela preparava, e principalmente seu\nsorriso — que eu não via há tanto tempo.\n68\n"
+    },
+    {
+      "paginaPDF": 69,
+      "indiceMiolo": 67,
+      "arquivo": "paginas/069.webp",
+      "texto": "pra conversar. Sempre carinhosa e acolhedora,\nminha segunda mãe era uma pessoa incrível. Mas,\ndessa vez, ela parecia diferente:\n— Olha, eu tenho duas notícias pra te dar. Uma boa\ne uma ruim. Vamos lá...\nMesmo aflito, me preparei pra ouvir o que viesse.\n— A parte ruim... bem, uma guerra vai começar.\nPelo que dizem, uma bruxa maluca se revoltou e quer\n\"dominar o mundo\". Vai saber. A parte boa é que tem\numa pessoa com ela… e essa pessoa domina todos os\nelementos. Sei que sente falta da Liena, e\nsinceramente, pelo que a gente sabe… só pode ser ela.\nEla pausou, como se hesitasse.\nDepois de brincar com a Lili, a Thais me chamou\n69\n"
+    },
+    {
+      "paginaPDF": 70,
+      "indiceMiolo": 68,
+      "arquivo": "paginas/070.webp",
+      "texto": "— Eu não ia te contar isso porque...\n— Porque eu poderia querer entrar no meio disso\ntudo só pra ver a Li de novo — completei por impulso.\n— Não vou ser eu quem vai te impedir. Você já está\ncrescido e tem que fazer suas escolhas. Suas irmãs\npodem tentar, porque se preocupam contigo. Mas...\neu sei o quanto você se importa com ela. Então, no\nfim das contas, vai de você. Só peço: pense bem na\nsua decisão.\nEu segurei a mão dela e a levei até a casa da Serê, da\nCora e da Flora. Levamos a Lili junto. Naquele\nmomento, reuni toda a minha família em um só\nlugar. E, com firmeza, anunciei minha decisão:\nvai me explicar melhor pra onde eu tenho que ir.\nMãe… eu sei que você se preocupa. Mas você mesma\nme inspirou a me aventurar nesse mundo. Essa é uma\nnova jornada. E desta vez, eu quero voltar com a\nLiena. Serê, Cora… sei que é inusitado, mas queria\nque vocês fossem comigo. Sinto que vou precisar de\nvocês.\nThais assentiu e respondeu:\n— Eu vou tentar reencontrar a Li. Tha, você\n70\n"
+    },
+    {
+      "paginaPDF": 71,
+      "indiceMiolo": 69,
+      "arquivo": "paginas/071.webp",
+      "texto": "Olhei para Flora, minha mãe de sangue.\n— A gente volta logo, tá? Até porque… eu nunca\ndeixaria nossas flores, plantas, frutas e legumes todos\npra você cuidar sozinha.\nEntão me virei para a Lilia.\n— Irmãzinha… eu te amo. Enquanto eu estiver fora,\ncuida da Nike pra mim? Ela vai adorar a sua\ncompanhia. E... quando eu voltar, vou trazer uma\namiga pra te conhecer.\nSerê e Cora concordaram em ir comigo — mesmo\npreocupadas com o que nos esperava. Lili parecia\napreensiva, mas confiante com minha escolha.\nfeliz e triste ao mesmo tempo. Thais estava\n71\n"
+    },
+    {
+      "paginaPDF": 72,
+      "indiceMiolo": 70,
+      "arquivo": "paginas/072.webp",
+      "texto": "Flora me pediu um abraço. Eu a abracei, e ela me\napertou forte, me dando um beijo na testa.\nTodos se uniram num grande abraço. Uma família\ndividida em histórias diferentes, mas unida no que\nimporta: no afeto.\nAquela noite marcou o início do que poderia ser o\ndesfecho de uma velha e profunda história — minha\nhistória com Liena.\n72\n"
+    },
+    {
+      "paginaPDF": 73,
+      "indiceMiolo": 71,
+      "arquivo": "paginas/073.webp",
+      "texto": "CAPÍTULO VII\nVoltando onde tudo começou\nA\nntes de tudo, eu passei no chalé para\npegar algumas das minhas coisas. Mas,\nquando cheguei lá, fui surpreendido\npor diversas cartas — todas com a mesma letra e,\nestranhamente, dobradas do mesmo jeito. Logo quis\nsaber quem as havia enviado. Por mais que o chalé\nfosse um canto pessoal meu, meus amigos e minha\nfamília sabiam onde ele ficava, caso precisassem de\nmim.\n73\n"
+    },
+    {
+      "paginaPDF": 74,
+      "indiceMiolo": 72,
+      "arquivo": "paginas/074.webp",
+      "texto": "Antes mesmo de olhar os remetentes daquelas\ncartas, decidi ir até o quarto de hóspedes — que\nestava mais para o quarto da Liena. Era estranho: as\ncoisas dela ainda estavam ali. Eu nunca tive coragem\nde tirar. Mesmo sem ir lá há tanto tempo, aquele\nespaço parecia ainda carregado da presença dela.\nSerena comentou:\n— Parece que a sua antiga colega de quarto gostava\nmuito de ler. Acho que a gente ia se dar bem... Por\nmais que, bom... ela pode estar tentando literalmente\ndominar o mundo. E agora eu não sei.\nRespondi, meio irritado:\n— Tem algo de errado, Tata. A Liena não seria\nassim. Ela é doce, é gentil... Não gosto de ouvir você\nfalando assim dela.\n74\n"
+    },
+    {
+      "paginaPDF": 75,
+      "indiceMiolo": 73,
+      "arquivo": "paginas/075.webp",
+      "texto": "Mesmo surpresa com minha reação, Serê só\naceitou. Cora também quis comentar:\n— Parece que você realmente se importa com ela,\nmaninho. Mas não pode se precipitar nas decisões. A\ngente te apoia em quase tudo, mas, desta vez, as\ncoisas podem acabar sendo mais complicadas.\nNo fundo, talvez elas estivessem certas — mesmo\nque eu não quisesse aceitar.\nO mais estranho foi encontrar uma carta embaixo\ndo travesseiro da Liena. Era um recado curto:\n“Passei aqui mais uma vez. Uma pena que você não\nestava! Esse recadinho tá aqui caso você o ache. Saiba\nque deixei uma coisa no armário da cozinha de\npresente pra você. Tá tudo sendo corrido, mas espero\nque goste das cartas...\nSinto saudades!\nASS: Liena — ou como você sempre gostou de me\nchamar, Lili.\n75\n"
+    },
+    {
+      "paginaPDF": 76,
+      "indiceMiolo": 74,
+      "arquivo": "paginas/076.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 77,
+      "indiceMiolo": 75,
+      "arquivo": "paginas/077.webp",
+      "texto": "Ela tinha estado ali. Eu havia deixado uma chave\ncom ela, caso quisesse vir ao chalé mesmo que eu não\nestivesse. E, sobre o presente... bom, minhas irmãs\nlogo encontraram e Serê gritou:\n— Desde quando tem esses bolinhos aqui? E desde\nquando você sabe cozinhar?\nSaí correndo e peguei a forma de bolinhos das\nmãos dela, dizendo:\n— Desculpa a ignorância, só reagi sem pensar... É\nque eles são muito especiais. Não fui eu que fiz, foi a\nLiena. Ela passou por aqui há alguns dias e deixou.\nEstão ainda frescos... e ela sempre foi boa na cozinha.\nEstão deliciosos.\n77\n"
+    },
+    {
+      "paginaPDF": 78,
+      "indiceMiolo": 76,
+      "arquivo": "paginas/078.webp",
+      "texto": "Dividi com as duas os bolinhos e corri para\nprocurar a carta mais nova que a Li tinha escrito.\nEstávamos com pressa, então não dava pra ler todas\n— por mais que eu quisesse. Por sorte, ela havia\ncolocado datas em todas. Tinham cartas de três anos\natrás... aquilo me deixava mal. Eu sempre quis saber\nalgo sobre a Li, mas só de pensar nela e nas nossas\nmemórias juntos, já doía por dentro, mesmo quando\neu sorria.\nDepois de procurar entre mais de trinta cartas,\nachei a mais recente. Ela tinha uma semana. Pedi um\ntempo para minhas irmãs, fui até o “quarto da Liena”\ne comecei a ler com atenção:\n78\n"
+    },
+    {
+      "paginaPDF": 79,
+      "indiceMiolo": 77,
+      "arquivo": "paginas/079.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 80,
+      "indiceMiolo": 78,
+      "arquivo": "paginas/080.webp",
+      "texto": "Oi,\nPassei aí há uma semana, não te vi. Não sei se leu as\ncartas e só me ignorou, ou não...\nEssa é a última carta que vou te enviar. Quero te\ncontar como estão as coisas por aqui. Não venho tendo\nos dias mais tranquilos da minha vida. Muita coisa\nestá acontecendo.\nEu mudei. A vida me mudou nesses três anos, sabe?\nConheci uma bruxa... Ela disse que tinha grandes\nplanos e que iria me ensinar a controlar melhor meus\nelementos — e até a me apresentar algumas das\nmagias das bruxas.\nQuase ninguém sabe que sou eu a pessoa capaz de\ncontrolar todos os elementos. Isso me assusta. Me\ndeixa insegura diversas vezes.\nTenho ansiedade pra saber o que vai virar deste\nmundo... A cada dia, sinto falta das suas cartas, dos\nseus poemas, dos seus livros... eles faziam parte da\nminha rotina.\nQueria saber como você está. Queria poder cuidar de\nvocê quando precisasse, te cobrar pra dormir direito,\ntomar menos café e te dizer que pode contar comigo.\n80\n"
+    },
+    {
+      "paginaPDF": 81,
+      "indiceMiolo": 79,
+      "arquivo": "paginas/081.webp",
+      "texto": "Passei no chalé só uma vez e as cartas estavam todas\nno chão. Não sei se foi minha magia de teletransporte\nou se você nunca se importou com elas.\nAcho fofo o quarto de hóspedes seguir do mesmo\njeitinho. Espero que tenha encontrado meu recado\nsobre os bolinhos.\nSinto saudades. Espero que a gente possa se ver logo.\nNão ando tendo tempo pra nada. Minha cabeça tá\nconfusa, me cobro demais, tô ansiosa demais.\nTudo isso me deixa triste, estressada e exausta.\nMas, como sempre, eu vou ficar bem. Prometo.\nSei que se preocupa... ou ao menos se preocupava...\nSei lá.\nFica bem, tá?\nASS: Liena\nTanta coisa tinha acontecido... Depois de ler, eu\nestava ainda mais preocupado com ela. Eu sabia que\nela sabia se cuidar — mas, no fundo, nunca aceitei\nque ela fizesse isso sozinha. Quem era essa bruxa?\nPor que ela estava com ela? Essas perguntas ficariam\npara depois. Naquele momento, eu tinha certeza de\numa coisa: era hora de agir.\n81\n"
+    },
+    {
+      "paginaPDF": 82,
+      "indiceMiolo": 80,
+      "arquivo": "paginas/082.webp",
+      "texto": "Não ia esperar mais.\nOlhei para minhas irmãs e disse:\n— Eu tô pronto. Vamos nessa. Tá na hora de eu\nfinalmente rever a Li.\nMesmo preocupadas, elas apenas aceitaram. E\nentão, mesmo com um pouco de medo, partimos. Eu\nsó levava comigo a força de vontade e a esperança de\nque tudo — finalmente — iria dar certo.\n82\n"
+    },
+    {
+      "paginaPDF": 83,
+      "indiceMiolo": 81,
+      "arquivo": "paginas/083.webp",
+      "texto": "CAPÍTULO VIII\nO Peso de uma Escolha\nF\nomos chegando perto de um lugar\ndevastado. Era tenebroso e dava\ncalafrios em quem por ali passasse,\nmas no fundo, era um sinal de que estávamos nos\naproximando do destino.\nA cada passo, eu sentia o perigo. Era o maior\ndesafio que enfrentávamos até então. Encontramos\num grupo numeroso — cerca de cem pessoas,\narmadas e equipadas. E entre elas, reconheci uma\namiga: Iris, uma grande bruxa. Me aproximei e\nperguntei:\n— Oi, Iris. O que fazem em um lugar como este?\nPelo fato de você estar aqui, não deve ser coisa boa.\nConcordando com a cabeça, ela respondeu:\n— Bem observado. Por mais que eu tenha ficado\nfeliz em te ver, a situação é complicada. Estamos\ntentando deter uma bruxa que quer dominar o\nmundo, junto de sua discípula. Como uma das bruxas\nmais influentes, não posso ficar parada.\n83\n"
+    },
+    {
+      "paginaPDF": 84,
+      "indiceMiolo": 82,
+      "arquivo": "paginas/084.webp",
+      "texto": "Eu sabia que estávamos no lugar certo.\nSerena se aproximou, séria:\n— Olha, eu sei que a gente está no caminho certo.\nMas o que vamos fazer é loucura. Muito perigoso. Por\nfavor, toma cuidado.\nCora, sempre mais insegura, veio me abraçar com\nforça. Senti seu medo, sua preocupação, e também o\ncalor de um abraço que parecia de despedida. No meu\nouvido, ela sussurrou:\n— Te amo, maninho. Por favor, se cuida.\n84\n"
+    },
+    {
+      "paginaPDF": 85,
+      "indiceMiolo": 83,
+      "arquivo": "paginas/085.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 86,
+      "indiceMiolo": 84,
+      "arquivo": "paginas/086.webp",
+      "texto": "Tudo aquilo parecia o fim, mas eu estava decidido.\n— Iris — falei —, se a discípula for quem estou\npensando, eu vou dar um sinal. Quando isso\nacontecer, só te peço uma coisa: não a ataque. Deixa\ncomigo.\nEla assentiu, mesmo sem entender muito bem.\nAvançamos. \nEstávamos \npreparados \n— \nou\ntentávamos estar. Então vimos duas figuras se\naproximando. Ficamos imóveis, incertos. Foi quando\nempurrei Cora com tudo para o lado: uma bola de\nfogo passou de raspão.\nEsqueletos surgiram. Necromancia. Uma magia\nproibida pelas bruxas. Seu uso, além de poderoso, é\ndesonroso — levantar os mortos contra sua vontade.\nAquilo era real e perigoso. Mas algo dentro de mim\nme fazia seguir em frente.\nLogo vimos quem eram. A bruxa era Lenora, uma\ndesertora conhecida por estudar magias proibidas.\nAchávamos que ela havia morrido ou se escondido.\nMas ao seu lado… estava Liena.\nEla estava crescida. Bela como nunca. Seu brilho\nera como o de uma estrela. Mas havia pintado o\ncabelo que tanto prezava. E não era só a aparência —\nela tinha mudado.\n86\n"
+    },
+    {
+      "paginaPDF": 87,
+      "indiceMiolo": 85,
+      "arquivo": "paginas/087.webp",
+      "texto": "Dei o sinal para Iris. Os outros focaram em Lenora.\nLiena, ao me ver, se enfureceu. Tentei me\naproximar, e ela lançou gelo contra mim, cortando\nminhas pernas e braços. Serena correu para atacá-la,\nmas gritei para impedi-la. Liena ergueu paredes de\npedra ao nosso redor. Estávamos isolados.\nMesmo ferido, eu não queria machucá-la. Ela\ntentava me prender com vinhas que brotavam do\nchão. Estava exausto, sem entender. Aquela não era a\nLiena que conheci. Mas então, ela gritou:\n87\n"
+    },
+    {
+      "paginaPDF": 88,
+      "indiceMiolo": 86,
+      "arquivo": "paginas/088.webp",
+      "texto": "— Por que você tá aqui?!\nSeu tom misturava ódio e confusão. Tentei\nresponder:\n— Li, me escuta!\nEla me acertou com uma pedra no rosto e explodiu:\n— Por que eu deveria te escutar?! As coisas não são\ncomo antes! Por que você fez isso?! Por que mentiu\npra mim?! Me fez confiar em você… pra isso?!\n88\n"
+    },
+    {
+      "paginaPDF": 89,
+      "indiceMiolo": 87,
+      "arquivo": "paginas/089.webp",
+      "texto": "Minhas forças estavam acabando. Mal consegui\ndizer:\n— Eu não sei o que ela te disse… mas, Liena, eu\nnunca menti pra você. Me desculpa por não ter\nrespondido suas cartas… Eu não voltei pro chalé.\nPassei um tempo com minha família.\nEspecialmente com minha irmãzinha, que sabe o\nquanto eu te amo, porque falo de você pra ela.\nSenti sua falta. Chorei por não te ver.\nAmei seus bolinhos. Amei te ver de novo.\nNão queria que fosse assim.\nEssa não é você. Por favor… volta a ser a Lili.\nCaí no chão.\nMas antes que meu corpo tocasse o solo, Liena me\nsegurou. Ela chorava, repetindo:\n89\n"
+    },
+    {
+      "paginaPDF": 90,
+      "indiceMiolo": 88,
+      "arquivo": "paginas/090.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 91,
+      "indiceMiolo": 89,
+      "arquivo": "paginas/091.webp",
+      "texto": "— Desculpa… desculpa… eu não queria te\nmachucar. Eu também me importo com você. Mas a\nLenora disse… disse que o dono daquele chalé tinha\nmatado minha família… E que eu devia tirar minhas\npróprias conclusões.\nO ódio me dominou. Eu perdi o controle…\nMesmo em dor, a olhei e disse:\n— É claro que não fui eu, meu bem. A Lenora é uma\ndesertora. Usa necromancia, entre outras magias\nproibidas. Achávamos que ela estava morta. Isso fica\npra depois. Só me diz… você aprendeu magia de\ncura?\nEla assentiu e começou a me curar. Mesmo não\nconseguindo curar tudo, o suficiente para me manter\nde pé.\nDepois me abraçou forte. Sequei suas lágrimas.\nDisse que tudo ia ficar bem.\nAs paredes de pedra caíram. Lenora estava prestes\na ser derrotada.\nSerena e Cora me abraçaram. Pelo meu estado, não\ndeviam ter tido a melhor impressão de Liena. Mas\nentão ela olhou para Lenora e disse:\n— Você… você não fez isso…\n91\n"
+    },
+    {
+      "paginaPDF": 92,
+      "indiceMiolo": 90,
+      "arquivo": "paginas/092.webp",
+      "texto": "Lenora, em seus últimos instantes, confessou:\n— Fui eu quem matou sua família. Sabia que te tirar\ndaquela ilha te faria despertar seus poderes. Era isso\nque eu precisava. Mas… parece que alguém\nconseguiu te parar.\nLenora se foi.\nLiena se virou pra mim, deitou a cabeça no meu\nombro e murmurou:\n— O que vai ser de mim agora? Olha o que eu fiz…\nFiz carinho em suas costas — do mesmo jeito que\nela fizera comigo uma vez — e disse:\n— Tá tudo bem. Deixa comigo.\n92\n"
+    },
+    {
+      "paginaPDF": 93,
+      "indiceMiolo": 91,
+      "arquivo": "paginas/093.webp",
+      "texto": "Então me levantei, olhei ao redor e falei:\n— Sei que ela errou. Mas, Serê… você me ensinou\nsobre segundas chances. E eu acredito que a Liena\nmerece uma.\nNão vou deixar que machuquem ela. Ela é uma das\nmelhores companhias que já tive. Pode não parecer,\nmas ela é incrível. Se tiverem paciência, ela vai\nprovar.\nEla é doce, gentil, carinhosa e forte. Ela só… se\nperdeu um pouco.\nMesmo relutantes, todos aceitaram.\nSentei ao lado dela, a abracei e sussurrei:\n— Vai ser um grande recomeço, Li. Confia em mim.\nVai dar tudo certo. E se não der, a gente dá um jeito.\nEu vou estar com você.\n93\n"
+    },
+    {
+      "paginaPDF": 94,
+      "indiceMiolo": 92,
+      "arquivo": "paginas/094.webp",
+      "texto": "Não sabíamos se iríamos pro chalé ou pra casa.\nLevar Liena depois de tudo seria difícil. Mas eu não\nme importava.\nEla precisava de um amigo.\nE eu… tinha tanto pra contar pra ela.\nDeixei as coisas rolarem. Vai dar tudo certo.\nE se não der, tudo bem. A gente ajeita.\nComo a Li sempre diz:\n“Vai ficar tudo bem. Eu sempre fico bem.”\nEntão, no fundo… a gente vai ficar bem.\nEu espero.\n94\n"
+    },
+    {
+      "paginaPDF": 95,
+      "indiceMiolo": 93,
+      "arquivo": "paginas/095.webp",
+      "texto": "CAPÍTULO IX\nDa Culpa ao Amor\nD\nepois de tudo aquilo, voltamos para\ncasa. Ainda estava com muitas feridas\nno corpo, e minhas irmãs não\npareciam muito felizes com a Liena vindo com a\ngente. No fundo, eu entendia... mas não queria que\nfosse assim.\nAo chegarmos, Flora veio correndo até mim,\npreocupada:\n— Filho, você tá bem? Que bom que voltou... Mas o\nque aconteceu? Por que todas essas marcas?\nAntes que eu pudesse responder, Cora já estava\ncontando o que tinha acontecido entre mim e a Liena\n— e logo, isso se espalhou por toda a vila. As coisas\nficaram complicadas...\nAs pessoas começaram a julgar a Li, e ela não\nconseguia parar de se culpar e se cobrar. Nossa\nda Li como podiam, mas tudo era meio exaustivo.\nfamília estava dividida. Thais e Lilia ainda cuidavam\n95\n"
+    },
+    {
+      "paginaPDF": 96,
+      "indiceMiolo": 94,
+      "arquivo": "paginas/096.webp",
+      "texto": "No fundo, eu me recuperei rápido. E era sempre\nfofo ver Liena e Lilia brincando. Elas tinham formado\numa amizade incrível. Um dia, Lili veio falar comigo:\n— Tato... a Lili parece triste. Pode cuidar dela\ncomigo? Você sabe... eu sou pequena, não sei muito o\nque fazer. Só fico mal de ver ela assim.\nEra tão doce ouvir aquilo. Mas eu também não\nsabia exatamente o que fazer. Mesmo assim,\nrespondi:\n— Claro, Lili. Vou tentar cuidar dela.\n96\n"
+    },
+    {
+      "paginaPDF": 97,
+      "indiceMiolo": 95,
+      "arquivo": "paginas/097.webp",
+      "texto": "Minha cabeça estava confusa, mas eu não podia\n— Mãe... tá tudo tão difícil. Em todo esse tempo, a\ngente nunca esteve tão dividido como família. Mesmo\ncom você e a Flora sendo mães diferentes, sempre\nfomos uma família só. Agora parece que somos duas.\nE sinto que a Liena está sendo a mais afetada com\ntudo isso.\nficar parado. Então fui pedir um conselho para Thais:\n97\n"
+    },
+    {
+      "paginaPDF": 98,
+      "indiceMiolo": 96,
+      "arquivo": "paginas/098.webp",
+      "texto": "Fiz uma pausa e continuei:\n— Eu sei... ela quase me matou. Mas ela passou por\ncoisas que talvez a gente nem consiga entender.\nQuem garante que, no lugar dela, a gente não teria\nfeito o mesmo? Ou até pior... Ela não merece ser\ntratada como a culpada de tudo. Ela nem sai de casa,\npor medo e por remorso. Dá pra ver. Ela não merece\nisso. Mas... eu não sei o que fazer. Me ajuda, por\nfavor.\nquando se tratava de dar conselhos. Mesmo sendo\nimpulsiva às vezes, nesses momentos ela parecia\noutra pessoa — a melhor conselheira do mundo.\nSentou-se ao meu lado e falou:\n— Sabe por que eu nunca julguei a Li? Porque eu e\nvocê já exploramos esse mundo de uma ponta à\noutra. Já vimos muita coisa. Já perdemos a cabeça — e\nàs vezes nem recuperamos direito. Todo mundo erra,\nmas todo mundo pode consertar.\nThais sorriu. Ela sempre foi calma e compreensiva\n98\n"
+    },
+    {
+      "paginaPDF": 99,
+      "indiceMiolo": 97,
+      "arquivo": "paginas/099.webp",
+      "texto": "Ela riu levemente e continuou:\n— Quando você era pequeno, era impulsivo e,\nmesmo sem ter nenhum elemento, causava o maior\ncaos. Lembra aquela vez que jogou uma bola de neve\ncom tanta força que eu quase desmaiei? Você veio\nchorando, dizendo “desculpa, mamãe”, e me\nabraçou. A gente aprende a perdoar. A gente aprende\nque, no impulso, podemos fazer escolhas erradas —\nmesmo sem querer. A Liena errou, sim. Mas olha ela\ncom a Lili. São melhores amigas. Porque a gente\ndecidiu enxergar quem ela realmente era antes de\njulgar.\nEla me encarou e disse com carinho:\n— Eu confiei em você. E se confiei, é porque sabia\nque ela te fazia bem. Isso transparece em tudo que\nvocê faz. Então, se quiser ajudar, apenas continue\napoiando e fazendo com que ela se sinta feliz. Ela já\ntem sorte de ter alguém como você ao lado. Mas\nlembre-se: você também precisa se cuidar.\nagradeço até hoje.\nSim. A Thais é mesmo incrível. Agradeci, e\n99\n"
+    },
+    {
+      "paginaPDF": 100,
+      "indiceMiolo": 98,
+      "arquivo": "paginas/100.webp",
+      "texto": "Os dias passaram, e a Li foi ficando um pouco\nsorriso do rosto. Cozinhava para a família toda. Me\nlembrava exatamente da Liena que conheci três anos\natrás. Então aproveitei e disse a ela:\n— Li, fico feliz que você esteja bem aqui. Sei que as\ncoisas têm sido bem confusas desde tudo aquilo, mas\nvocê é sempre bem-vinda. Que tal a gente sair um\npouco?\nInsegura, ela respondeu:\n— Tem certeza? Eu não gosto do jeito como as\npessoas me olham lá fora. Eu sei que errei. Às vezes...\neu só queria sumir e esquecer todos os meus\nproblemas.\n— Ei — falei, com firmeza e carinho —, não precisa\nsumir. O passado fica no passado. E você também me\nsalvou. Vamos. Eu vou te ajudar a reconquistar a\nconfiança de todos.\nEla sorriu de um jeito sincero. E ali começava um\nnovo caminho. Um processo longo de reconquista. De\nperdão. De mostrar ao mundo quem a Liena\nrealmente era.\nmelhor. Dentro da casa da Thais, ela não tirava o\n100\n"
+    },
+    {
+      "paginaPDF": 101,
+      "indiceMiolo": 99,
+      "arquivo": "paginas/101.webp",
+      "texto": "Com o tempo, ela foi reconquistando a confiança\ndas pessoas. Mostrou seu lado gentil, usou suas\nhabilidades mágicas para ajudar, e seu sorriso voltou\na brilhar.\nReconquistamos também o carinho das minhas\nirmãs. Enfim, nossa família estava reunida de novo.\nUm passo de cada vez.\nMas eu sentia que faltava algo.\nChamei Liena para conversar e disse:\n101\n"
+    },
+    {
+      "paginaPDF": 102,
+      "indiceMiolo": 100,
+      "arquivo": "paginas/102.webp",
+      "texto": "— Li, fico muito feliz em te ver bem. Mas... eu\npreciso dizer uma coisa. Foi cansativo, mas valeu a\npena. E, bem... Liena, você é incrível. A melhor\ncompanheira do mundo. No começo, éramos só\namigos. Mas, com o tempo, meu coração começou a\nbater diferente. Você me faz feliz como ninguém. Eu\nte amo. E quero mais que só uma amizade. Quero ter\nalgo com você. Quem sabe, um dia... casar e construir\numa família ao seu lado. O que você acha?\nNunca vou esquecer a expressão dela. Um susto\ninicial, como se quisesse me matar (brincando, claro),\nseguido de um sorriso enorme. Ela pulou nos meus\nbraços e respondeu:\n— É claro que aceito!\nAquele momento marcou um recomeço.\nDuas pessoas que sempre se perderam pelo mundo,\nque viveram tanta coisa... estavam começando, ali,\numa nova história.\nE ela estava prestes a começar.\n102\n"
+    },
+    {
+      "paginaPDF": 103,
+      "indiceMiolo": 101,
+      "arquivo": "paginas/103.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 104,
+      "indiceMiolo": 102,
+      "arquivo": "paginas/104.webp",
+      "texto": "Cartas Que Nunca Enviei\nS\ne passaram sete anos, e bom... aqui\nestamos, nos dias de agora, quando\ndecidi começar a escrever este livro.\nEu pude ver a Lilia crescer — hoje, com seus dez\naninhos, percebo o quanto ela e a Liena se tornaram\ncada vez mais amigas. E, principalmente, o quanto a\nLili puxou minha energia e confiança, o que me deixa\nfeliz por ser um exemplo pra ela, assim como Cora e\nSerena foram pra mim.\najudava a cuidar da Lili e voltou a se aventurar\ncomigo. É tão bom poder viver isso de novo. Às vezes,\na Liena também vem com a gente, mas devo admitir\nque ela adora passar um tempo com a Lilia de vez em\nquando — e as duas se divertem muito.\nSerena e Cora continuaram sendo as mesmas de\nsempre. Perdoaram a Liena, e no fundo, também\naprenderam que o passado fica no passado.\nCAPÍTULO X\nA Thais, por outro lado, aproveitou que a Liena\n104\n"
+    },
+    {
+      "paginaPDF": 105,
+      "indiceMiolo": 103,
+      "arquivo": "paginas/105.webp",
+      "texto": "Já a Flora aproveitou a presença da sua nora pra\ncuidar da horta. Com o tempo, ela cresceu tanto que\nhoje temos até uma estufa. Ter alguém tão poderoso\npor perto ajudou bastante.\nE, bem... esse alguém é a Liena.\nA Liena se casou comigo depois de cinco anos de\nnamoro — e de muita coisa acontecendo o tempo\ntodo.\n105\n"
+    },
+    {
+      "paginaPDF": 106,
+      "indiceMiolo": 104,
+      "arquivo": "paginas/106.webp",
+      "texto": "Continuamos visitando o chalé, claro. Aquele lugar\nmoldou nossa vida e nossa relação. Só que hoje, ele\nestá diferente. Levei a Nike pra morar com a gente lá,\ne criamos um cantinho só pra ela. O antigo quarto de\nhóspedes — o antigo quarto da Liena — também\nmudou bastante.\n106\n"
+    },
+    {
+      "paginaPDF": 107,
+      "indiceMiolo": 105,
+      "arquivo": "paginas/107.webp",
+      "texto": "Hoje, ele tem novas donas. Ou melhor, novas\npequenas donas: Maya e Elizabeth, nossas duas filhas,\nque agora completam um aninho. Espero que sejam\ntão fortes e incríveis quanto a mãe delas.\nE bem...\n107\n"
+    },
+    {
+      "paginaPDF": 108,
+      "indiceMiolo": 106,
+      "arquivo": "paginas/108.webp",
+      "texto": "– Oiii, é a Li!\nQuando soube do livro, decidi fazer uma pequena\nparticipação. Esse livro conta um pouco da nossa\nhistória, e mesmo que eu ainda não tenha lido ele todo,\nsei que um dia nossas meninas vão ler.\nEntão eu queria deixar uma mensagem pra vocês:\nMamãe ama vocês!\nE não sejam só incríveis como a mamãe — sejam fortes\ne dedicadas como o papai.\nEmpáticas, carinhosas e amigas como suas vovós.\nE ajudem umas às outras, como suas tias ajudaram\nseu pai desde pequeno... e, depois de um tempo difícil,\ntambém a mim.\nBeijos! Amo vocês.\nAssinado: Liena (Mamãe)\nHihi, parei pra tomar um café e encontrei isso\nescrito. Então tudo bem.\nNo fundo, agora temos novos objetivos. Novas\naventuras.\nComo pais.\n108\n"
+    },
+    {
+      "paginaPDF": 109,
+      "indiceMiolo": 107,
+      "arquivo": "paginas/109.webp",
+      "texto": "É um recomeço de uma história que teve um final\nque nem eu mesmo esperava.\nEntão, se eu puder deixar uma mensagem, deixo\npra algumas pessoas:\nMães, obrigado pelo apoio, pelas broncas e\nprincipalmente pelos conselhos. Se não fosse por\nvocês, eu não sei quem eu seria.\nCora e Serê, eu amo vocês, tatas. A gente briga, mas\nse ama. E em meio a intrigas, momentos bons e ruins,\nnunca estivemos longe um do outro — mesmo\ndistantes fisicamente, a gente sempre esteve junto.\nLili, minha pequena irmã, agora você perdeu o\nposto de mais nova da família. Mas ganhou duas\nnovas amigas que eu sei que vão te amar tanto\nquanto eu te amo. Obrigado por me dar forças em\nmomentos complicados, principalmente quando eu\nestava longe da Li. Você cuida de mim mesmo sem\nperceber. É pequena, mas é forte e inteligente — e vai\nser tão incrível quanto eu e a mamãe. Saiba disso.\nMay e Liz, eu não sei como vai ser daqui pra\nfrente... nunca fui pai antes.\nMas quero apresentar a vocês tudo o que aprendi.\nQuero que se apaixonem pelo nosso mundo, como eu\nme apaixonei.\n109\n"
+    },
+    {
+      "paginaPDF": 110,
+      "indiceMiolo": 108,
+      "arquivo": "paginas/110.webp",
+      "texto": "Quero que conheçam pessoas incríveis — e a mãe\nde vocês é o maior exemplo disso.\nTalvez uma de vocês comece a escrever, como o pai\nde vocês. E se puxarem a alguém, que seja o jeitinho\ndela.\n(Se ela quiser o contrário, isso é discussão pra\noutra hora, hehe.)\nO importante é que vocês sejam vocês mesmas, e\nnão deixem nada parar vocês neste mundo.\nEsse é o começo da história de vocês...\nMas o recomeço da nossa.\nE vai ser incrível ver vocês crescerem.\nEu amo vocês.\nEsse primeiro ano foi maravilhoso.\nE por último...\nLiena, meu amor.\nEu te amo.\nE isso é tão pouco perto do que você merece ouvir.\nEsse livro conta um pouco da nossa história.\nVocê não é só poderosa por controlar todos os\nelementos —\n110\n"
+    },
+    {
+      "paginaPDF": 111,
+      "indiceMiolo": 109,
+      "arquivo": "paginas/111.webp",
+      "texto": "É poderosa por conseguir transformar as pessoas\ncom o seu jeito.\nEsse livro, no fundo, talvez seja minha forma de\ncompensar as diversas cartas que eu nunca te\nrespondi.\nDesculpa por isso, tá?\nVocê é a mulher da minha vida.\nJunto das nossas meninas — e, claro, das minhas\nmães e irmãs.\nTudo foi muito complicado pra gente por muito\ntempo.\nMas você seguiu forte.\nE eu também.\nE olha só onde a gente chegou...\nVocê é a melhor esposa, companheira, amiga e mãe\ndo mundo.\nE isso é uma das poucas coisas que eu sempre vou\nter certeza.\nAmo vocês.\nE é isso. Este livro chegou ao fim.\nEssa é a nossa história.\n111\n"
+    },
+    {
+      "paginaPDF": 112,
+      "indiceMiolo": 110,
+      "arquivo": "paginas/112.webp",
+      "texto": "Uma história que me ensinou muito — e me fez\nrecomeçar.\nRecomeçar pode ser bom.\nLeve com você o que aprendeu na sua história\nantiga...\nE tente melhorar na nova.\nFaça dela a mais interessante, divertida, sincera\nque puder.\nNão desista dos seus sonhos nem dos seus\nobjetivos.\nEles podem te levar a lugares que você nunca\nimaginou...\nMas que você vai amar estar.\nEsse foi o fim.\nMas também...\num novo começo.\n112\n"
+    },
+    {
+      "paginaPDF": 113,
+      "indiceMiolo": 111,
+      "arquivo": "paginas/113.webp",
+      "texto": ""
+    },
+    {
+      "paginaPDF": 114,
+      "indiceMiolo": 112,
+      "arquivo": "paginas/114.webp",
+      "texto": ""
+    }
+  ]
+}
