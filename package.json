@@ -1,6 +1,6 @@
 {
   "name": "portfolio-henrique-machado",
-  "version": "1.16.14",
+  "version": "1.16.15",
   "private": true,
   "scripts": {
     "dev": "next dev",

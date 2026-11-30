@@ -32,7 +32,7 @@ export default async function ProjectDetail({ params }: { params: Params }) {
   if (slug === "hexatombe-avatar") return <HexatombeProject project={project} nextProject={nextProject} />;
   if (slug === "arcana-survivor") return <ArcanaProject project={project} nextProject={nextProject} />;
   if (slug === "impeto-rpg") return <ImpetoProject project={project} nextProject={nextProject} />;
-  if (slug === "lacos-de-esperanca") return <LacosProject project={project} />;
+  if (slug === "lacos-de-esperanca") return <LacosProject project={project} nextProject={nextProject} />;
   if (slug === "mind-about-me") return <MindProject project={project} />;
   return <main id="conteudo" className="case-page"><div className="content-wrap">
     <Link className="button button-quiet case-back" href="/projetos"><Icon name="arrow" size={16}/> Todos os projetos</Link>

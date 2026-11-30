@@ -1,3 +1,8 @@
+## v1.16.15 — Navegação entre projetos
+
+- Corrige o link final de Laços de Esperança para seguir a ordem dos projetos e abrir Mind About Me.
+- Mantém o retorno à biblioteca no último projeto, Mind About Me.
+
 ## v1.16.14 — Relato pessoal do autor do Ímpeto
 
 - Preenche a seção Por que criei o Ímpeto? com o relato do autor, revisado editorialmente a partir de seu próprio texto.

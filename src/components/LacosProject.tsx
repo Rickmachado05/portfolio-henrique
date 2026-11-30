@@ -5,7 +5,7 @@ import { Icon } from "./Icons";
 import { LacosArtbook } from "./LacosArtbook";
 
 const reader = "/lacos-de-esperanca/leitor/";
-export function LacosProject({project}: {project: Project}) {
+export function LacosProject({project, nextProject}: {project: Project; nextProject: Project}) {
   return <main id="conteudo" className="case-page lacos-case"><div className="content-wrap">
     <Link className="button button-quiet case-back" href="/projetos"><Icon name="arrow" size={16}/> Todos os projetos</Link>
     <section className="lacos-hero" aria-labelledby="lacos-title">
@@ -54,6 +54,6 @@ export function LacosProject({project}: {project: Project}) {
         <div className="lacos-credits-end"><p>Uma história para compartilhar, guardar e revisitar.</p><div className="lacos-actions"><a className="button lacos-primary" href={`${reader}index.html`}><Icon name="book"/> Ler o livro <Icon name="arrow"/></a><a className="button button-quiet" href={`${reader}livro.pdf`} download><Icon name="download"/> Baixar PDF</a></div></div>
       </section>
     </section>
-    <Link className="next-case" href="/projetos"><span>CONTINUE EXPLORANDO</span><strong>Outros projetos</strong><Icon name="arrow" size={30}/></Link>
+    <Link className="next-case" href={`/projetos/${nextProject.slug}`}><span>PRÓXIMO PROJETO</span><strong>{nextProject.shortName}</strong><Icon name="arrow" size={30}/></Link>
   </div></main>;
 }
