@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), memory=new Map(), store={get(k){if(memory.has(k))return memory.get(k);try{return localStorage.getItem('lacos-v1-'+k)}catch{return null}},set(k,v){memory.set(k,String(v));try{localStorage.setItem('lacos-v1-'+k,String(v))}catch{}}};
-let manifest,pages=[],doubleSpreads=[],singleSpreads=[],step=0,busy=false,reading=false,closing=false,resuming=false,resumeTarget=0,motionId=0,single=matchMedia('(max-width:700px)').matches,zoom=1,muted=store.get('sound')!=='on',audio,rx=-8,ry=-23,scale=1,panX=0,panY=0,drag=null,previousFocus,selectedView='front',artView='front',artZoom=1;
+let manifest,pages=[],doubleSpreads=[],singleSpreads=[],step=0,busy=false,reading=false,closing=false,resuming=false,resumeTarget=0,motionId=0,single=matchMedia('(max-width:700px), (max-height:500px) and (pointer:coarse)').matches,zoom=1,muted=store.get('sound')!=='on',audio,rx=-8,ry=-23,scale=1,panX=0,panY=0,drag=null,previousFocus,selectedView='front',artView='front',artZoom=1;
 const exhibit=$('exhibit'),reader=$('reader'),model=$('model'),stage=$('stage'),book=$('book'),flip=$('flip'),left=$('left').querySelector('img'),right=$('right').querySelector('img'),frontFlip=flip.querySelector('.flip-front img'),backFlip=flip.querySelector('.flip-back img'),cache=new Map(),reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function preload(p){if(!p)return;if(cache.has(p.src))return cache.get(p.src);const im=new Image();im.src=p.src;cache.set(p.src,im);if(cache.size>12)cache.delete(cache.keys().next().value);return im}
@@ -88,7 +88,7 @@ async function closeBook(atEnd=false){
 }
 function savedIndex(){const saved=store.get('page-v07'),old=Number(store.get('page'));const n=saved===null?(old>=4?old+4:old):Number(saved);return Number.isFinite(n)?Math.max(0,Math.min(pages.length-1,Math.floor(n))):0}
 function updateResume(){const saved=savedIndex();$('open').textContent=saved>0?'Continuar leitura':'Abrir o livro';$('resume').hidden=saved<=0;}
-function setZoom(v){zoom=Math.max(1,Math.min(2.5,v));book.style.zoom=zoom;readerViewport.classList.toggle('can-pan',zoom>1.001);$('resetZoom').textContent=`${Math.round(zoom*100)}%`;$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=2.5;$('viewport').style.justifyContent=zoom>1?'safe center':'center';$('viewport').style.alignItems=zoom>1?'safe center':'center';if(zoom===1){$('viewport').scrollLeft=0;$('viewport').scrollTop=0}}
+function setZoom(v){zoom=Math.max(1,Math.min(matchMedia('(max-width:700px), (max-height:500px) and (pointer:coarse)').matches?4:2.5,v));book.style.zoom=zoom;readerViewport.classList.toggle('can-pan',zoom>1.001);$('resetZoom').textContent=`${Math.round(zoom*100)}%`;$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=(matchMedia('(max-width:700px), (max-height:500px) and (pointer:coarse)').matches?4:2.5);$('viewport').style.justifyContent=zoom>1?'safe center':'center';$('viewport').style.alignItems=zoom>1?'safe center':'center';if(zoom===1){$('viewport').scrollLeft=0;$('viewport').scrollTop=0}}
 $('minus').onclick=()=>setZoom(zoom-.25);$('plus').onclick=()=>setZoom(zoom+.25);$('resetZoom').onclick=()=>setZoom(1);$('open').onclick=()=>openAt(savedIndex());$('resume').onclick=()=>openAt(0);$('close').onclick=$('closeToolbar').onclick=closeBook;
 $('layout').onclick=()=>{if(busy)return;const i=currentIndex();single=!single;step=stepForIndex(i);applyLayout();render()};
 async function animateTo(dest,id,duration=690,save=true){
@@ -108,7 +108,7 @@ async function animateTo(dest,id,duration=690,save=true){
 async function turn(dir){if(!reading||busy)return;const dest=step+dir;if(dest<0||dest>maxStep())return;const id=++motionId;busy=true;lockNavigation();if(!await animateTo(dest,id))return;busy=false;unlockNavigation();render()}
 $('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);
 function pageTap(el,x){
- if(!reading||busy)return;
+ if(!reading||busy||zoom>1.001)return;
  const i=currentIndex(),r=el.getBoundingClientRect(),fraction=(x-r.left)/r.width;
  if(i===0&&(!single?el.id==='left':fraction<.5)){closeBook(false);return;}
  if(single&&i===0){turn(1);return;}

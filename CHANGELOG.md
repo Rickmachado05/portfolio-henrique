@@ -1,3 +1,10 @@
+## v1.16.12 — Leitura móvel dos livros
+
+- Ajusta os três leitores à altura real da tela do celular, com áreas seguras, página dimensionada pelo espaço disponível e controles de navegação sempre acessíveis.
+- Adiciona zoom por pinça até 400% e deslocamento da página ampliada nos leitores do Ímpeto e da aventura; preserva o gesto de folhear e evita troca de página durante a pinça.
+- Melhora a área de leitura e os alvos de toque de Laços de Esperança; impede virada acidental ao tocar a página ampliada.
+- Preserva páginas, PDFs, sumários, marcadores, modo duplo e exposição 3D. Versiona os assets dos leitores para evitar cache antigo.
+
 ## v1.16.11 — Ficha universal de personagem
 
 - Adiciona a ficha universal em PDF preenchível (AcroForm) e uma versão econômica em escala de cinza para impressão, ambas com seis páginas em A4.

@@ -94,3 +94,7 @@ A aventura independente está em `/livros/farol-silencioso/index.html`, com capa
 ### Ficha universal do Ímpeto
 
 Em `/livros/impeto/Ficha_Universal_Preenchivel.pdf` (formulário editável, 174 campos) e `/livros/impeto/Ficha_Universal_Impressao.pdf` (modelo econômico para impressão). Seis páginas A4, valores livres e espaços reproduzíveis. Gerar novamente com `node scripts/gerar_ficha_impeto.cjs`. A ficha não calcula os orçamentos automaticamente.
+
+### Leitura em dispositivos móveis
+
+Os três leitores ajustam o tamanho da página ao espaço real disponível, preservando os controles de navegação. Em telas pequenas, Ímpeto e O Farol Silencioso abrem em página única; deslize horizontalmente para folhear, use a pinça para ampliar até 400% e arraste a página ampliada para ler. Laços de Esperança mantém a exposição 3D e permite alternar a disposição das páginas. Teste em aparelhos reais antes de considerar a homologação móvel concluída.

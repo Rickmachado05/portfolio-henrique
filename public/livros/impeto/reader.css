@@ -2,3 +2,41 @@
 
 /* Navegação de retorno integrada ao portfólio. */
 .reader-return{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:42px;padding:8px 13px;border:1px solid var(--line);border-radius:9px;background:#2e243a;color:var(--text);text-decoration:none;white-space:nowrap}.reader-return:hover{background:#443252;border-color:var(--lav)}.reader-return:focus-visible{outline:2px solid var(--gold);outline-offset:3px}@media(max-width:700px){.header-actions .reader-return span{display:none}.reader-return{padding:7px 10px}.header .identity{min-width:0}.header-actions{flex-shrink:0}.header-actions button{padding:7px 9px;min-width:34px}}@media(max-width:380px){.header{flex-wrap:wrap}.header-actions{margin-left:auto}}
+
+/* v1.16.12 — viewport real, controles fixos no espaço restante e gestos de leitura. */
+@media (max-width:700px), (max-height:500px) and (pointer:coarse){
+ html{height:100%;overflow:hidden}
+ body{height:100dvh;min-height:0;overflow:hidden}
+ .header{flex:none;flex-wrap:nowrap;gap:6px;padding:calc(6px + env(safe-area-inset-top,0px)) max(6px,env(safe-area-inset-right,0px)) 6px max(8px,env(safe-area-inset-left,0px))}
+ .header .identity{flex:1;min-width:0}
+ .eyebrow{display:none}
+ h1{font-size:clamp(16px,4.6vw,23px);line-height:1.12;margin:0 0 3px;overflow-wrap:anywhere}
+ .edition{display:block;font-size:10px;line-height:1.2}
+ .header-actions{gap:3px;flex:none;margin:0}
+ .header-actions button span,.header-actions .reader-return span{display:none}
+ .header-actions button,.header-actions .reader-return{width:40px;min-width:40px;min-height:44px;padding:4px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+ .header-actions button[hidden]{display:none}
+ .workspace{flex:1;min-height:0;max-width:none;margin:0;padding:0 max(3px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(3px,env(safe-area-inset-left,0px));overflow:hidden;position:relative;gap:0}
+ .reading{min-height:0;width:100%}
+ .reader-heading{flex:none;min-height:20px;padding:2px 8px;font-size:11px;line-height:1.2}
+ .viewport{flex:1 1 0;min-height:0;height:auto;max-height:none;width:100%;padding:2px 0;touch-action:none;overscroll-behavior:contain;scrollbar-width:none}
+ .viewport::-webkit-scrollbar{display:none}
+ .spread{width:calc(min(100cqw,100cqh * var(--page-ratio) * var(--count)) * var(--zoom));margin:auto}
+ .page{width:100%;user-select:none;-webkit-user-drag:none;box-shadow:none}
+ .controls{flex:none;width:100%;margin-top:3px;gap:3px;justify-content:center;padding:2px}
+ .navigation,.tools{gap:3px;justify-content:center}
+ .controls button{min-width:44px;min-height:44px;height:44px;padding:4px 7px}
+ .navigation button{font-size:23px}
+ #goto{gap:4px;font-size:12px}
+ #page{width:54px;min-height:44px;font-size:16px}
+ #mode{display:none}
+ .progress{flex:none;width:100%;padding:0 9px;margin:1px 0 3px;gap:7px}
+ .progress input{height:24px;margin:0}
+ #counter{min-width:70px;font-size:11px}
+ .hint{flex:none;margin:0 0 3px;font-size:10px;line-height:1.25}
+ footer{display:none}
+ #panel{position:absolute;top:0;left:0;right:0;width:100%;max-height:100%;z-index:10;overflow:auto;overscroll-behavior:contain;padding:14px;box-shadow:0 12px 45px #000b}
+ #panel-list button{min-height:48px}
+}
+@media(max-width:359px){.header-actions button,.header-actions .reader-return{width:35px;min-width:35px}.header .edition{font-size:9px}.navigation button,.tools button{min-width:40px}}
+@media(max-height:500px) and (pointer:coarse){.header .edition,.reader-heading,.hint{display:none}.controls{gap:8px}.progress{margin:0}.header{padding-top:3px;padding-bottom:3px}}
