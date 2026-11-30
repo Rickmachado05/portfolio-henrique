@@ -1,3 +1,8 @@
+## v1.16.14 — Relato pessoal do autor do Ímpeto
+
+- Preenche a seção Por que criei o Ímpeto? com o relato do autor, revisado editorialmente a partir de seu próprio texto.
+- Preserva a identidade visual, os livros, leitores e demais projetos.
+
 ## v1.16.13 — Ajustes de apresentação e trajetória profissional
 
 - Remove a pontuação excedente do título Ímpeto RPG 1.0.

@@ -17,7 +17,7 @@ export const impetoResources: ImpetoResource[] = [
 ];
 
 // Inserir apenas relato aprovado pelo autor; a assinatura não é simulada.
-export const impetoAuthorNote: string | null = null;
+export const impetoAuthorNote: string | null = "Minha paixão pelo RPG de mesa começou ainda na época da escola, quando participava de um clube de RPG com meus amigos. Nós nos reuníamos para jogar card games e RPGs de mesa, compartilhar experiências e ensinar outros jogadores, desde os conceitos mais básicos até as mecânicas mais avançadas.\n\nAnos depois, surgiu a vontade de criar um sistema que acompanhasse minha criatividade e a quantidade de ideias que tinha para diferentes universos, histórias e personagens, sem precisar recorrer a um novo sistema a cada aventura.\n\nAo mesmo tempo, queria desenvolver algo que acolhesse tanto jogadores iniciantes quanto veteranos, permitindo que todos pudessem aproveitar uma mesa de RPG, independentemente de sua experiência.\n\nO que começou como a criação de um sistema de regras acabou se transformando em um projeto também dedicado a ensinar pessoas a construir histórias, desenvolver personagens e dar vida aos seus próprios mundos. Com o Ímpeto, quero oferecer a liberdade de explorar a imaginação e viver novas aventuras por meio de um sistema simples, flexível e divertido.";
 
 // Artes aprovadas do Ímpeto; os PNGs originais são otimizados pelo Next Image.
 export type ImpetoArtSlot = { src: string; label: string; alt: string };

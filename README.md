@@ -56,7 +56,7 @@ A identificação editorial está concentrada na ficha da obra e no cabeçalho d
 
 #### Manutenção da apresentação e dos materiais
 
-- `src/data/impeto.ts`: substitua `impetoAuthorNote` por um relato aprovado (parágrafos separados por linhas em branco). Os seis cards de `impetoResources` disponibilizam o livro, a aventura (leitor e PDF), fichas introdutórias, ficha universal (preenchível e para impressão), referência rápida e materiais para mestres. Os materiais ficam em `public/livros/`.
+- `src/data/impeto.ts`: `impetoAuthorNote` contém o relato pessoal do autor (parágrafos separados por linhas em branco). Os seis cards de `impetoResources` disponibilizam o livro, a aventura (leitor e PDF), fichas introdutórias, ficha universal (preenchível e para impressão), referência rápida e materiais para mestres. Os materiais ficam em `public/livros/`.
 - `src/data/projects.ts`: descrições da obra e capa oficial; `src/components/ImpetoProject.tsx`: seis pilares, experiência de leitura, etapas do processo e créditos.
 - `src/data/impeto.ts`: em `impetoArtwork`, estão configuradas as quatro artes aprovadas (universos, design do sistema, escrita e documentação, identidade editorial). Os PNGs originais ficam em `public/images/impeto/` e são servidos com otimização responsiva pelo Next Image. Proporções recomendadas: 16:9 para a experiência de leitura e 2,15:1 para as três etapas de criação. A biblioteca permanece com a capa oficial; nenhuma página do miolo é usada na divulgação.
 - `public/livros/impeto/livro.json`: fonte do total de páginas, títulos do sumário e identificação editorial. Depois de editar o JSON, execute `python scripts/atualizar_livro.py --manifest-only` para gerar `livro.js` para o leitor estático. A página Next.js lê o JSON diretamente.
