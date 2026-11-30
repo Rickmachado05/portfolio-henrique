@@ -1,4 +1,4 @@
-# Portfólio profissional — Henrique Machado Souza | v1.16.11
+# Portfólio profissional — Henrique Machado Souza | v1.0
 
 Portfólio pessoal de desenvolvedor Full Stack com ênfase em Back-end, com projetos de software, jogos, RPG, literatura e educação. Aplicação Next.js (App Router), React e TypeScript, com leitores independentes em HTML, CSS e JavaScript.
 
