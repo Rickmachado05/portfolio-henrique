@@ -19,12 +19,11 @@ export const impetoResources: ImpetoResource[] = [
 // Inserir apenas relato aprovado pelo autor; a assinatura não é simulada.
 export const impetoAuthorNote: string | null = null;
 
-// Adicione as artes aprovadas em public/images/impeto/ e preencha src.
-// Enquanto src for null, a página apresenta um espaço reservado sem URL fictícia.
-export type ImpetoArtSlot = { src: string | null; label: string; alt: string };
+// Artes aprovadas do Ímpeto; os PNGs originais são otimizados pelo Next Image.
+export type ImpetoArtSlot = { src: string; label: string; alt: string };
 export const impetoArtwork: Record<"reader" | "design" | "writing" | "editorial", ImpetoArtSlot> = {
-  reader: { src: null, label: "Universos do Ímpeto", alt: "Ilustração panorâmica de diferentes universos de RPG" },
-  design: { src: null, label: "Design do sistema", alt: "Ilustração conceitual do desenvolvimento das mecânicas do Ímpeto" },
-  writing: { src: null, label: "Escrita e documentação", alt: "Ilustração conceitual da escrita e organização das regras" },
-  editorial: { src: null, label: "Identidade editorial", alt: "Ilustração conceitual da produção visual do livro" },
+  reader: { src: "/images/impeto/impeto-universos.png", label: "Universos do Ímpeto", alt: "Ilustração panorâmica de diferentes universos de RPG" },
+  design: { src: "/images/impeto/impeto-design-sistema.png", label: "Design do sistema", alt: "Ilustração conceitual do desenvolvimento das mecânicas do Ímpeto" },
+  writing: { src: "/images/impeto/impeto-escrita-documentacao.png", label: "Escrita e documentação", alt: "Ilustração conceitual da escrita e organização das regras" },
+  editorial: { src: "/images/impeto/impeto-identidade-editorial.png", label: "Identidade editorial", alt: "Ilustração conceitual da produção visual do livro" },
 };

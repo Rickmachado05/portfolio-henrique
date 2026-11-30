@@ -1360,9 +1360,5 @@ h1, h2, h3, .brand-name strong { font-family: "Fraunces", Georgia, "Times New Ro
 .impeto-case .impeto-reader-art{padding:12px}
 .impeto-art-frame{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#21192c}
 .impeto-case .impeto-art-frame img{width:100%;height:100%;object-fit:cover}
-.impeto-art-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:12px;color:var(--lacos-gold);background:radial-gradient(ellipse at 50% 35%,#39264d,#21192c 75%)}
-.impeto-art-placeholder>span:not(.impeto-art-mark){font-family:"Fraunces",Georgia,serif;font-size:clamp(.9rem,1.6vw,1.2rem)}
-.impeto-art-placeholder small{font-size:.72rem;color:var(--lacos-muted);letter-spacing:.03em}
-.impeto-art-mark{display:grid;place-items:center;width:52px;height:52px;border:1px solid var(--impeto-line);border-radius:50%;background:#c3a0ee0a}
 .impeto-case .impeto-stage-visual img{object-position:center}
 @media(min-width:761px) and (max-width:950px){.impeto-three-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

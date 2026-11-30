@@ -1,3 +1,10 @@
+## v1.16.9 — Ilustrações e recursos do Ímpeto
+
+- Integra as quatro artes aprovadas: Universos do Ímpeto, Design do sistema, Escrita e documentação e Identidade editorial.
+- Remove os placeholders de ilustração e usa Next Image para otimização responsiva dos PNGs originais, com WebP quando aceito pelo navegador.
+- Unifica O Farol Silencioso em um card com leitura online e download em PDF; mantém seis cards de recursos.
+- Preserva os livros, leitores digitais, materiais complementares e demais projetos.
+
 ## v1.16.8 — Ímpeto RPG: edição ilustrada completa
 
 - Livro de regras com 132 páginas; aventura independente com 31 páginas.

@@ -1,10 +1,10 @@
-# Portfólio profissional — Henrique Machado Souza | v1.16.8
+# Portfólio profissional — Henrique Machado Souza | v1.16.9
 
 Portfólio pessoal de desenvolvedor Full Stack com ênfase em Back-end, com projetos de software, jogos, RPG, literatura e educação. Aplicação Next.js (App Router), React e TypeScript, com leitores independentes em HTML, CSS e JavaScript.
 
 ## Executar localmente
 
-Requisitos: Node.js 20 ou 22 LTS e npm. Extraia o ZIP, abra um terminal dentro de `portfolio-henrique-v1.16.8` e execute:
+Requisitos: Node.js 20 ou 22 LTS e npm. Extraia o ZIP, abra um terminal dentro de `portfolio-henrique-v1.16.9` e execute:
 
 ```sh
 npm ci

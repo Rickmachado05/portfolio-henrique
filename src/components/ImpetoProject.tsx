@@ -18,9 +18,9 @@ const stages: { title: string; description: string; art: ImpetoArtSlot; icon: Ic
   { title: "Identidade editorial", description: "Composição ilustrada, organização visual das páginas e adaptação para leitura digital.", art: impetoArtwork.editorial, icon: "palette" },
 ];
 
-// Os espaços têm proporções estáveis; nenhuma imagem é requisitada antes de existir.
-function ImpetoArt({ art, icon, sizes }: { art: ImpetoArtSlot; icon: IconName; sizes: string }) {
-  return art.src ? <Image src={art.src} alt={art.alt} fill sizes={sizes}/> : <div className="impeto-art-placeholder" role="img" aria-label={`Espaço reservado: ${art.label}`}><span className="impeto-art-mark" aria-hidden="true"><Icon name={icon} size={34}/></span><span>{art.label}</span><small>Ilustração em preparação</small></div>;
+// Imagens responsivas com otimização e carregamento sob demanda pelo Next Image.
+function ImpetoArt({ art, sizes }: { art: ImpetoArtSlot; sizes: string }) {
+  return <Image src={art.src} alt={art.alt} fill sizes={sizes}/>;
 }
 
 export function ImpetoProject({ project, nextProject }: { project: Project; nextProject: Project }) {
@@ -49,7 +49,7 @@ export function ImpetoProject({ project, nextProject }: { project: Project; next
 
     <section className="lacos-reader-section" aria-labelledby="impeto-read-title">
       <div><span className="eyebrow">UMA EXPERIÊNCIA DE LEITURA</span><h2 id="impeto-read-title">Regras que ganham <em>vida.</em></h2><p>Explore o livro ilustrado em uma interface dedicada, com sumário interativo, navegação por página, zoom e marcadores. A última posição fica salva no navegador para continuar de onde parou.</p><p>Leia em página dupla no computador ou em página única no celular.</p><div className="lacos-actions"><a className="button button-quiet" href={reader}>Abrir leitor <Icon name="arrow" size={16}/></a></div></div>
-      <div className="lacos-reader-preview impeto-reader-art"><div className="impeto-art-frame"><ImpetoArt art={impetoArtwork.reader} icon="book" sizes="(max-width: 760px) 90vw, 600px"/></div></div>
+      <div className="lacos-reader-preview impeto-reader-art"><div className="impeto-art-frame"><ImpetoArt art={impetoArtwork.reader} sizes="(max-width: 760px) 90vw, 600px"/></div></div>
     </section>
 
     <section className="impeto-section" id="impeto-materiais" aria-labelledby="impeto-material-title">
@@ -60,7 +60,7 @@ export function ImpetoProject({ project, nextProject }: { project: Project; next
     <section className="impeto-section" aria-labelledby="impeto-process-title">
       <span className="eyebrow">BASTIDORES DA CRIAÇÃO</span><h2 id="impeto-process-title">Do sistema <em>à mesa.</em></h2><p className="impeto-intro">{project.role}</p>
       <div className="portal-about-grid case-two-col"><div><h3>O que eu queria resolver</h3><ul>{project.objectives.map(o => <li key={o}>{o}</li>)}</ul></div><div><h3>O que foi desenvolvido</h3><ul>{project.features.map(f => <li key={f}>{f}</li>)}</ul></div></div>
-      <div className="lacos-production"><div className="lacos-production-heading"><span className="eyebrow">O PROCESSO CRIATIVO</span><h3>Da ideia ao livro.</h3><p>Três dimensões do desenvolvimento do Ímpeto.</p></div><div className="lacos-process-grid">{stages.map((stage, index) => <article key={stage.title}><div className="lacos-stage-visual impeto-stage-visual"><ImpetoArt art={stage.art} icon={stage.icon} sizes="(max-width: 760px) 90vw, 350px"/></div><div className="lacos-stage-copy"><span className="lacos-stage-kicker"><Icon name={stage.icon}/> ETAPA {String(index + 1).padStart(2,"0")}</span><h4>{stage.title}</h4><p>{stage.description}</p></div></article>)}</div></div>
+      <div className="lacos-production"><div className="lacos-production-heading"><span className="eyebrow">O PROCESSO CRIATIVO</span><h3>Da ideia ao livro.</h3><p>Três dimensões do desenvolvimento do Ímpeto.</p></div><div className="lacos-process-grid">{stages.map((stage, index) => <article key={stage.title}><div className="lacos-stage-visual impeto-stage-visual"><ImpetoArt art={stage.art} sizes="(max-width: 760px) 90vw, 350px"/></div><div className="lacos-stage-copy"><span className="lacos-stage-kicker"><Icon name={stage.icon}/> ETAPA {String(index + 1).padStart(2,"0")}</span><h4>{stage.title}</h4><p>{stage.description}</p></div></article>)}</div></div>
       <div className="about-chips">{project.stack.map(s => <span key={s}>{s}</span>)}</div>
       <div className="impeto-author-note"><span className="eyebrow">UM OLHAR DO AUTOR</span><h3>Por que criei o Ímpeto?</h3>{impetoAuthorNote ? <><div className="impeto-author-text">{impetoAuthorNote.split("\n\n").map((paragraph,index) => <p key={index}>{paragraph}</p>)}</div><p className="lacos-origin-signature">Henrique Machado Souza</p></> : <p className="impeto-author-placeholder">Espaço reservado para o relato do autor sobre a origem e a evolução do sistema.</p>}</div>
     </section>
