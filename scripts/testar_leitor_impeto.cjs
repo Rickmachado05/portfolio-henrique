@@ -10,7 +10,7 @@ function run(query='',mobile=false){
   vm.runInNewContext(reader,context);
   return {$,url:()=>current};
 }
-let r=run();assert.equal(r.$('page').value,1);r.$('next').onclick();assert.equal(r.$('page').value,2);r.$('bookmark').onclick();assert.equal(r.$('bookmark').attrs['aria-pressed'],'true');r=run();assert.equal(r.$('page').value,2);assert.equal(r.$('bookmark').attrs['aria-pressed'],'true');
+let r=run();assert.equal(r.$('page').value,1);assert.equal(r.$('spread').children[0].src,manifest.cover);r.$('next').onclick();assert.equal(r.$('page').value,2);r.$('bookmark').onclick();assert.equal(r.$('bookmark').attrs['aria-pressed'],'true');r=run();assert.equal(r.$('page').value,2);assert.equal(r.$('bookmark').attrs['aria-pressed'],'true');
 for(const c of manifest.chapters.filter(c=>/^\d+ · /.test(c.title))){r=run('?pagina='+c.page);assert.equal(r.$('page').value,c.page);assert(!r.url().includes('?pagina='));assert(r.$('spread').children[0].src.endsWith(String(c.page).padStart(3,'0')+'.webp'));assert.equal(run().$('page').value,c.page);}
 r.$('last').onclick();assert.equal(r.$('page').value,manifest.pages);assert.equal(r.$('next').disabled,true);r.$('first').onclick();r.$('toc').onclick();assert.equal(r.$('panel').hidden,false);r.$('panel-list').children[8].onclick();assert.equal(r.$('page').value,47);r.$('plus').onclick();assert.equal(r.$('reset').textContent,'125%');r.$('reset').onclick();assert.equal(r.$('reset').textContent,'100%');
 assert.equal(run('?pagina=999').$('page').value,47);assert.equal(run('?pagina=abc').$('page').value,47);r=run('',true);assert.equal(r.$('spread').children.length,1);assert.equal(r.$('mode').attrs['aria-pressed'],'true');

@@ -98,3 +98,7 @@ Em `/livros/impeto/Ficha_Universal_Preenchivel.pdf` (formulário editável, 174 
 ### Leitura em dispositivos móveis
 
 Os três leitores ajustam o tamanho da página ao espaço real disponível, preservando os controles de navegação. Em telas pequenas, Ímpeto e O Farol Silencioso abrem em página única; deslize horizontalmente para folhear, use a pinça para ampliar até 400% e arraste a página ampliada para ler. Laços de Esperança mantém a exposição 3D e permite alternar a disposição das páginas. Teste em aparelhos reais antes de considerar a homologação móvel concluída.
+
+### Capa oficial do Ímpeto
+
+A capa oficial está em `public/images/impeto-capa-oficial.png`. A página do projeto, a biblioteca, os cards e os metadados usam esse arquivo; o leitor usa a propriedade `cover` do manifesto. `npm run build` executa `scripts/atualizar_capa_impeto.cjs` antes da compilação para aplicar a capa à primeira página de `public/livros/impeto/livro.pdf` sem alterar sua contagem de páginas. O script também pode ser executado manualmente com `node scripts/atualizar_capa_impeto.cjs` após `npm ci`. As cópias WebP antigas permanecem apenas para compatibilidade com arquivos anteriores; não são utilizadas pela interface atual.

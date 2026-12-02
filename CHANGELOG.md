@@ -1,3 +1,9 @@
+## v1.16.16 — Nova capa oficial do Ímpeto RPG
+
+- Adota a capa oficial fornecida pelo autor como fonte única para as imagens da obra, biblioteca, cards, galeria, metadados e abertura do leitor digital.
+- Sincroniza a primeira página do PDF do livro durante o build, verificando a preservação das 132 páginas. O PDF fonte continua versionado no Git; o arquivo publicado é atualizado automaticamente pelo script.
+- Mantém O Farol Silencioso e os demais livros e projetos intactos.
+
 ## v1.16.15 — Navegação entre projetos
 
 - Corrige o link final de Laços de Esperança para seguir a ordem dos projetos e abrir Mind About Me.

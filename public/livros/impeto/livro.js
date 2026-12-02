@@ -70,5 +70,6 @@ window.LIVRO = {
       "title": "Créditos",
       "page": 132
     }
-  ]
+  ],
+  "cover": "/images/impeto-capa-oficial.png"
 };

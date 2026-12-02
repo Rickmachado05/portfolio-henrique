@@ -1,17 +1,19 @@
 {
   "name": "portfolio-henrique-machado",
-  "version": "1.16.15",
+  "version": "1.16.16",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prebuild": "node scripts/atualizar_capa_impeto.cjs"
   },
   "dependencies": {
     "next": "^15.5.0",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "pdf-lib": "1.17.1"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

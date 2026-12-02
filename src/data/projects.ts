@@ -192,7 +192,7 @@ export const projects: Project[] = [
     kicker: "05 / CRIAÇÃO & DOCUMENTAÇÃO",
     summary: "Um sistema universal de RPG de mesa para iniciantes e veteranos, com regras modulares, livro ilustrado e leitor digital gratuito.",
     description: "Ímpeto é um sistema autoral de RPG de mesa pensado para sustentar diferentes tipos de campanha. Reúne criação de personagens, resolução de testes, combate, construção de habilidades e ferramentas para mestres em um livro ilustrado de acesso gratuito.",
-    image: "/images/impeto-capa.webp",
+    image: "/images/impeto-capa-oficial.png",
     imageFocus: "center 18%",
     stack: ["Design de sistemas", "RPG", "Escrita técnica", "Playtesting"],
     role: "Criação do sistema, documentação e organização das regras, decisões de balanceamento e preparação da edição de playtest.",
@@ -210,7 +210,7 @@ export const projects: Project[] = [
     ],
     note: "O conteúdo desta edição está sujeito a ajustes decorrentes dos testes e da revisão editorial. A edição ilustrada contém 132 páginas e inclui O Farol Silencioso, também disponível separadamente.",
     media: [
-      { type: "image", src: "/images/impeto-capa.webp", alt: "Capa de Ímpeto RPG com silhuetas de personagens fantásticos em roxo e dourado", caption: "Capa do Ímpeto RPG." }
+      { type: "image", src: "/images/impeto-capa-oficial.png", alt: "Capa de Ímpeto RPG com silhuetas de personagens fantásticos em roxo e dourado", caption: "Capa do Ímpeto RPG." }
     ],
     reader: "/livros/impeto/index.html",
     links: [{ label: "Ler o livro", href: "/livros/impeto/index.html" }]
