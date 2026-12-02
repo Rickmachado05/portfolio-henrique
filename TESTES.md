@@ -1,3 +1,37 @@
+# Validação e testes
+
+## Estado de referência — v1.16.16
+
+| Verificação | Estado / evidência |
+| --- | --- |
+| Build de produção Next.js | Confirmado nos logs da Vercel para o commit `632bfb2` |
+| Capa do PDF | Log do prebuild: capa oficial incorporada; 132 páginas preservadas |
+| Deploy | Publicação de produção concluída |
+| Leitores desktop e mobile | Funcionamento confirmado pelo autor após os ajustes |
+| Capa, apresentação e navegação final | Autor confirmou a versão atual do portfólio |
+| Teste JS em DOM simulado | Script disponível; não reexecutado nesta revisão documental |
+| Preenchimento de todos os campos em leitores PDF diferentes | Não homologado de forma independente |
+| Revisão ortográfica, mecânica e balanceamento do Ímpeto | Em playtest; não concluídos por esta revisão |
+| Auditoria completa de segurança/acessibilidade | Não executada |
+
+## Checklist de regressão para futuras versões
+
+- [ ] Abrir página inicial, menu de projetos, filtros, sete estudos de caso e navegação entre eles.
+- [ ] Conferir biblioteca autoral, identidade visual, mídias, perfil, currículos e links de contato.
+- [ ] Conferir capa oficial do Ímpeto no catálogo, biblioteca, estudo de caso, leitor e download PDF.
+- [ ] Conferir 132 páginas do Ímpeto, 30 páginas online do Farol e as 114 páginas do PDF de Laços; revisar guardas e panoramas do último.
+- [ ] Navegar com teclado, botões e toque; testar sumário, zoom, limites, marcadores e retomada aplicáveis.
+- [ ] Testar celular em retrato e paisagem, com barras do navegador visíveis; confirmar ausência de troca involuntária durante zoom.
+- [ ] Baixar PDFs e testar preenchimento da ficha universal em leitor compatível.
+- [ ] Executar npm ci, npm run typecheck, node scripts/testar_leitor_impeto.cjs e npm run build.
+- [ ] Conferir logs e domínio de produção, revisar eventuais alertas de dependências e mídia.
+
+O checklist é um roteiro para novas regressões, não uma declaração de que todos os testes foram executados agora.
+
+## Histórico de validações anteriores
+
+Os registros abaixo são históricos e preservados para rastreabilidade; não devem ser interpretados como pendências atuais sem nova conferência.
+
 ## v1.16.8 — Verificações desta entrega
 
 - [x] Manifestos e sequências de imagens: 132 e 31 páginas.

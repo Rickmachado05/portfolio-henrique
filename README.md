@@ -1,104 +1,126 @@
-# Portfólio profissional — Henrique Machado Souza | v1.0
+# Portfólio profissional — Henrique Machado Souza
 
-Portfólio pessoal de desenvolvedor Full Stack com ênfase em Back-end, com projetos de software, jogos, RPG, literatura e educação. Aplicação Next.js (App Router), React e TypeScript, com leitores independentes em HTML, CSS e JavaScript.
+![Identidade visual do portfólio: estúdio lo-fi noturno](public/images/hero-lofi.webp)
 
-[Acessar portfólio online](https://portfolio-henrique-pi.vercel.app/) · [Ímpeto RPG](https://portfolio-henrique-pi.vercel.app/projetos/impeto-rpg) · [Biblioteca autoral](https://portfolio-henrique-pi.vercel.app/#obras)
+**Desenvolvimento Full Stack com ênfase em Back-end, tecnologia e criação autoral.**
+
+[![Versão](https://img.shields.io/badge/versão-1.16.16-74549e)](https://portfolio-henrique-pi.vercel.app/) [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=nextdotjs)](https://nextjs.org/) [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/) [![Vercel](https://img.shields.io/badge/Deploy-Vercel-black?logo=vercel)](https://portfolio-henrique-pi.vercel.app/)
+
+[**Acessar portfólio**](https://portfolio-henrique-pi.vercel.app/) · [Todos os projetos](https://portfolio-henrique-pi.vercel.app/projetos) · [Biblioteca autoral](https://portfolio-henrique-pi.vercel.app/#obras) · [Documentação técnica](#documentação-técnica)
+
+## Sobre
+
+Aplicação web que apresenta minha trajetória como desenvolvedor e criador. O projeto reúne estudos de caso técnicos, demonstrações de software, jogos, materiais educativos e livros ilustrados, com uma identidade visual inspirada em ambientes lo-fi e fantasia.
+
+O objetivo é mostrar não apenas os resultados dos projetos, mas também sua origem, as decisões tomadas durante o desenvolvimento e minha participação em cada trabalho. Os aplicativos apresentados possuem seus próprios repositórios e ambientes de execução; o portfólio é uma aplicação independente.
+
+**Status:** publicado na Vercel · versão de referência 1.16.16. Os livros e projetos preservam seus próprios estados de desenvolvimento e publicação.
+
+## Funcionalidades
+
+| Recurso | Descrição |
+| --- | --- |
+| Vitrine de projetos | Seleção interativa de trabalhos, catálogo filtrável e páginas de estudos de caso |
+| Biblioteca autoral | Carrossel de obras, capas oficiais e acesso direto aos leitores |
+| Leitores digitais | Paginação, sumário, zoom, gestos de toque e retomada local de leitura |
+| Ímpeto RPG | Livro de regras de 132 páginas, aventura independente, materiais e fichas PDF |
+| Laços de Esperança | Exposição 3D, folheamento animado, modo texto e galeria de arte conceitual |
+| Perfil profissional | Competências, monitoria, experiências, reconhecimentos e currículos para download |
+| Contato | Links para redes profissionais e abertura de e-mail, sem formulário de coleta de dados |
+
+## Projetos apresentados
+
+| Projeto | Área e proposta | Acesso |
+| --- | --- | --- |
+| Portal do Mestre | Software: gerenciamento de campanhas e mesas virtuais 2D/3D | [Estudo de caso](https://portfolio-henrique-pi.vercel.app/projetos/portal-do-mestre) · [GitHub](https://github.com/Rickmachado05/portal-do-mestre) |
+| Gestão Rural | Software colaborativo: gestão, banco de dados e importação de PDF | [Estudo de caso](https://portfolio-henrique-pi.vercel.app/projetos/gestao-rural) · [Repositório da equipe](https://github.com/SamuelPorcel/gestao-rural) |
+| Hexatombe: Avatar | Criador de fichas e motor de regras | [Estudo de caso](https://portfolio-henrique-pi.vercel.app/projetos/hexatombe-avatar) · [GitHub](https://github.com/Rickmachado05/hexatombe-avatar) |
+| ArcanaSurvivor | Protótipo de jogo em Godot; desenvolvimento pausado | [Estudo de caso](https://portfolio-henrique-pi.vercel.app/projetos/arcana-survivor) |
+| Ímpeto RPG | Design de sistemas, escrita técnica e edição ilustrada de playtest | [Conhecer a obra](https://portfolio-henrique-pi.vercel.app/projetos/impeto-rpg) |
+| Laços de Esperança | Literatura de fantasia, worldbuilding e direção editorial | [Conhecer a obra](https://portfolio-henrique-pi.vercel.app/projetos/lacos-de-esperanca) |
+| Mind About Me | Projeto social do SENAC: animação e palestras educativas | [Conhecer o projeto](https://portfolio-henrique-pi.vercel.app/projetos/mind-about-me) |
+
+## Biblioteca digital
+
+| Ímpeto RPG 1.0 | Laços de Esperança |
+| :---: | :---: |
+| <img src="public/images/impeto-capa-oficial.png" alt="Capa oficial do Ímpeto RPG" width="220"> | <img src="public/images/lacos-capa.webp" alt="Capa de Laços de Esperança" width="220"> |
+| [Leitura online](https://portfolio-henrique-pi.vercel.app/livros/impeto/index.html) · [PDF](https://portfolio-henrique-pi.vercel.app/livros/impeto/livro.pdf) | [Leitura 3D](https://portfolio-henrique-pi.vercel.app/lacos-de-esperanca/leitor/index.html) · [PDF](https://portfolio-henrique-pi.vercel.app/lacos-de-esperanca/leitor/livro.pdf) |
+
+O Ímpeto reúne 11 capítulos, 132 páginas ilustradas e recursos de apoio à criação de personagens e campanhas. A aventura [O Farol Silencioso](https://portfolio-henrique-pi.vercel.app/livros/farol-silencioso/index.html) possui leitor independente de 30 páginas e [PDF de 31 páginas](https://portfolio-henrique-pi.vercel.app/livros/farol-silencioso/livro.pdf). A diferença é a abertura de capítulo redundante, removida apenas do leitor independente. A ficha universal é disponibilizada em [PDF preenchível](https://portfolio-henrique-pi.vercel.app/livros/impeto/Ficha_Universal_Preenchivel.pdf) e [versão para impressão](https://portfolio-henrique-pi.vercel.app/livros/impeto/Ficha_Universal_Impressao.pdf).
+
+Laços de Esperança possui PDF de 114 páginas, leitor com representação de um livro físico e 31 pranchas conceituais na apresentação da obra.
+
+## Tecnologias
+
+| Tecnologia | Responsabilidade |
+| --- | --- |
+| Next.js (App Router) | Rotas, renderização e compilação de produção |
+| React e TypeScript | Componentes, tipagem, dados de projetos e interações |
+| HTML, CSS e JavaScript | Leitores estáticos independentes e animações CSS 3D |
+| localStorage | Progresso, marcadores e preferências locais dos leitores |
+| pdf-lib | Sincronização da capa oficial do PDF do Ímpeto no build |
+| Node.js | Scripts de preparação de materiais e testes simulados |
+| Python, PyMuPDF e Pillow | Ferramentas opcionais de atualização editorial |
+| Git, GitHub e Vercel | Versionamento e publicação |
+
+Não há banco de dados, autenticação ou servidor de jogos próprio neste portfólio. A lógica de Back-end e multiplayer dos projetos apresentados está em seus respectivos repositórios.
 
 ## Executar localmente
 
-Requisitos: Node.js 20 ou 22 LTS e npm. Clone o repositório e execute os comandos na raiz:
+Requisitos: Node.js 20 ou 22 LTS e npm.
 
-```sh
+```bash
 git clone https://github.com/Rickmachado05/portfolio-henrique.git
 cd portfolio-henrique
-```
-
-```sh
 npm ci
 npm run dev
 ```
 
-Abra http://localhost:3000. Para validar a tipagem e a compilação de produção:
+Abra http://localhost:3000. Para preparar e verificar a versão de produção:
 
-```sh
+```bash
 npm run typecheck
+node scripts/testar_leitor_impeto.cjs
 npm run build
 npm start
 ```
 
-Encerre o servidor com Ctrl+C. O repositório contém o código, mídias, currículos, demonstrações e leitores na pasta `public`. `node_modules`, `.next` e caches são regenerados localmente. Para publicação na Vercel, use a raiz que contém `package.json`.
+O build executa automaticamente a sincronização da capa do PDF do Ímpeto antes de compilar o Next.js. O repositório contém mídias, livros e demonstrações de tamanho significativo; não é necessário copiar uma pasta externa.
 
 ## Estrutura
 
-- `src/app/`: páginas Next.js, layout global e estilos.
-- `src/components/`: biblioteca autoral, navegação e estudos de caso.
-- `src/data/projects.ts`: dados, status, links e mídias dos projetos.
-- `src/data/profile.ts`: GitHub, LinkedIn, contato e currículos.
-- `public/`: imagens, vídeos, currículos, downloads e leitores estáticos.
-- `scripts/atualizar_livro.py`: utilitário de atualização das páginas do Ímpeto.
-- `CHANGELOG.md` e `TESTES.md`: histórico e roteiro de homologação.
-
-## Biblioteca autoral
-
-A seção `/#obras` mantém o carrossel de Ímpeto RPG, Laços de Esperança e Mind About Me. Cada obra mantém sua página; os livros têm também atalhos diretos para leitura. Ambos utilizam o favicon original do portfólio (`/favicon.svg`).
-
-| Obra | Página | Leitor |
-| --- | --- | --- |
-| Ímpeto RPG 1.0 | `/projetos/impeto-rpg` | `/livros/impeto/index.html` |
-| Laços de Esperança | `/projetos/lacos-de-esperanca` | `/lacos-de-esperanca/leitor/index.html` |
-| Mind About Me | `/projetos/mind-about-me` | Animação e palestra na página do projeto |
-
-### Ímpeto RPG 1.0
-
-A página da obra reúne apresentação, pilares do sistema, experiência de leitura, materiais, bastidores, relato do autor e créditos. A edição de playtest contém 132 páginas WebP, sem lombada, contracapa ou páginas artificiais. O leitor conserva seus controles de página única/dupla, teclado, toque, sumário, zoom, marcadores, progresso e retomada no mesmo navegador. Os 11 capítulos começam à esquerda no modo duplo, sem modificar as 132 páginas originais. O sumário permanece dentro do leitor; os atalhos por `?pagina=N` continuam funcionando, embora a página da obra não repita a lista de capítulos.
-
-A identificação editorial está concentrada na ficha da obra e no cabeçalho do leitor. O aviso original impresso nas páginas não foi alterado. As páginas são imagens: ainda não há transcrição integral acessível ou pesquisa de texto.
-
-#### Manutenção da apresentação e dos materiais
-
-- `src/data/impeto.ts`: `impetoAuthorNote` contém o relato pessoal do autor (parágrafos separados por linhas em branco). Os seis cards de `impetoResources` disponibilizam o livro, a aventura (leitor e PDF), fichas introdutórias, ficha universal (preenchível e para impressão), referência rápida e materiais para mestres. Os materiais ficam em `public/livros/`.
-- `src/data/projects.ts`: descrições da obra e capa oficial; `src/components/ImpetoProject.tsx`: seis pilares, experiência de leitura, etapas do processo e créditos.
-- `src/data/impeto.ts`: em `impetoArtwork`, estão configuradas as quatro artes aprovadas (universos, design do sistema, escrita e documentação, identidade editorial). Os PNGs originais ficam em `public/images/impeto/` e são servidos com otimização responsiva pelo Next Image. Proporções recomendadas: 16:9 para a experiência de leitura e 2,15:1 para as três etapas de criação. A biblioteca permanece com a capa oficial; nenhuma página do miolo é usada na divulgação.
-- `public/livros/impeto/livro.json`: fonte do total de páginas, títulos do sumário e identificação editorial. Depois de editar o JSON, execute `python scripts/atualizar_livro.py --manifest-only` para gerar `livro.js` para o leitor estático. A página Next.js lê o JSON diretamente.
-
-#### Atualizar o livro quando estiver pronto
-
-```sh
-pip install pymupdf pillow
-python scripts/atualizar_livro.py "caminho/do/livro-final.pdf"
+```text
+src/
+  app/              Rotas, layout e estilos globais
+  components/       Componentes e estudos de caso
+  data/             Catálogo, materiais e perfil
+public/
+  images/           Identidade visual e imagens
+  docs/             Currículos e documentos
+  livros/           Ímpeto RPG e O Farol Silencioso
+  lacos-de-esperanca/leitor/
+scripts/            Manutenção editorial e testes
+docs/               Documentação técnica
 ```
 
-O script gera as páginas WebP, sincroniza o total, os manifestos e a capa do portfólio. Após a conversão, revise o sumário e a identificação em `livro.json`, sincronize novamente com `--manifest-only`, atualize o status e a nota de edição em `projects.ts`, confira a capa, os espaços de arte, os créditos e o conteúdo dos pilares, e adicione o PDF aprovado à seção de materiais. Caso a paginação mude significativamente, revise o identificador `id` do manifesto para evitar a retomada em posições antigas. Antes de publicar, confirme a autorização de distribuição.
+## Documentação técnica
 
-### Laços de Esperança
+| Documento | Conteúdo |
+| --- | --- |
+| [Arquitetura](docs/arquitetura.md) | Rotas, componentes, dados, renderização e persistência |
+| [Processo de desenvolvimento](docs/processo-de-desenvolvimento.md) | Requisitos, decisões, iterações e assistência por IA |
+| [Leitores digitais](docs/leitores-digitais.md) | Paginação, gestos, manifestos, PDFs e manutenção |
+| [Publicação e manutenção](docs/publicacao-e-manutencao.md) | Instalação, build, atualização e Vercel |
+| [Validação](TESTES.md) | Checklist atual e registros históricos |
+| [Histórico de versões](CHANGELOG.md) | Evolução das funcionalidades |
 
-Leitor 3D original, PDF de 114 páginas, 31 pranchas conceituais, controles de leitura, bastidores e depoimento preservados. O leitor permanece com o favicon compartilhado do portfólio.
+## Desenvolvimento assistido por IA
 
-## Links e documentação profissional
+O desenvolvimento foi realizado de forma incremental com assistência de inteligência artificial na implementação, depuração, documentação e produção de recursos visuais. Minha atuação envolveu definir objetivos, requisitos, identidade visual, conteúdo, prioridades, testar as versões no navegador e orientar as correções. Os estudos de caso distinguem minha participação autoral e colaborativa; as obras apresentam seus próprios créditos.
 
-- [Perfil GitHub](https://github.com/Rickmachado05) e [LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/).
-- [Portal do Mestre](https://portal-do-mestre.vercel.app/): [repositório](https://github.com/Rickmachado05/portal-do-mestre), [arquitetura](https://github.com/Rickmachado05/portal-do-mestre/blob/main/docs/arquitetura.md) e [processo de desenvolvimento](https://github.com/Rickmachado05/portal-do-mestre/blob/main/docs/processo-de-desenvolvimento.md).
-- Gestão Rural: [repositório original da equipe](https://github.com/SamuelPorcel/gestao-rural), [estudo de caso técnico](https://github.com/Rickmachado05/Rickmachado05/blob/main/docs/gestao-rural.md) e [histórico de contribuidores](https://github.com/SamuelPorcel/gestao-rural/graphs/contributors).
-- [Hexatombe: Avatar](https://hexatombe-avatar.vercel.app/): [repositório](https://github.com/Rickmachado05/hexatombe-avatar), [arquitetura](https://github.com/Rickmachado05/hexatombe-avatar/blob/main/docs/arquitetura.md) e [motor de regras](https://github.com/Rickmachado05/hexatombe-avatar/blob/main/docs/motor-de-regras.md).
+## Direitos e contato
 
-O Portal do Mestre surgiu da ideia do gerador de fichas Hexatombe: Avatar, mas os projetos são independentes. A documentação diferencia contribuições autorais e coletivas e o desenvolvimento assistido por IA. O portfólio está publicado na Vercel em [portfolio-henrique-pi.vercel.app](https://portfolio-henrique-pi.vercel.app/). A branch `main` é a base das publicações.
+A disponibilidade pública deste repositório e o acesso gratuito aos livros não representam uma autorização geral de reutilização ou redistribuição. Não há uma licença geral definida para o conjunto do código e dos materiais. Obras e recursos de terceiros conservam seus respectivos créditos e termos.
 
-## Validação
-
-Consulte `TESTES.md` para a homologação da versão. Para repetir a validação da lógica do leitor em DOM simulado, execute `node scripts/testar_leitor_impeto.cjs` na raiz; não substitui o teste visual. Os leitores são servidos diretamente a partir de `public/` e não exigem dependências adicionais. Para testar apenas os leitores, `python -m http.server 8000 --directory public` e abra as rotas dos leitores em `http://localhost:8000`; os retornos às páginas Next.js só funcionam no servidor do portfólio.
-
-### O Farol Silencioso
-
-A aventura independente está em `/livros/farol-silencioso/index.html`, com capa própria e 29 páginas internas (30 no leitor, sem a abertura repetida do capítulo 10). O PDF independente original permanece com 31 páginas. Os PDFs estão disponíveis em `/livros/impeto/livro.pdf` e `/livros/farol-silencioso/livro.pdf`. Esta edição ilustrada permanece um playtest.
-
-### Ficha universal do Ímpeto
-
-Em `/livros/impeto/Ficha_Universal_Preenchivel.pdf` (formulário editável, 174 campos) e `/livros/impeto/Ficha_Universal_Impressao.pdf` (modelo econômico para impressão). Seis páginas A4, valores livres e espaços reproduzíveis. Gerar novamente com `node scripts/gerar_ficha_impeto.cjs`. A ficha não calcula os orçamentos automaticamente.
-
-### Leitura em dispositivos móveis
-
-Os três leitores ajustam o tamanho da página ao espaço real disponível, preservando os controles de navegação. Em telas pequenas, Ímpeto e O Farol Silencioso abrem em página única; deslize horizontalmente para folhear, use a pinça para ampliar até 400% e arraste a página ampliada para ler. Laços de Esperança mantém a exposição 3D e permite alternar a disposição das páginas. Teste em aparelhos reais antes de considerar a homologação móvel concluída.
-
-### Capa oficial do Ímpeto
-
-A capa oficial está em `public/images/impeto-capa-oficial.png`. A página do projeto, a biblioteca, os cards e os metadados usam esse arquivo; o leitor usa a propriedade `cover` do manifesto. `npm run build` executa `scripts/atualizar_capa_impeto.cjs` antes da compilação para aplicar a capa à primeira página de `public/livros/impeto/livro.pdf` sem alterar sua contagem de páginas. O script também pode ser executado manualmente com `node scripts/atualizar_capa_impeto.cjs` após `npm ci`. As cópias WebP antigas permanecem apenas para compatibilidade com arquivos anteriores; não são utilizadas pela interface atual.
+**Henrique Machado Souza** · [Portfólio](https://portfolio-henrique-pi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/henrique-machado-782146297/) · [GitHub](https://github.com/Rickmachado05)
